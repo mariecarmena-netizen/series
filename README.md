@@ -2,6 +2,18 @@
 
 Aplicación estática para seguir capítulos, progreso y próximos estrenos.
 
+## Revisión completa del 2 de diciembre de 2026
+
+Revisadas las **101 series**: 100 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultados también los 20 capítulos de Brain Games: On the Road. Se han repasado los **6.975 títulos** del catálogo. `catalog-review.json` conserva las fuentes, las huellas de las 202 respuestas del proveedor, las diferencias de numeración y los cambios concretos. No se han registrado temporadas ni episodios adicionales respecto a la revisión anterior.
+
+Incorporados los dos títulos publicados de The Circle T8: **Thanks for Nothing** (capítulo 6) y **America's Catfish** (7). Completados además los identificadores de parte en ocho capítulos dobles de Modern Family y Cómo conocí a vuestra madre, que antes repetían el mismo nombre. Se conservan las traducciones y variantes oficiales, incluido Do Not Push de Modern Family, confirmado por ABC. Los títulos específicos que aún no publica el proveedor siguen pendientes.
+
+Corregido el calendario de Only Murders in the Building T6: [Disney+ / Hulu](https://press.disneyplus.com/news/next-on-disney-plus-december-2026) confirma el estreno doble del **08/12/2026**. [FanBolt](https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/) detalla la segunda tanda doble del 15/12 y los capítulos 5–7 del 22/12, 29/12 y 05/01. [Disney+ Reino Unido](https://press.disney.co.uk/news/murder-crosses-the-pond-in-the-trailer-and-key-art-of-only-murders-in-the-building-season-six-premiering-december-8-on-disneyplus) confirma emisiones los martes hasta la final del **26/01/2027**. Las fechas del 12 y 19/01 para los capítulos 8 y 9 se calculan siguiendo esa pauta y se identifican como pendientes de confirmación individual. TVmaze aún mantiene su calendario semanal anterior hasta febrero; la discrepancia queda documentada. No se asigna hora ni disponibilidad española sin confirmar.
+
+[Paramount+](https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/) confirma ahora también el 04/12 de Dexter: Resurrection T2, capítulo 6. Furia T2 figura completa, **8/8**, con continuidad pendiente según TVmaze; Dexter tiene **5/10** capítulos estrenados y The Circle, **7/16**. Se mantienen los calendarios oficiales de Ghosts y The Traitors, incluidos sus especiales y los cambios de hora de Madrid.
+
+El calendario conserva **6.945 estrenos fechados**, con **51 próximos** en el momento de la revisión. Se actualizan 21 registros, incluidos diez títulos, y la caché sin conexión. Las pruebas verifican las tandas dobles, los títulos en ficha y calendario, las fechas sin hora confirmada y la conservación del progreso, las repeticiones y el historial.
+
 ## Incorporación de LOL Francia del 26 de noviembre de 2026
 
 Añadida **LOL : qui rit, sort ! (Francia)** (Prime Video), con portada, sinopsis y los títulos originales de sus **39 capítulos**, repartidos en seis temporadas completas: 6, 6, 7, 7, 7 y 6. TVmaze aporta la ficha, las temporadas y las fechas históricas; [Prime Video Francia](https://www.primevideo.com/-/fr/detail/0MYWE54LWA5FGGD71GE967W1YK) confirma los seis títulos y las tandas del 24/04 y 01/05/2026 de T6. Las fechas identifican su emisión francesa, sin atribuir disponibilidad en España ni usar horas automáticas del proveedor.

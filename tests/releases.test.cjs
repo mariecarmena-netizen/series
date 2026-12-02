@@ -32,13 +32,13 @@ assert.equal(fresh.read('catalog.every(s => new Set(s.seasons.map(t => t.season)
 assert.equal(fresh.read('RELEASE_REVIEW.events.every(e => releaseEvents.find(r => r.serieId === e.serieId && r.season === e.season && r.episode === e.episode).serie === getCatalogSerie(e.serieId).name)'), true);
 assert.equal(fresh.read("releaseEvents.filter(e => e.date === '2026-10-23')[0].serieId"), 'the-traitors-us');
 assert.equal(fresh.read('catalog.every(s => RELEASE_REVIEW.providerSources[s.id]?.length > 0)'), true);
-assert.equal(fresh.read('RELEASE_REVIEW.reviewedOn'), '2026-11-26');
-assert.equal(fresh.read('RELEASE_REVIEW.fullReviewedOn'), '2026-11-26');
+assert.equal(fresh.read('RELEASE_REVIEW.reviewedOn'), '2026-12-02');
+assert.equal(fresh.read('RELEASE_REVIEW.fullReviewedOn'), '2026-12-02');
 assert.equal(fresh.read('RELEASE_REVIEW.reviewScope'), 'full');
 assert.equal(fresh.read('RELEASE_REVIEW.reviewedSeriesCount'), 101);
 assert.equal(fresh.read('new Set(RELEASE_REVIEW.reviewedSeriesIds).size'), fresh.read('RELEASE_REVIEW.reviewedSeriesCount'));
 assert.equal(fresh.read("RELEASE_REVIEW.reviewedSeriesIds.every(id => RELEASE_REVIEW.series[id]?.reviewedOn === RELEASE_REVIEW.reviewedOn && getCatalogSerie(id))"), true);
-assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-11-26');
+assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-02');
 assert.equal(fresh.read('new Set(releaseEvents.map(e => e.serieId)).size'), 101);
 assert.ok(fresh.read('releaseEvents.length') > 6000);
 const audit = JSON.parse(fs.readFileSync(path.join(root, 'catalog-review.json'), 'utf8'));
@@ -50,7 +50,7 @@ assert.equal(audit.reviewedSeriesIds.length, 101);
 assert.ok(audit.series.filter(s => audit.reviewedSeriesIds.includes(s.id)).every(s => s.reviewedOn === audit.reviewedOn));
 assert.ok(audit.series.every(s => fresh.read(`RELEASE_REVIEW.series[${JSON.stringify(s.id)}].reviewedOn`) === s.reviewedOn));
 assert.ok(audit.series.every(s => s.reviewedOn <= audit.catalogUpdatedOn && s.sources.length > 0 && s.verification.checkedOn === s.reviewedOn));
-assert.equal(fresh.read("Object.values(RELEASE_REVIEW.series).filter(s => s.providerReviewedOn === '2026-11-26').length"), 100);
+assert.equal(fresh.read("Object.values(RELEASE_REVIEW.series).filter(s => s.providerReviewedOn === '2026-12-02').length"), 100);
 assert.equal(audit.changes.providerSeriesChecked + audit.changes.officialOnlySeriesChecked, audit.reviewedSeriesCount);
 assert.ok(audit.series.filter(s => s.provider?.id).every(s => s.verification.regularEpisodes > 0 && /^[a-f0-9]{64}$/.test(s.verification.sha256.show) && /^[a-f0-9]{64}$/.test(s.verification.sha256.episodes)));
 assert.equal(fresh.read('releaseEvents.length'), 6945);
@@ -74,7 +74,7 @@ assert.equal(fresh.read("releaseEvents.find(e => e.serieId === 'koh-lanta' && e.
 assert.equal(fresh.read("releaseEvents.find(e => e.serieId === 'love-is-blind-us' && e.season === 11 && e.episode === 1).sourceKind"), 'official');
 assert.doesNotMatch(fresh.read("releaseEvents.find(e => e.serieId === 'love-is-blind-us' && e.season === 11 && e.episode === 1).note"), /pendiente de confirmación/);
 assert.equal(fresh.read("releaseEvents.find(e => e.serieId === 'the-traitors-us' && e.season === 5 && e.episode === 6).sourceKind"), 'provider');
-assert.equal(fresh.read("releaseEvents.find(e => e.serieId === 'only-murders-in-the-building' && e.season === 6 && e.episode === 10).date"), '2027-02-09');
+assert.equal(fresh.read("releaseEvents.find(e => e.serieId === 'only-murders-in-the-building' && e.season === 6 && e.episode === 10).date"), '2027-01-26');
 assert.equal(fresh.read("releaseEvents.find(e => e.serieId === 'dexter-resurrection' && e.season === 2 && e.episode === 3).date"), '2026-11-13');
 assert.equal(fresh.read("getCatalogSerie('a-good-girls-guide-to-murder').seasons.find(s => s.season === 3).total"), 4);
 assert.equal(fresh.read("getCatalogSerie('brain-games').seasons.find(s => s.season === 9).total"), 20);
@@ -229,7 +229,7 @@ assert.equal(migrated.read("ui.calendarScope = 'followed'; calendarSourceEvents(
 
 const reviewed = app(null, '2026-10-19T12:00:00Z');
 assert.equal(reviewed.read('calendarUpcomingEvents(Infinity).length'), 140);
-assert.match(reviewed.read('dataReviewSummary()'), /101 series revisadas el 26\/11\/2026.*catálogo completo/);
+assert.match(reviewed.read('dataReviewSummary()'), /101 series revisadas el 02\/12\/2026.*catálogo completo/);
 assert.equal(available(reviewed, 'furia', 2), 2);
 assert.equal(available(reviewed, 'koh-lanta', 34), 8);
 assert.equal(available(reviewed, 'the-traitors-us', 5), 6);
@@ -245,15 +245,16 @@ assert.equal(reviewed.read("releaseEvents.filter(e => ['furia','dexter-resurrect
 // La revisión completa incluye estrenos recientes, nuevos calendarios y sus límites de certeza.
 const current = app(null, audit.snapshotAt);
 assert.equal(current.read('calendarUpcomingEvents(Infinity).length'), audit.upcomingEventCount);
-assert.equal(audit.upcomingEventCount, 55);
+assert.equal(audit.upcomingEventCount, 51);
 assert.equal(available(current, 'vision-quest', 1), 8);
 assert.equal(available(current, 'nobody-wants-this', 3), 10);
 assert.equal(available(current, 'lupin', 4), 8);
 assert.equal(available(current, 'koh-lanta', 34), 13);
 assert.equal(available(current, 'love-is-blind-us', 11), 13);
-assert.equal(available(current, 'furia', 2), 7);
+assert.equal(available(current, 'furia', 2), 8);
 assert.equal(available(current, 'the-traitors-us', 5), 12);
-assert.equal(available(current, 'dexter-resurrection', 2), 4);
+assert.equal(available(current, 'dexter-resurrection', 2), 5);
+assert.equal(available(current, 'the-circle-us', 8), 7);
 assert.equal(available(current, 'el-plan-del-diablo', 3), 14);
 assert.equal(available(current, 'black-doves', 2), 6);
 assert.equal(available(current, 'ghosts-us', 6), 2);
@@ -292,7 +293,7 @@ assert.equal(current.read("getCatalogSerie('only-murders-in-the-building').seaso
 assert.equal(current.read("getCatalogSerie('love-is-blind-us').seasons.find(s => s.season === 11).episodes[11].title"), 'Everything Is Better with You');
 assert.equal(current.read("getCatalogSerie('dexter-resurrection').seasons.find(s => s.season === 2).episodes[1].title"), 'Fallen');
 assert.equal(current.read("releaseEvents.find(e => e.serieId === 'dexter-resurrection' && e.season === 2 && e.episode === 3).title"), 'Live Free and Die');
-assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'dexter-resurrection' && e.season === 2 && e.episode <= 5).every(e => e.sourceKind === 'official' && !e.releaseAt)"), true);
+assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'dexter-resurrection' && e.season === 2 && e.episode <= 6).every(e => e.sourceKind === 'official' && !e.releaseAt)"), true);
 assert.equal(current.read("getCatalogSerie('ghosts-us').seasons.find(s => s.season === 6).episodes[2].title"), 'Died Hard: A Ghosts Christmas Special - Part One');
 assert.equal(audit.series.find(s => s.id === 'ghosts-us').verification.specials, 4);
 
@@ -328,10 +329,10 @@ assert.equal(preserved.read("getSerie('on-the-case-with-paula-zahn').seasons.fin
 assert.equal(preserved.read("getSerie('on-the-case-with-paula-zahn').episodesPerDay"), 4);
 assert.equal(preserved.read('state.watchHistory.length'), 1);
 
-// Revisión del 26/11: nombres publicados en la ficha y el calendario, con su fuente.
+// Revisión del 02/12: nombres publicados en la ficha y el calendario, con su fuente.
 assert.equal(audit.changes.providerResponsesChecked, 202);
-assert.equal(audit.changes.existingEpisodeTitlesReviewed, 6911);
-assert.equal(audit.changes.updatedEpisodeTitles.length, 9);
+assert.equal(audit.changes.existingEpisodeTitlesReviewed, 6975);
+assert.equal(audit.changes.updatedEpisodeTitles.length, 10);
 assert.ok(audit.series.every(s => s.titleReview.checkedOn === audit.reviewedOn));
 for (const change of audit.changes.updatedEpisodeTitles) {
   const {serieId, season, episode, after} = change;
@@ -343,6 +344,33 @@ assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.
 assert.equal(current.read("getCatalogSerie('dexter-resurrection').seasons.find(s => s.season === 2).episodes[5].title"), 'Panic Attack');
 assert.equal(current.read("getCatalogSerie('recale').seasons[0].episodes[0].title"), 'Infiltrado');
 assert.equal(current.read("getCatalogSerie('les-traitres-m6').seasons.find(s => s.season === 6).total"), 8);
+
+// Revisión de títulos completa: nombres nuevos, partes y variantes oficiales conservadas.
+assert.equal(audit.changes.newlyPublishedEpisodeTitles, 2);
+assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[5].title"), 'Thanks for Nothing');
+assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[6].title"), "America's Catfish");
+assert.equal(current.read("getCatalogSerie('modern-family').seasons.find(s => s.season === 6).episodes[1].title"), 'Do Not Push');
+assert.equal(current.read("getCatalogSerie('modern-family').seasons.find(s => s.season === 11).episodes[17].title"), 'Finale Part 2');
+assert.equal(current.read("getCatalogSerie('como-conoci-a-vuestra-madre').seasons.find(s => s.season === 9).episodes[23].title"), 'Last Forever (2)');
+assert.equal(current.read("RELEASE_REVIEW.series.furia.providerStatus"), 'To Be Determined');
+assert.match(current.read("releaseStatusText(getCatalogSerie('furia'))"), /completa.*8\/8.*pendiente de anuncio/i);
+assert.equal(current.read("getCatalogSerie('furia').seasons.find(s => s.season === 2).episodes.filter(e => /título pendiente/.test(e.title)).length"), 8);
+
+// Calendario de Only Murders: prevalece el estreno doble oficial ante el desfase del proveedor.
+const london = app(null, '2026-12-08T22:59:59Z');
+assert.equal(available(london, 'only-murders-in-the-building', 6), 0);
+london.at('2026-12-08T23:00:00Z');
+assert.equal(available(london, 'only-murders-in-the-building', 6), 2);
+london.at('2026-12-15T23:00:00Z');
+assert.equal(available(london, 'only-murders-in-the-building', 6), 4);
+london.at('2027-01-26T23:00:00Z');
+assert.equal(available(london, 'only-murders-in-the-building', 6), 10);
+assert.equal(london.read("releaseEvents.filter(e => e.serieId === 'only-murders-in-the-building' && e.season === 6).map(e => e.date).join(',')"), '2026-12-08,2026-12-08,2026-12-15,2026-12-15,2026-12-22,2026-12-29,2027-01-05,2027-01-12,2027-01-19,2027-01-26');
+assert.equal(london.read("releaseEvents.filter(e => e.serieId === 'only-murders-in-the-building' && e.season === 6).every(e => !e.releaseAt)"), true);
+assert.equal(london.read("releaseEvents.find(e => e.serieId === 'only-murders-in-the-building' && e.season === 6 && e.episode === 2).sourceKind"), 'official');
+assert.match(london.read("releaseEvents.find(e => e.serieId === 'only-murders-in-the-building' && e.season === 6 && e.episode === 8).note"), /calculada.*pendiente de confirmación individual/);
+assert.equal(london.read("releaseEvents.find(e => e.serieId === 'only-murders-in-the-building' && e.season === 6 && e.episode === 10).platform"), 'Disney+ (Reino Unido)');
+assert.equal(audit.series.find(s => s.id === 'only-murders-in-the-building').providerDiscrepancies[0].providerDates.at(-1), '2027-02-09');
 
 // Los nuevos capítulos regulares de Ghosts se sitúan detrás de los cuatro especiales.
 const winter = app(null, '2027-01-22T01:29:59Z');

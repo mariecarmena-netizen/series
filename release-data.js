@@ -1,12 +1,12 @@
-// Revisión completa: 101 series el 26 de noviembre de 2026.
+// Revisión completa: 101 series el 2 de diciembre de 2026.
 // Horarios de Europe/Madrid. Las fechas del proveedor se distinguen de los anuncios oficiales.
 const RELEASE_REVIEW = {
-  "reviewedOn": "2026-11-26",
-  "catalogUpdatedOn": "2026-11-26",
+  "reviewedOn": "2026-12-02",
+  "catalogUpdatedOn": "2026-12-02",
   "timeZone": "Europe/Madrid",
   "series": {
     "lol-qui-rit-sort-france": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Prime Video Francia · ficha y temporadas publicadas",
@@ -24,7 +24,7 @@ const RELEASE_REVIEW = {
       "dataNote": "Edición francesa de LOL: Last One Laughing, presentada por Philippe Lacheau. Seis temporadas completas: 6, 6, 7, 7, 7 y 6 capítulos (39 en total). Títulos y fechas históricos de TVmaze; la ficha oficial de Prime Video confirma los títulos y las dos tandas de T6. Las fechas corresponden a Prime Video Francia; la disponibilidad en España no se da por confirmada. No se utilizan las marcas automáticas de mediodía como horarios. T7 en rodaje y prevista para 2027 según el anuncio de Prime Video recogido por 20 Minutes el 23/11/2026; fecha exacta y total pendientes. LOL: Qui crie, sort! y LOL : IRL son programas independientes.",
       "trackingSeason": 6,
       "renewalNote": "T7 en rodaje para 2027 · fecha exacta y capítulos pendientes",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "seasons": [
         {
@@ -39,7 +39,7 @@ const RELEASE_REVIEW = {
       ]
     },
     "el-plan-del-diablo": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix España · ficha y disponibilidad",
@@ -52,7 +52,7 @@ const RELEASE_REVIEW = {
       ],
       "dataNote": "Tres temporadas completas: 12, 12 y 14 capítulos. Dead Again terminó el 24/11/2026 según las tres tandas registradas en TVmaze: 1–5 el 10/11, 6–10 el 17/11 y 11–14 el 24/11. Netflix confirma los 14 capítulos durante tres semanas. No se han publicado títulos específicos ni una hora verificable; no se usan las marcas automáticas de mediodía.",
       "trackingSeason": 3,
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "seasons": [
         {
@@ -124,7 +124,7 @@ const RELEASE_REVIEW = {
       ]
     },
     "the-righteous-gemstones": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "HBO · cuarta y última temporada de nueve capítulos",
@@ -132,11 +132,11 @@ const RELEASE_REVIEW = {
         }
       ],
       "dataNote": "Serie finalizada: cuatro temporadas completas de nueve capítulos cada una. HBO confirma que la cuarta es la última. Se conservan los títulos originales y la numeración de TVmaze; el calendario convierte los horarios de emisión original de HBO en Estados Unidos a Madrid y no los atribuye a un estreno en España. Duración media orientativa de 39 minutos.",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "grande-de-espana": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix España · ficha, títulos y duración de los seis capítulos",
@@ -150,11 +150,11 @@ const RELEASE_REVIEW = {
       "dataNote": "Primera temporada completa en Netflix España desde el 23/10/2026. Títulos y duraciones contrastados con Netflix; duración media de 28 minutos. No se asigna una hora de estreno sin confirmar ni una segunda temporada sin anunciar.",
       "trackingSeason": 1,
       "renewalNote": "Nuevas temporadas sin anunciar",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "forensic-files": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Forensic Files · web oficial de la serie original",
@@ -166,11 +166,11 @@ const RELEASE_REVIEW = {
         }
       ],
       "dataNote": "Serie original (1996–2011), conocida en España como Crímenes imperfectos: 14 temporadas y 400 episodios regulares. Los especiales de larga duración se excluyen del seguimiento. El calendario convierte a Madrid los horarios de emisión original de TLC / Court TV / truTV registrados en TVmaze; las fechas corresponden a la madrugada siguiente en España y no confirman disponibilidad local.",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "vision-quest": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney · estreno doble el 13/10 en Estados Unidos",
@@ -203,24 +203,24 @@ const RELEASE_REVIEW = {
           "available": true
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined",
       "renewalNote": "Continuidad pendiente de anuncio",
       "status": "Temporada 1 completa · ocho capítulos · continuidad pendiente de anuncio"
     },
     "el-crimen-tiene-dos-caras": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "JustWatch España · título, plataforma y tres capítulos",
           "url": "https://www.justwatch.com/es/serie/murder-has-two-faces/temporada-1"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "una-fiesta-de-muerte": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Antena 3 · primera entrega, 25/04/2026 y duración de 90 minutos",
@@ -238,18 +238,18 @@ const RELEASE_REVIEW = {
       "dataNote": "Se agrupan las dos entregas verificadas como temporada 1 para el seguimiento. Antena 3 no anuncia aquí una nueva entrega ni un total cerrado del formato."
     },
     "si-es-martes-es-asesinato": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney+ España · estreno de marzo de 2026",
           "url": "https://lumiere-a.akamaihd.net/v1/documents/d_newsletter_marzo_2026_v4_comp_80243c66.pdf"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "chad-powers": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney+ Press · temporada 2 completa en Hulu el 03/09/2026",
@@ -257,22 +257,22 @@ const RELEASE_REVIEW = {
         }
       ],
       "dataNote": "La temporada 2 y su fecha corresponden a Hulu en Estados Unidos; no confirman su disponibilidad en Disney+ España.",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "leccion-criminal": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney+ España · título y tres capítulos",
           "url": "https://www.disneyplus.com/es-es/browse/entity-2a044424-532f-4c67-87cb-d708487581ca"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "como-atrape-a-mi-asesino": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney+ · título y dos temporadas",
@@ -283,22 +283,22 @@ const RELEASE_REVIEW = {
           "url": "https://lumiere-a.akamaihd.net/v1/documents/newsletter_octubre_2024_97fa69e8.pdf"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "bodas-de-infarto": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney+ España · estreno completo el 08/09/2022",
           "url": "https://lumiere-a.akamaihd.net/v1/documents/newsletter_d_septiembre_7e3583ba.pdf"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "entrepreneurs": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Disney+ España · ficha y diez capítulos de la temporada 1",
@@ -309,11 +309,11 @@ const RELEASE_REVIEW = {
           "url": "https://tv.apple.com/es/show/entrepreneurs/umc.cmc.3b15uum6wqj1l30wmnzj8jp1s"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "furia": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "HBO Max · segunda temporada: estreno y ocho capítulos",
@@ -325,55 +325,57 @@ const RELEASE_REVIEW = {
         }
       ],
       "trackingSeason": 2,
-      "providerReviewedOn": "2026-11-26",
-      "providerStatus": "Running",
+      "providerReviewedOn": "2026-12-02",
+      "providerStatus": "To Be Determined",
       "seasons": [
         {
           "season": 2,
           "total": 8,
           "totalKnown": true,
-          "note": "Parte 2 · ocho capítulos confirmados. HBO Max España confirma la temporada completa el 27/11/2026; calendario semanal previo de TVmaze. Hora y títulos específicos sin publicar.",
-          "releasedEpisodes": 7,
+          "note": "Parte 2 completa · 8/8 capítulos desde el 27/11/2026, según HBO Max España. Hora y títulos específicos pendientes; continuidad sin anunciar.",
+          "releasedEpisodes": 8,
           "available": true
         }
       ],
-      "dataNote": "HBO Max España confirma en su nota del 23/11 que los ocho capítulos estarán disponibles el 27/11. Se conserva el calendario semanal histórico de TVmaze; la última fecha pasa a confirmación oficial. El proveedor sigue sin publicar títulos específicos de T2 y no se asigna una hora de estreno."
+      "dataNote": "HBO Max España confirma los ocho capítulos de Parte 2 disponibles desde el 27/11/2026. TVmaze pasa a continuidad pendiente. Se conserva el calendario semanal histórico; los ocho títulos específicos siguen sin publicarse en el proveedor y no se asigna una hora de estreno.",
+      "status": "Temporada 2 completa · 8/8 capítulos disponibles · continuidad pendiente de anuncio",
+      "renewalNote": "Continuidad pendiente de anuncio"
     },
     "wonkas-the-golden-ticket": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · reality de Willy Wonka y final de temporada",
           "url": "https://www.netflix.com/tudum/articles/the-golden-ticket-season-1-release-date-news"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "friends": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "JustWatch · disponibilidad en España",
           "url": "https://www.justwatch.com/es/serie/friends"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "el-problema-final": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · miniserie de cuatro capítulos",
           "url": "https://about.netflix.com/es_es/news/netflix-reveals-the-trailer-for-the-final-problem"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "perdiendo-el-juicio": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Antena 3 · segunda temporada confirmada",
@@ -384,22 +386,22 @@ const RELEASE_REVIEW = {
           "url": "https://www.grupoboomerangtv.com/es/noticias/perdiendo-el-juicio-triunfa-en-netflix-y-se-mantiene-en-el-top-10-global"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "oasis": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · ficha oficial",
           "url": "https://www.netflix.com/title/81734907"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "nobody-wants-this": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · diez capítulos de la temporada 3 el 22 de octubre",
@@ -411,7 +413,7 @@ const RELEASE_REVIEW = {
         }
       ],
       "trackingSeason": 3,
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "seasons": [
         {
@@ -476,7 +478,7 @@ const RELEASE_REVIEW = {
       "description": "Comedia romántica · Netflix · tres temporadas completas y 30 capítulos disponibles. Netflix confirma una cuarta temporada el 06/11/2026; fecha y número de capítulos pendientes."
     },
     "the-four-seasons": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · temporada 3 en rodaje",
@@ -507,12 +509,12 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "status": "2 temporadas completas · temporada 3 en rodaje · 8 capítulos previstos según TVmaze · fecha pendiente"
     },
     "big-mistakes": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · temporada 2 en rodaje",
@@ -525,11 +527,11 @@ const RELEASE_REVIEW = {
           "note": "Segunda temporada en rodaje · fecha y capítulos pendientes"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "black-doves": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · estreno de la temporada 2 el 5 de noviembre",
@@ -573,31 +575,31 @@ const RELEASE_REVIEW = {
           "note": "Temporada 2 completa desde el 05/11/2026 · seis capítulos y títulos registrados en TVmaze; estreno confirmado por Netflix · hora sin confirmar"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined",
       "description": "Thriller de espías · Netflix · dos temporadas completas de seis capítulos. La T2 está disponible desde el 05/11/2026; títulos y recuento registrados en TVmaze. Tercera temporada sin anunciar.",
       "renewalNote": "Temporada 3 sin anunciar"
     },
     "obliterated": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · ficha oficial",
           "url": "https://www.netflix.com/title/81413928"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "worst-roommate-ever": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "sources": [
         {
           "label": "Netflix · ficha oficial",
           "url": "https://www.netflix.com/title/81031682"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "koh-lanta": {
@@ -1330,8 +1332,8 @@ const RELEASE_REVIEW = {
           "url": "https://tf1pro.com/programmes/diffusion/2026-11-17-2110-koh-lanta"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "big-brother-us": {
@@ -2475,8 +2477,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.cbs.com/shows/video/ALVE01KV9H9F4REX5SESVBX97DSCQA/?p=1"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "wednesday": {
@@ -2493,8 +2495,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.netflix.com/tudum/articles/wednesday-season-3-release-date"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "love-is-blind-us": {
@@ -2570,8 +2572,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.netflix.com/tudum/articles/love-is-blind-season-11-release-date-news"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "the-traitors-us": {
@@ -2788,8 +2790,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.nbc.com/nbc-insider/the-traitors-new-blood-season-2-on-nbc"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "dataNote": "Se conserva la numeración del seguimiento: New Blood T1 es T5 de la app y la edición con famosos T5 de Peacock es T6. Peacock publica las doce entregas, incluida la reunión, entre el 14/01 y el 18/03 de Estados Unidos. Horarios a las 21:00 de Nueva York convertidos a Madrid; el cambio de hora estadounidense adelanta el final a las 02:00. La reunión conserva el día de emisión convertido a Madrid, sin inventar su hora exacta. New Blood T2 está renovada para 2027 por NBC, sin asignarla a una temporada numerada de la app."
     },
@@ -2809,7 +2811,7 @@ const RELEASE_REVIEW = {
           "url": "https://media.netflix.com/en/only-on-netflix/80994082"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -2935,7 +2937,7 @@ const RELEASE_REVIEW = {
           "available": true
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined",
       "description": "Thriller de atracos · Netflix · cuatro partes y 25 capítulos. Los ocho capítulos de la parte 4 están disponibles desde el 23/10/2026; nueva parte sin anunciar.",
       "renewalNote": "Nueva parte sin anunciar"
@@ -2990,9 +2992,9 @@ const RELEASE_REVIEW = {
               "title": "Now You See Me"
             }
           ],
-          "note": "T2 en emisión · diez capítulos registrados en TVmaze. Paramount+ confirma las cinco primeras fechas, del 30/10 al 27/11; las posteriores proceden del proveedor, sin hora. Títulos 5–8 corregidos por número de capítulo. SkyShowtime España: estreno el 31/10 y capítulos semanales.",
+          "note": "T2 en emisión · 5/10 capítulos a fecha de revisión. Paramount+ confirma las seis primeras fechas, hasta el 04/12; las posteriores proceden de TVmaze, sin hora. SkyShowtime España: estreno el 31/10 y capítulos semanales.",
           "available": true,
-          "releasedEpisodes": 4
+          "releasedEpisodes": 5
         },
         {
           "season": 1,
@@ -3020,10 +3022,10 @@ const RELEASE_REVIEW = {
           "url": "https://blog.telecable.es/contenidos-destacados-television-octubre-2026/"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
-      "dataNote": "Paramount+ confirma las cinco primeras fechas individuales de T2, hasta el 27/11/2026. TVmaze corrige los títulos 5–8 por número de capítulo: Out of the Past, Panic Attack, Game On y Rule Number One. Las fechas posteriores se atribuyen al proveedor, sin usar sus marcas automáticas de mediodía como horarios. La emisión de Paramount+ en Estados Unidos se distingue del estreno semanal en SkyShowtime España desde el 31/10."
+      "dataNote": "Paramount+ confirma las seis primeras fechas individuales de T2, del 30/10 al 04/12/2026. Los títulos se conservan por temporada y número de TVmaze; las cuatro fechas posteriores se atribuyen al proveedor, sin usar sus marcas automáticas de mediodía como horarios. Cinco de diez capítulos ya han llegado a su fecha de estreno. La emisión estadounidense se distingue del estreno semanal en SkyShowtime España desde el 31/10."
     },
     "only-murders-in-the-building": {
       "trackingSeason": 6,
@@ -3074,7 +3076,7 @@ const RELEASE_REVIEW = {
               "title": "A Knight to Remember"
             }
           ],
-          "note": "Only Murders in London · estreno oficial: 08/12/2026. TVmaze registra 10 capítulos hasta el 09/02/2027; las fechas posteriores al estreno son del proveedor, pendientes de confirmación de la plataforma. Hora y disponibilidad específica en España pendientes.",
+          "note": "Only Murders in London · estreno doble el 08/12/2026 y segunda tanda doble el 15/12; diez capítulos registrados. Final oficial del 26/01/2027 en Disney+ Reino Unido. Capítulos 8–9 fechados por la pauta semanal, pendientes de confirmación individual. Sin hora ni disponibilidad española confirmadas.",
           "available": false,
           "releasedEpisodes": 0
         },
@@ -3158,11 +3160,24 @@ const RELEASE_REVIEW = {
         {
           "label": "Disney+ · anuncio oficial del estreno (Reino Unido)",
           "url": "https://press.disney.co.uk/news/emmy-award-winning-comedy-series-only-murders-in-the-building-returns-for-season-six-on-december-8th-on-disneyplus-"
+        },
+        {
+          "label": "Disney+ / Hulu · diciembre de 2026: estreno doble y nuevas entregas",
+          "url": "https://press.disneyplus.com/news/next-on-disney-plus-december-2026"
+        },
+        {
+          "label": "Disney+ Reino Unido · martes hasta la final del 26/01/2027",
+          "url": "https://press.disney.co.uk/news/murder-crosses-the-pond-in-the-trailer-and-key-art-of-only-murders-in-the-building-season-six-premiering-december-8-on-disneyplus"
+        },
+        {
+          "label": "FanBolt · desglose de las dos primeras tandas y de los siete primeros capítulos",
+          "url": "https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
-      "providerStatus": "Running"
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
+      "providerStatus": "Running",
+      "dataNote": "Disney+ / Hulu confirma el estreno doble del 08/12/2026. El desglose de FanBolt sitúa los capítulos 3–4 el 15/12, 5 el 22/12, 6 el 29/12 y 7 el 05/01/2027. Disney+ Reino Unido anuncia emisiones los martes hasta la final del 26/01. Los capítulos 8 y 9 se calculan para el 12 y 19/01 por esa pauta y quedan pendientes de confirmación individual. TVmaze aún mantiene una cadencia semanal desde el estreno y final el 09/02; esa discrepancia queda documentada. Los títulos se conservan según TVmaze por temporada y número. Hora y disponibilidad en España pendientes."
     },
     "ghosts-us": {
       "trackingSeason": 6,
@@ -3388,8 +3403,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.paramountplus.com/sneak-peak/ghosts-season-6-everything-you-need-to-know/"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "dataNote": "Los cuatro especiales conservan las posiciones 1–4 de T6. Paramount+ confirma el regreso regular el 21/01/2027 a las 20:30 ET y la segunda entrega el 25/01 a las 20:00 ET: 22/01 a las 02:30 y 26/01 a las 02:00 en Madrid. TVmaze registra otras once fechas hasta el 04/03 estadounidense, conservadas como datos del proveedor. Títulos de los capítulos regulares pendientes. Los horarios de CBS no confirman disponibilidad en España."
     },
@@ -3404,8 +3419,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.tvmaze.com/shows/78649/atasco/seasons"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "seasons": [
         {
@@ -3434,8 +3449,8 @@ const RELEASE_REVIEW = {
           "url": "https://about.netflix.com/es_es/news/alpha-males-films-its-sixth-and-final-season"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "a-good-girls-guide-to-murder": {
@@ -3445,7 +3460,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.netflix.com/tudum/articles/a-good-girls-guide-to-murder-season-3-cast-release-date-news"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 3,
@@ -3485,7 +3500,7 @@ const RELEASE_REVIEW = {
         }
       ],
       "status": "Temporada 3 final rodada · 4 capítulos confirmados · estreno en 2027 · fecha exacta pendiente",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "a-man-on-the-inside": {
@@ -3495,8 +3510,8 @@ const RELEASE_REVIEW = {
           "url": "https://www.netflix.com/tudum/articles/man-on-the-inside-season-3-cast-release-date-news"
         }
       ],
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "love-is-blind-uk": {
@@ -3506,7 +3521,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.netflix.com/tudum/articles/love-is-blind-uk-season-4-release-date-news"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 3,
@@ -3525,7 +3540,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "squid-game-the-challenge": {
@@ -3535,7 +3550,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.netflix.com/tudum/articles/squid-game-the-vip-challenge-celebrities-cast"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -3567,7 +3582,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "black-mirror": {
@@ -3577,7 +3592,7 @@ const RELEASE_REVIEW = {
           "url": "https://au.variety.com/2026/tv/global/netflix-black-mirror-season-8-legends-gordon-ramsay-39665/"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -3647,7 +3662,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "the-white-lotus": {
@@ -3661,7 +3676,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.tvinsider.com/1162885/"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -3700,7 +3715,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "your-friends-and-neighbors": {
@@ -3710,7 +3725,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.apple.com/tv-pr/news/2026/02/apples-hit-drama-your-friends-neighbors-starring-and-executive-produced-by-jon-hamm-lands-early-season-three-renewal/"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -3742,7 +3757,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "fargo": {
@@ -3752,7 +3767,7 @@ const RELEASE_REVIEW = {
           "url": "https://tvseriesfinale.com/tv-show/fargo-season-six-has-the-fx-anthology-series-been-cancelled-or-renewed/"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -3831,7 +3846,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "les-traitres-m6": {
@@ -3841,7 +3856,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.ozap.com/actu/les-traitres-m6-devoile-la-toute-premiere-bande-annonce-de-la-saison-7-qui-sera-a-voir-prochainement/655910"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -3920,7 +3935,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "l-agence-immobilier-de-luxe-en-famille": {
@@ -3930,7 +3945,7 @@ const RELEASE_REVIEW = {
           "url": "https://serieously.ouest-france.fr/lagence-tmc-renouvelee-pour-une-saison-7-le-gros-changement-annonce-par-valentin-kretz/"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4009,7 +4024,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "loups-garous-canal-plus": {
@@ -4019,7 +4034,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.leparisien.fr/culture-loisirs/tv/on-a-deja-commence-a-travailler-sur-la-saison-3-la-recette-gagnante-de-loups-garous-sur-canal-12-02-2026-2JNFN7ZKKNBR3ANJG2KXNGQPQE.php"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4050,7 +4065,7 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "the-circle-us": {
@@ -4076,7 +4091,7 @@ const RELEASE_REVIEW = {
           "url": "https://www.hulu.com/series/the-circle-9b7eb48e-e6a1-429a-a5af-6f7202b540d4"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4207,7 +4222,7 @@ const RELEASE_REVIEW = {
           "season": 8,
           "total": 16,
           "totalKnown": true,
-          "releasedEpisodes": 5,
+          "releasedEpisodes": 7,
           "available": true,
           "episodes": [
             {
@@ -4232,11 +4247,11 @@ const RELEASE_REVIEW = {
             },
             {
               "number": 6,
-              "title": "Episodio 6 · título pendiente"
+              "title": "Thanks for Nothing"
             },
             {
               "number": 7,
-              "title": "Episodio 7 · título pendiente"
+              "title": "America's Catfish"
             },
             {
               "number": 8,
@@ -4275,15 +4290,15 @@ const RELEASE_REVIEW = {
               "title": "Finale"
             }
           ],
-          "note": "T1 de Hulu, T8 en la app · 15 entregas según la pauta oficial, a las 03:00 de Madrid del miércoles al viernes desde el 18/11 durante cinco semanas. Final adicional del 18/12 y total de 16 registrados en TVmaze; final sin hora y España pendiente."
+          "note": "T1 de Hulu, T8 en la app · 7/16 capítulos a fecha de revisión. Quince entregas a las 03:00 de Madrid del miércoles al viernes durante cinco semanas. Final adicional del 18/12 y total de 16 según TVmaze; final sin hora. Títulos específicos 8–15 y disponibilidad en España pendientes."
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "trackingSeason": 8,
       "platform": "Netflix (T1–T7) / Hulu (Estados Unidos)",
       "description": "Reality de competición social · siete temporadas en Netflix y nueva etapa de Hulu presentada por Tinx. T1 de Hulu conservada como T8 en la app. Estreno el 18/11/2026 a las 03:00 de Madrid: emisiones de martes a jueves por la noche en Estados Unidos, durante cinco semanas. Final adicional registrado para el 18/12 en TVmaze, sin hora; disponibilidad en España sin anunciar.",
-      "dataNote": "Banijay / Hulu confirma el 17/11 en Estados Unidos y una entrega cada martes, miércoles y jueves durante cinco semanas a las 21:00 ET / 18:00 PT. En Madrid, las 15 entregas corresponden a las 03:00 del día siguiente. El total de 16 y la final adicional del 18/12 siguen atribuidos a TVmaze; la hora de la final y la disponibilidad en España no están anunciadas. Revisados los 16 registros: TVmaze publica los nombres de los capítulos 1–5; los capítulos 6–15 siguen sin título específico. Las cinco primeras entregas ya han llegado a su fecha de estreno en Madrid."
+      "dataNote": "Se han revisado los 16 registros de T8 (T1 de Hulu). TVmaze publica ahora los nombres de los capítulos 6 y 7: Thanks for Nothing y America's Catfish. Siete entregas han llegado a su fecha y hora de estreno en Madrid; los capítulos 8–15 siguen sin título específico. Se conserva la pauta oficial de Banijay / Hulu: martes a jueves durante cinco semanas a las 21:00 ET, las 03:00 del día siguiente en Madrid. El total de 16 y la final adicional del 18/12 se atribuyen a TVmaze; hora de la final y disponibilidad en España pendientes."
     },
     "the-beauty": {
       "sources": [
@@ -4296,7 +4311,7 @@ const RELEASE_REVIEW = {
           "url": "https://thegww.com/the-beauty-season-2-cast-released/"
         }
       ],
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4315,13 +4330,13 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "secret-story": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "dataNote": "Las emisiones históricas cuya fecha o numeración no se pudo contrastar siguen sin fecha en el calendario; se conserva tu seguimiento.",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended",
       "seasons": [
         {
@@ -4382,13 +4397,13 @@ const RELEASE_REVIEW = {
       ]
     },
     "muertos-sl": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "maximum-pleasure-guaranteed": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "sources": [
         {
@@ -4410,32 +4425,32 @@ const RELEASE_REVIEW = {
       ]
     },
     "lethally-blonde": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "deadly-influence": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "dynasty-2017": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "hacks": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "stranger-things": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "brain-games": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 9,
@@ -4484,17 +4499,17 @@ const RELEASE_REVIEW = {
         }
       ],
       "dataNote": "Se conservan los recopilatorios históricos ya incluidos en la app; los títulos sin registro suficiente permanecen pendientes. On the Road se identifica expresamente como programa aparte.",
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "section-de-recherches": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "lucifer": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended",
       "seasons": [
         {
@@ -4550,13 +4565,13 @@ const RELEASE_REVIEW = {
       "dataNote": "La reunión promocional The Lucifer Reunion Show se mantiene fuera de los diez capítulos regulares de la T4 y del calendario de capítulos."
     },
     "see-no-evil": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "on-the-case-with-paula-zahn": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running",
       "seasons": [
         {
@@ -4641,17 +4656,17 @@ const RELEASE_REVIEW = {
       "dataNote": "T25: 15 capítulos regulares y dos especiales al final (17 entregas). Se conserva la numeración guardada y se asocian las fechas por título para evitar desplazamientos."
     },
     "homicide-hunter-american-detective": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "loot": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "people-magazine-investigates": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 9,
@@ -4679,46 +4694,436 @@ const RELEASE_REVIEW = {
           "note": "13 capítulos regulares y dos especiales: The University of Cosmic Intelligence Cult (14/07/2026) y The Cult of the Soulful Journey (21/07/2026)."
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "poker-face-2023": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "upload": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "malcolm-in-the-middle": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "malcolm-lifes-still-unfair": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "modern-family": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
-      "providerStatus": "Ended"
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
+      "providerStatus": "Ended",
+      "seasons": [
+        {
+          "season": 11,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "New Kids on the Block"
+            },
+            {
+              "number": 2,
+              "title": "Snapped"
+            },
+            {
+              "number": 3,
+              "title": "Perfect Pairs"
+            },
+            {
+              "number": 4,
+              "title": "Pool Party"
+            },
+            {
+              "number": 5,
+              "title": "The Last Halloween"
+            },
+            {
+              "number": 6,
+              "title": "A Game of Chicken"
+            },
+            {
+              "number": 7,
+              "title": "The Last Thanksgiving"
+            },
+            {
+              "number": 8,
+              "title": "Tree's a Crowd"
+            },
+            {
+              "number": 9,
+              "title": "The Last Christmas"
+            },
+            {
+              "number": 10,
+              "title": "The Prescott"
+            },
+            {
+              "number": 11,
+              "title": "Legacy"
+            },
+            {
+              "number": 12,
+              "title": "Dead on a Rival"
+            },
+            {
+              "number": 13,
+              "title": "Paris"
+            },
+            {
+              "number": 14,
+              "title": "Spuds"
+            },
+            {
+              "number": 15,
+              "title": "Baby Steps"
+            },
+            {
+              "number": 16,
+              "title": "I'm Going to Miss This"
+            },
+            {
+              "number": 17,
+              "title": "Finale Part 1"
+            },
+            {
+              "number": 18,
+              "title": "Finale Part 2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ABC · título original de T6C2: Do Not Push",
+          "url": "https://abc.com/news/2ba7e276-ff02-4db2-a033-d34b6b72d36e/category/727715"
+        }
+      ]
     },
     "como-conoci-a-vuestra-madre": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
-      "providerStatus": "Ended"
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
+      "providerStatus": "Ended",
+      "seasons": [
+        {
+          "season": 7,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "The Best Man"
+            },
+            {
+              "number": 2,
+              "title": "The Naked Truth"
+            },
+            {
+              "number": 3,
+              "title": "Ducky Tie"
+            },
+            {
+              "number": 4,
+              "title": "The Stinson Missile Crisis"
+            },
+            {
+              "number": 5,
+              "title": "Field Trip"
+            },
+            {
+              "number": 6,
+              "title": "Mystery vs. History"
+            },
+            {
+              "number": 7,
+              "title": "Noretta"
+            },
+            {
+              "number": 8,
+              "title": "The Slutty Pumpkin Returns"
+            },
+            {
+              "number": 9,
+              "title": "Disaster Averted"
+            },
+            {
+              "number": 10,
+              "title": "Tick, Tick, Tick"
+            },
+            {
+              "number": 11,
+              "title": "The Rebound Girl"
+            },
+            {
+              "number": 12,
+              "title": "Symphony of Illumination"
+            },
+            {
+              "number": 13,
+              "title": "Tailgate"
+            },
+            {
+              "number": 14,
+              "title": "46 Minutes"
+            },
+            {
+              "number": 15,
+              "title": "The Burning Beekeeper"
+            },
+            {
+              "number": 16,
+              "title": "The Drunk Train"
+            },
+            {
+              "number": 17,
+              "title": "No Pressure"
+            },
+            {
+              "number": 18,
+              "title": "Karma"
+            },
+            {
+              "number": 19,
+              "title": "The Broath"
+            },
+            {
+              "number": 20,
+              "title": "Trilogy Time"
+            },
+            {
+              "number": 21,
+              "title": "Now We're Even"
+            },
+            {
+              "number": 22,
+              "title": "Good Crazy"
+            },
+            {
+              "number": 23,
+              "title": "The Magician's Code (1)"
+            },
+            {
+              "number": 24,
+              "title": "The Magician's Code (2)"
+            }
+          ]
+        },
+        {
+          "season": 8,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Farhampton"
+            },
+            {
+              "number": 2,
+              "title": "The Pre-Nup"
+            },
+            {
+              "number": 3,
+              "title": "Nannies"
+            },
+            {
+              "number": 4,
+              "title": "Who Wants to Be a Godparent?"
+            },
+            {
+              "number": 5,
+              "title": "The Autumn of Break-Ups"
+            },
+            {
+              "number": 6,
+              "title": "Splitsville"
+            },
+            {
+              "number": 7,
+              "title": "The Stamp Tramp"
+            },
+            {
+              "number": 8,
+              "title": "Twelve Horny Women"
+            },
+            {
+              "number": 9,
+              "title": "Lobster Crawl"
+            },
+            {
+              "number": 10,
+              "title": "The Over-Correction"
+            },
+            {
+              "number": 11,
+              "title": "The Final Page (1)"
+            },
+            {
+              "number": 12,
+              "title": "The Final Page (2)"
+            },
+            {
+              "number": 13,
+              "title": "Band or DJ?"
+            },
+            {
+              "number": 14,
+              "title": "Ring Up!"
+            },
+            {
+              "number": 15,
+              "title": "P.S. I Love You"
+            },
+            {
+              "number": 16,
+              "title": "Bad Crazy"
+            },
+            {
+              "number": 17,
+              "title": "The Ashtray"
+            },
+            {
+              "number": 18,
+              "title": "Weekend at Barney's"
+            },
+            {
+              "number": 19,
+              "title": "The Fortress"
+            },
+            {
+              "number": 20,
+              "title": "The Time Travelers"
+            },
+            {
+              "number": 21,
+              "title": "Romeward Bound"
+            },
+            {
+              "number": 22,
+              "title": "The Bro Mitzvah"
+            },
+            {
+              "number": 23,
+              "title": "Something Old"
+            },
+            {
+              "number": 24,
+              "title": "Something New"
+            }
+          ]
+        },
+        {
+          "season": 9,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "The Locket"
+            },
+            {
+              "number": 2,
+              "title": "Coming Back"
+            },
+            {
+              "number": 3,
+              "title": "Last Time in New York"
+            },
+            {
+              "number": 4,
+              "title": "The Broken Code"
+            },
+            {
+              "number": 5,
+              "title": "The Poker Game"
+            },
+            {
+              "number": 6,
+              "title": "Knight Vision"
+            },
+            {
+              "number": 7,
+              "title": "No Questions Asked"
+            },
+            {
+              "number": 8,
+              "title": "The Lighthouse"
+            },
+            {
+              "number": 9,
+              "title": "Platonish"
+            },
+            {
+              "number": 10,
+              "title": "Mom and Dad"
+            },
+            {
+              "number": 11,
+              "title": "Bedtime Stories"
+            },
+            {
+              "number": 12,
+              "title": "The Rehearsal Dinner"
+            },
+            {
+              "number": 13,
+              "title": "Bass Player Wanted"
+            },
+            {
+              "number": 14,
+              "title": "Slapsgiving 3: Slappointment in Slapmarra"
+            },
+            {
+              "number": 15,
+              "title": "Unpause"
+            },
+            {
+              "number": 16,
+              "title": "How Your Mother Met Me"
+            },
+            {
+              "number": 17,
+              "title": "Sunrise"
+            },
+            {
+              "number": 18,
+              "title": "Rally"
+            },
+            {
+              "number": 19,
+              "title": "Vesuvius"
+            },
+            {
+              "number": 20,
+              "title": "Daisy"
+            },
+            {
+              "number": 21,
+              "title": "Gary Blauman"
+            },
+            {
+              "number": 22,
+              "title": "The End of the Aisle"
+            },
+            {
+              "number": 23,
+              "title": "Last Forever (1)"
+            },
+            {
+              "number": 24,
+              "title": "Last Forever (2)"
+            }
+          ]
+        }
+      ]
     },
     "love-is-blind-france": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "the-ultimatum-marry-or-move-on-us": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 4,
@@ -4736,76 +5141,76 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "the-ultimatum-france": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "perfect-match": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "recale": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "mean-girl-murders": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "american-monster": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "criminal-confessions": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "severance": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "big-little-lies": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "josephine-ange-gardien": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "camping-paradis": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "csi-miami": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "the-green-glove-gang": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "loki": {
-      "reviewedOn": "2026-11-26",
-      "providerReviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "grotesquerie": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4823,11 +5228,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "squid-game": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4867,11 +5272,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "westworld": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -4930,11 +5335,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "dexter": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5073,11 +5478,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "dexter-new-blood": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5095,11 +5500,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "scream-queens": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5135,11 +5540,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "celebrity-hunted-france": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5153,11 +5558,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "To Be Determined"
     },
     "travelers-2016": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5209,11 +5614,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "space-force": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5243,11 +5648,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "en-place": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5272,11 +5677,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     },
     "schitts-creek": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5389,11 +5794,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "summertime": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5435,11 +5840,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "what-we-do-in-the-shadows": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "seasons": [
         {
           "season": 1,
@@ -5533,11 +5938,11 @@ const RELEASE_REVIEW = {
           ]
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
     "rooster": {
-      "reviewedOn": "2026-11-26",
+      "reviewedOn": "2026-12-02",
       "status": "Temporada 1 completa · temporada 2 renovada · fecha de estreno pendiente",
       "seasons": [
         {
@@ -5566,7 +5971,7 @@ const RELEASE_REVIEW = {
           "url": "https://press-spain.max.com/post/hbo-renueva-rooster-la-comedia-mas-vista-en-mas-de-una-decada-pr"
         }
       ],
-      "providerReviewedOn": "2026-11-26",
+      "providerReviewedOn": "2026-12-02",
       "providerStatus": "Running"
     }
   },
@@ -6179,12 +6584,13 @@ const RELEASE_REVIEW = {
     ]
   },
   "calendarComplete": true,
-  "fullReviewedOn": "2026-11-26",
+  "fullReviewedOn": "2026-12-02",
   "reviewScope": "full",
   "reviewedSeriesCount": 101,
   "reviewedSeriesIds": [
     "koh-lanta",
     "secret-story",
+    "lol-qui-rit-sort-france",
     "el-plan-del-diablo",
     "the-righteous-gemstones",
     "grande-de-espana",
@@ -6282,8 +6688,7 @@ const RELEASE_REVIEW = {
     "the-circle-us",
     "summertime",
     "what-we-do-in-the-shadows",
-    "rooster",
-    "lol-qui-rit-sort-france"
+    "rooster"
   ],
   "events": [
     {"serieId":"the-righteous-gemstones","serie":"The Righteous Gemstones","season":1,"episode":1,"date":"2019-08-19","title":"The Righteous Gemstones","platform":"HBO (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1677253/the-righteous-gemstones-1x01-the-righteous-gemstones","releaseAt":"2019-08-19T02:00:00+00:00"},
@@ -8521,8 +8926,8 @@ const RELEASE_REVIEW = {
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":6,"episode":5,"date":"2012-05-10","title":"Les mailles du filet","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1417395/section-de-recherches-6x05-les-mailles-du-filet","releaseAt":"2012-05-10T18:50:00+00:00"},
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":6,"episode":6,"date":"2012-05-10","title":"La rançon du succès","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1417396/section-de-recherches-6x06-la-rancon-du-succes","releaseAt":"2012-05-10T18:50:00+00:00"},
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":14,"episode":6,"date":"2012-05-11","title":"La Revanche des Héros - Episode 6","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/820807/koh-lanta-14x06-la-revanche-des-heros-episode-6","releaseAt":"2012-05-11T18:45:00+00:00"},
-    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":7,"episode":23,"date":"2012-05-15","title":"The Magician's Code","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12443/how-i-met-your-mother-7x23-the-magicians-code-1","releaseAt":"2012-05-15T00:00:00+00:00"},
-    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":7,"episode":24,"date":"2012-05-15","title":"The Magician's Code","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12444/how-i-met-your-mother-7x24-the-magicians-code-2","releaseAt":"2012-05-15T00:30:00+00:00"},
+    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":7,"episode":23,"date":"2012-05-15","title":"The Magician's Code (1)","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12443/how-i-met-your-mother-7x23-the-magicians-code-1","releaseAt":"2012-05-15T00:00:00+00:00"},
+    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":7,"episode":24,"date":"2012-05-15","title":"The Magician's Code (2)","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12444/how-i-met-your-mother-7x24-the-magicians-code-2","releaseAt":"2012-05-15T00:30:00+00:00"},
     {"serieId":"modern-family","serie":"Modern Family","season":3,"episode":23,"date":"2012-05-17","title":"Tableau Vivant","platform":"ABC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/4652/modern-family-3x23-tableau-vivant","releaseAt":"2012-05-17T01:00:00+00:00"},
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":6,"episode":7,"date":"2012-05-17","title":"À corps perdu","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1417397/section-de-recherches-6x07-a-corps-perdu","releaseAt":"2012-05-17T18:50:00+00:00"},
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":6,"episode":8,"date":"2012-05-17","title":"Dernier tango","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1417398/section-de-recherches-6x08-dernier-tango","releaseAt":"2012-05-17T18:50:00+00:00"},
@@ -8620,8 +9025,8 @@ const RELEASE_REVIEW = {
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":15,"episode":7,"date":"2012-12-14","title":"Malaisie - Episode 07 - Réunification","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/820817/koh-lanta-15x07-malaisie-episode-07-reunification","releaseAt":"2012-12-14T19:45:00+00:00"},
     {"serieId":"dexter","serie":"Dexter","season":7,"episode":12,"date":"2012-12-17","title":"Surprise, Motherfucker!","platform":"Paramount+ with Showtime (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/11679/dexter-7x12-surprise-motherfucker","releaseAt":"2012-12-17T02:00:00+00:00"},
     {"serieId":"on-the-case-with-paula-zahn","serie":"On the Case with Paula Zahn","season":7,"episode":1,"date":"2012-12-17","title":"A Tale Tell Call","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/289099/on-the-case-with-paula-zahn-7x01-a-tale-tell-call","releaseAt":"2012-12-17T03:00:00+00:00"},
-    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":8,"episode":11,"date":"2012-12-18","title":"The Final Page","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12455/how-i-met-your-mother-8x11-the-final-page-1","releaseAt":"2012-12-18T01:00:00+00:00"},
-    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":8,"episode":12,"date":"2012-12-18","title":"The Final Page","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12456/how-i-met-your-mother-8x12-the-final-page-2","releaseAt":"2012-12-18T01:30:00+00:00"},
+    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":8,"episode":11,"date":"2012-12-18","title":"The Final Page (1)","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12455/how-i-met-your-mother-8x11-the-final-page-1","releaseAt":"2012-12-18T01:00:00+00:00"},
+    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":8,"episode":12,"date":"2012-12-18","title":"The Final Page (2)","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12456/how-i-met-your-mother-8x12-the-final-page-2","releaseAt":"2012-12-18T01:30:00+00:00"},
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":15,"episode":8,"date":"2012-12-21","title":"Malaisie - Episode 08","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/820818/koh-lanta-15x08-malaisie-episode-08","releaseAt":"2012-12-21T19:45:00+00:00"},
     {"serieId":"on-the-case-with-paula-zahn","serie":"On the Case with Paula Zahn","season":7,"episode":2,"date":"2012-12-24","title":"Painful Memories","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/289100/on-the-case-with-paula-zahn-7x02-painful-memories","releaseAt":"2012-12-24T03:00:00+00:00"},
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":15,"episode":9,"date":"2012-12-28","title":"Malaisie - Episode 09","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/820819/koh-lanta-15x09-malaisie-episode-09","releaseAt":"2012-12-28T19:45:00+00:00"},
@@ -8854,8 +9259,8 @@ const RELEASE_REVIEW = {
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":8,"episode":9,"date":"2014-03-27","title":"Cyrano","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1416866/section-de-recherches-8x09-cyrano","releaseAt":"2014-03-27T19:50:00+00:00"},
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":8,"episode":10,"date":"2014-03-27","title":"Balles à blanc","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1416867/section-de-recherches-8x10-balles-a-blanc","releaseAt":"2014-03-27T19:50:00+00:00"},
     {"serieId":"on-the-case-with-paula-zahn","serie":"On the Case with Paula Zahn","season":9,"episode":14,"date":"2014-03-31","title":"She Wasn't Alone","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/289142/on-the-case-with-paula-zahn-9x14-she-wasnt-alone","releaseAt":"2014-03-31T02:00:00+00:00"},
-    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":9,"episode":23,"date":"2014-04-01","title":"Last Forever","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12491/how-i-met-your-mother-9x23-last-forever-1","releaseAt":"2014-04-01T00:00:00+00:00"},
-    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":9,"episode":24,"date":"2014-04-01","title":"Last Forever","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12492/how-i-met-your-mother-9x24-last-forever-2","releaseAt":"2014-04-01T00:30:00+00:00"},
+    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":9,"episode":23,"date":"2014-04-01","title":"Last Forever (1)","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12491/how-i-met-your-mother-9x23-last-forever-1","releaseAt":"2014-04-01T00:00:00+00:00"},
+    {"serieId":"como-conoci-a-vuestra-madre","serie":"Cómo conocí a vuestra madre","season":9,"episode":24,"date":"2014-04-01","title":"Last Forever (2)","platform":"CBS (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/12492/how-i-met-your-mother-9x24-last-forever-2","releaseAt":"2014-04-01T00:30:00+00:00"},
     {"serieId":"modern-family","serie":"Modern Family","season":5,"episode":19,"date":"2014-04-03","title":"A Hard Jay's Night","platform":"ABC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/4731/modern-family-5x19-a-hard-jays-night","releaseAt":"2014-04-03T01:00:00+00:00"},
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":8,"episode":11,"date":"2014-04-03","title":"Haute tension","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1416868/section-de-recherches-8x11-haute-tension","releaseAt":"2014-04-03T18:50:00+00:00"},
     {"serieId":"section-de-recherches","serie":"Section de recherches","season":8,"episode":12,"date":"2014-04-03","title":"Le prix du palace","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1416869/section-de-recherches-8x12-le-prix-du-palace","releaseAt":"2014-04-03T18:50:00+00:00"},
@@ -10306,9 +10711,9 @@ const RELEASE_REVIEW = {
     {"serieId":"dynasty-2017","serie":"Dynasty (2017)","season":3,"episode":16,"date":"2020-04-04","title":"Is the Next Surgery on the House?","platform":"The CW (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1824889/dynasty-3x16-is-the-next-surgery-on-the-house","releaseAt":"2020-04-04T01:00:00+00:00"},
     {"serieId":"westworld","serie":"Westworld","season":3,"episode":4,"date":"2020-04-06","title":"The Mother of Exiles","platform":"HBO (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1800148/westworld-3x04-the-mother-of-exiles","releaseAt":"2020-04-06T01:00:00+00:00"},
     {"serieId":"schitts-creek","serie":"Schitt's Creek","season":6,"episode":14,"date":"2020-04-08","title":"Happy Ending","platform":"CBC (Canadá)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1816397/schitts-creek-6x14-happy-ending","releaseAt":"2020-04-07T23:00:00+00:00"},
-    {"serieId":"modern-family","serie":"Modern Family","season":11,"episode":17,"date":"2020-04-09","title":"Finale","platform":"ABC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1809501/modern-family-11x17-finale-part-1","releaseAt":"2020-04-09T01:00:00+00:00"},
+    {"serieId":"modern-family","serie":"Modern Family","season":11,"episode":17,"date":"2020-04-09","title":"Finale Part 1","platform":"ABC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1809501/modern-family-11x17-finale-part-1","releaseAt":"2020-04-09T01:00:00+00:00"},
     {"serieId":"see-no-evil","serie":"See No Evil","season":6,"episode":3,"date":"2020-04-09","title":"Run for the Door","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1818163/see-no-evil-6x03-run-for-the-door","releaseAt":"2020-04-09T01:00:00+00:00"},
-    {"serieId":"modern-family","serie":"Modern Family","season":11,"episode":18,"date":"2020-04-09","title":"Finale","platform":"ABC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1809502/modern-family-11x18-finale-part-2","releaseAt":"2020-04-09T01:30:00+00:00"},
+    {"serieId":"modern-family","serie":"Modern Family","season":11,"episode":18,"date":"2020-04-09","title":"Finale Part 2","platform":"ABC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1809502/modern-family-11x18-finale-part-2","releaseAt":"2020-04-09T01:30:00+00:00"},
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":24,"episode":7,"date":"2020-04-10","title":"L'Île des héros - Episode 7","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3173950/koh-lanta-24x07-lile-des-heros-episode-7","releaseAt":"2020-04-10T18:45:00+00:00"},
     {"serieId":"dynasty-2017","serie":"Dynasty (2017)","season":3,"episode":17,"date":"2020-04-11","title":"She Cancelled...","platform":"The CW (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1824890/dynasty-3x17-she-cancelled","releaseAt":"2020-04-11T01:00:00+00:00"},
     {"serieId":"westworld","serie":"Westworld","season":3,"episode":5,"date":"2020-04-13","title":"Genre","platform":"HBO (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1800149/westworld-3x05-genre","releaseAt":"2020-04-13T01:00:00+00:00"},
@@ -13078,18 +13483,18 @@ const RELEASE_REVIEW = {
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":34,"episode":13,"date":"2026-11-17","title":"All Stars - Épisode 13 : La finale","platform":"TF1 (Francia)","sourceKind":"official","sourceUrl":"https://tf1pro.com/programmes/diffusion/2026-11-17-2110-koh-lanta","note":"TF1 · emisión a las 21:10 de París y Madrid · final anunciada oficialmente","releaseAt":"2026-11-17T20:10:00Z"},
     {"serieId":"the-traitors-us","serie":"The Traitors (USA)","season":5,"episode":11,"date":"2026-11-20","title":"I'm Fighting Till the End","platform":"NBC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3772252/the-traitors-5x11-im-fighting-till-the-end","releaseAt":"2026-11-20T01:00:00+00:00","note":"Fecha y hora registradas en TVmaze · NBC (Estados Unidos); Peacock al día siguiente de la emisión estadounidense"},
     {"serieId":"the-traitors-us","serie":"The Traitors (USA)","season":5,"episode":12,"date":"2026-11-20","title":"Who Do You Truly Trust?","platform":"NBC (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3772253/the-traitors-5x12-who-do-you-truly-trust","releaseAt":"2026-11-20T02:00:00+00:00","note":"Fecha y hora registradas en TVmaze · NBC (Estados Unidos); Peacock al día siguiente de la emisión estadounidense"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":1,"date":"2026-12-08","title":"Changing of the Guard","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://press.disney.co.uk/news/emmy-award-winning-comedy-series-only-murders-in-the-building-returns-for-season-six-on-december-8th-on-disneyplus-","note":"Fecha de estreno anunciada por la plataforma · hora y disponibilidad específica en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":1,"date":"2026-12-08","title":"Changing of the Guard","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://press.disneyplus.com/news/next-on-disney-plus-december-2026","note":"Estreno doble confirmado por Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
     {"date":"2026-12-11","episode":3,"title":"Died Hard: A Ghosts Christmas Special - Part One","serieId":"ghosts-us","serie":"Ghosts (US)","platform":"CBS (Estados Unidos)","season":6,"releaseAt":"2026-12-11T02:00:00Z","note":"Horario de Madrid · fecha de disponibilidad en España pendiente","sourceKind":"official","sourceUrl":"https://www.paramountpressexpress.com/cbs-entertainment/shows/ghosts/"},
     {"date":"2026-12-11","episode":4,"title":"Died Hard: A Ghosts Christmas Special - Part Two","serieId":"ghosts-us","serie":"Ghosts (US)","platform":"CBS (Estados Unidos)","season":6,"releaseAt":"2026-12-11T02:30:00Z","note":"Horario de Madrid · fecha de disponibilidad en España pendiente","sourceKind":"official","sourceUrl":"https://www.paramountpressexpress.com/cbs-entertainment/shows/ghosts/"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":2,"date":"2026-12-15","title":"The Girl with the Curls","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714463/only-murders-in-the-building-6x02-the-girl-with-the-curls","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":3,"date":"2026-12-22","title":"The Hothouse Flower","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714464/only-murders-in-the-building-6x03-the-hothouse-flower","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":4,"date":"2026-12-29","title":"Doubles","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714468/only-murders-in-the-building-6x04-doubles","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":5,"date":"2027-01-05","title":"Forced Perspective","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":6,"date":"2027-01-12","title":"London Bridges","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714480/only-murders-in-the-building-6x06-london-bridges","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":7,"date":"2027-01-19","title":"The Country House","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714485/only-murders-in-the-building-6x07-the-country-house","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":8,"date":"2027-01-26","title":"Common as Muck","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714490/only-murders-in-the-building-6x08-common-as-muck","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":9,"date":"2027-02-02","title":"McKenzie Friends","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714495/only-murders-in-the-building-6x09-mckenzie-friends","note":"Fecha registrada en TVmaze · hora pendiente"},
-    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":10,"date":"2027-02-09","title":"A Knight to Remember","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3714501/only-murders-in-the-building-6x10-a-knight-to-remember","note":"Fecha registrada en TVmaze · hora pendiente"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":2,"date":"2026-12-08","title":"The Girl with the Curls","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://press.disneyplus.com/news/next-on-disney-plus-december-2026","note":"Estreno doble confirmado por Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":3,"date":"2026-12-15","title":"The Hothouse Flower","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/","note":"Tanda y número de capítulo contrastados con FanBolt y los anuncios de Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":4,"date":"2026-12-15","title":"Doubles","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/","note":"Tanda y número de capítulo contrastados con FanBolt y los anuncios de Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":5,"date":"2026-12-22","title":"Forced Perspective","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/","note":"Tanda y número de capítulo contrastados con FanBolt y los anuncios de Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":6,"date":"2026-12-29","title":"London Bridges","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/","note":"Tanda y número de capítulo contrastados con FanBolt y los anuncios de Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":7,"date":"2027-01-05","title":"The Country House","platform":"Hulu (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.fanbolt.com/187839/only-murders-in-the-building-season-6-release-schedule/","note":"Tanda y número de capítulo contrastados con FanBolt y los anuncios de Disney+ / Hulu · fecha estadounidense; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":8,"date":"2027-01-12","title":"Common as Muck","platform":"Disney+ (Reino Unido)","sourceKind":"provider","sourceUrl":"https://press.disney.co.uk/news/murder-crosses-the-pond-in-the-trailer-and-key-art-of-only-murders-in-the-building-season-six-premiering-december-8-on-disneyplus","note":"Fecha calculada por la pauta semanal de martes, tras las dos tandas dobles, hasta la final oficial del 26/01 · pendiente de confirmación individual; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":9,"date":"2027-01-19","title":"McKenzie Friends","platform":"Disney+ (Reino Unido)","sourceKind":"provider","sourceUrl":"https://press.disney.co.uk/news/murder-crosses-the-pond-in-the-trailer-and-key-art-of-only-murders-in-the-building-season-six-premiering-december-8-on-disneyplus","note":"Fecha calculada por la pauta semanal de martes, tras las dos tandas dobles, hasta la final oficial del 26/01 · pendiente de confirmación individual; hora y disponibilidad en España pendientes"},
+    {"serieId":"only-murders-in-the-building","serie":"Only Murders in the Building","season":6,"episode":10,"date":"2027-01-26","title":"A Knight to Remember","platform":"Disney+ (Reino Unido)","sourceKind":"official","sourceUrl":"https://press.disney.co.uk/news/murder-crosses-the-pond-in-the-trailer-and-key-art-of-only-murders-in-the-building-season-six-premiering-december-8-on-disneyplus","note":"Final del 26/01/2027 anunciada por Disney+ Reino Unido · hora y disponibilidad en España pendientes"},
     {"serieId":"furia","serie":"Furia","season":2,"episode":4,"platform":"HBO Max","date":"2026-10-30","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3791999/furia-2x04-episode-4","note":"Fecha registrada en TVmaze · hora pendiente","title":"Episodio 4 · título pendiente"},
     {"serieId":"furia","serie":"Furia","season":2,"episode":5,"platform":"HBO Max","date":"2026-11-06","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3792000/furia-2x05-episode-5","note":"Fecha registrada en TVmaze · hora pendiente","title":"Episodio 5 · título pendiente"},
     {"serieId":"furia","serie":"Furia","season":2,"episode":6,"platform":"HBO Max","date":"2026-11-13","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3792001/furia-2x06-episode-6","note":"Fecha registrada en TVmaze · hora pendiente","title":"Episodio 6 · título pendiente"},
@@ -13098,7 +13503,7 @@ const RELEASE_REVIEW = {
     {"serieId":"love-is-blind-us","serie":"Love Is Blind (USA)","season":11,"episode":13,"platform":"Netflix","date":"2026-11-09","sourceKind":"official","sourceUrl":"https://www.netflix.com/tudum/articles/love-is-blind-season-11-release-date-news","note":"Reunión anunciada por Netflix para el 08/11 a las 21:00 de Nueva York · 09/11 a las 03:00 en Madrid","releaseAt":"2026-11-09T02:00:00Z","title":"The Reunion"},
     {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":4,"platform":"Paramount+ (Estados Unidos)","date":"2026-11-20","sourceKind":"official","sourceUrl":"https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/","note":"Fecha de Paramount+ en Estados Unidos confirmada por la plataforma · hora sin anunciar; disponibilidad española según SkyShowtime","title":"Young Blood"},
     {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":5,"platform":"Paramount+ (Estados Unidos)","date":"2026-11-27","sourceKind":"official","sourceUrl":"https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/","note":"Fecha confirmada por Paramount+ · título registrado en TVmaze · emisión en Estados Unidos; disponibilidad en España en SkyShowtime","title":"Out of the Past","titleSourceUrl":"https://www.tvmaze.com/episodes/3791166/dexter-resurrection-2x05-out-of-the-past"},
-    {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":6,"platform":"Paramount+ (Estados Unidos)","date":"2026-12-04","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3791167/dexter-resurrection-2x06-panic-attack","note":"Fecha de Paramount+ en Estados Unidos registrada en TVmaze · hora sin confirmar · SkyShowtime España estrenó la T2 el 31/10; calendario español por capítulo pendiente de contraste","title":"Panic Attack","titleSourceUrl":"https://www.tvmaze.com/episodes/3791167/dexter-resurrection-2x06-panic-attack"},
+    {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":6,"platform":"Paramount+ (Estados Unidos)","date":"2026-12-04","sourceKind":"official","sourceUrl":"https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/","note":"Paramount+ confirma el 04/12/2026 en Estados Unidos · hora sin anunciar; estreno español independiente","title":"Panic Attack","titleSourceUrl":"https://www.tvmaze.com/episodes/3791167/dexter-resurrection-2x06-panic-attack"},
     {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":7,"platform":"Paramount+ (Estados Unidos)","date":"2026-12-11","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3791168/dexter-resurrection-2x07-game-on","note":"Fecha de Paramount+ en Estados Unidos registrada en TVmaze · hora sin confirmar · SkyShowtime España estrenó la T2 el 31/10; calendario español por capítulo pendiente de contraste","title":"Game On","titleSourceUrl":"https://www.tvmaze.com/episodes/3791168/dexter-resurrection-2x07-game-on"},
     {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":8,"platform":"Paramount+ (Estados Unidos)","date":"2026-12-18","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3791169/dexter-resurrection-2x08-rule-number-one","note":"Fecha de Paramount+ en Estados Unidos registrada en TVmaze · hora sin confirmar · SkyShowtime España estrenó la T2 el 31/10; calendario español por capítulo pendiente de contraste","title":"Rule Number One","titleSourceUrl":"https://www.tvmaze.com/episodes/3791169/dexter-resurrection-2x08-rule-number-one"},
     {"serieId":"dexter-resurrection","serie":"Dexter: Resurrection","season":2,"episode":9,"platform":"Paramount+ (Estados Unidos)","date":"2026-12-25","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3791170/dexter-resurrection-2x09-credit-where-credit-is-due","note":"Fecha de Paramount+ en Estados Unidos registrada en TVmaze · hora sin confirmar · SkyShowtime España estrenó la T2 el 31/10; calendario español por capítulo pendiente de contraste","title":"Credit Where Credit Is Due"},
@@ -13113,8 +13518,8 @@ const RELEASE_REVIEW = {
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":3,"date":"2026-11-20","title":"Circle Crimes","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar · título registrado en TVmaze","releaseAt":"2026-11-20T02:00:00Z","titleSourceUrl":"https://www.tvmaze.com/episodes/3794033/the-circle-8x03-circle-crimes"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":4,"date":"2026-11-25","title":"Double Trouble","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar · título registrado en TVmaze","releaseAt":"2026-11-25T02:00:00Z","titleSourceUrl":"https://www.tvmaze.com/episodes/3794034/the-circle-8x04-double-trouble"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":5,"date":"2026-11-26","title":"Identity Showdown","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar · título registrado en TVmaze","releaseAt":"2026-11-26T02:00:00Z","titleSourceUrl":"https://www.tvmaze.com/episodes/3794035/the-circle-8x05-identity-showdown"},
-    {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":6,"date":"2026-11-27","title":"Episodio 6 · título pendiente","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-11-27T02:00:00Z"},
-    {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":7,"date":"2026-12-02","title":"Episodio 7 · título pendiente","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-12-02T02:00:00Z"},
+    {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":6,"date":"2026-11-27","title":"Thanks for Nothing","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-11-27T02:00:00Z"},
+    {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":7,"date":"2026-12-02","title":"America's Catfish","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-12-02T02:00:00Z"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":8,"date":"2026-12-03","title":"Episodio 8 · título pendiente","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-12-03T02:00:00Z"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":9,"date":"2026-12-04","title":"Episodio 9 · título pendiente","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-12-04T02:00:00Z"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":8,"episode":10,"date":"2026-12-09","title":"Episodio 10 · título pendiente","platform":"Hulu (Estados Unidos)","sourceKind":"official","sourceUrl":"https://www.banijay.com/blog/2026/11/11/hulu-debuts-trailer-key-art-for-the-circle/","note":"Calendario derivado del estreno y la pauta oficial de Banijay / Hulu: martes a jueves, cinco semanas, 21:00 ET · 03:00 del día siguiente en Madrid · disponibilidad en España sin anunciar","releaseAt":"2026-12-09T02:00:00Z"},
