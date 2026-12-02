@@ -2,6 +2,10 @@
 
 Aplicación estática para seguir capítulos, progreso y próximos estrenos.
 
+## Retirada de Summertime del 2 de diciembre de 2026
+
+Retirada **Summertime** del catálogo, el calendario y las listas e historiales guardados. El catálogo queda en **100 series** y **6.921 estrenos fechados**. Actualizados los recuentos del informe y la caché sin conexión para recibir el cambio al volver a abrir la app. Se conserva el progreso de las demás series.
+
 ## Revisión completa del 2 de diciembre de 2026
 
 Revisadas las **101 series**: 100 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultados también los 20 capítulos de Brain Games: On the Road. Se han repasado los **6.975 títulos** del catálogo. `catalog-review.json` conserva las fuentes, las huellas de las 202 respuestas del proveedor, las diferencias de numeración y los cambios concretos. No se han registrado temporadas ni episodios adicionales respecto a la revisión anterior.

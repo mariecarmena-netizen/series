@@ -1,4 +1,4 @@
-// Revisión completa: 101 series el 2 de diciembre de 2026.
+// Revisión completa: 100 series el 2 de diciembre de 2026.
 // Horarios de Europe/Madrid. Las fechas del proveedor se distinguen de los anuncios oficiales.
 const RELEASE_REVIEW = {
   "reviewedOn": "2026-12-02",
@@ -5797,52 +5797,6 @@ const RELEASE_REVIEW = {
       "providerReviewedOn": "2026-12-02",
       "providerStatus": "Ended"
     },
-    "summertime": {
-      "reviewedOn": "2026-12-02",
-      "seasons": [
-        {
-          "season": 1,
-          "episodes": [
-            "Odio l'estate",
-            "Qui abbandonati",
-            "Un momento la notte",
-            "Un po' di pace",
-            "Senza te",
-            "Noi che restiamo",
-            "Don't You Cry",
-            "Un altro inverno"
-          ]
-        },
-        {
-          "season": 2,
-          "episodes": [
-            "Episodio 1 · título pendiente",
-            "Episodio 2 · título pendiente",
-            "Episodio 3 · título pendiente",
-            "Episodio 4 · título pendiente",
-            "Episodio 5 · título pendiente",
-            "Episodio 6 · título pendiente",
-            "Episodio 7 · título pendiente",
-            "Episodio 8 · título pendiente"
-          ]
-        },
-        {
-          "season": 3,
-          "episodes": [
-            "Episodio 1 · título pendiente",
-            "Episodio 2 · título pendiente",
-            "Episodio 3 · título pendiente",
-            "Episodio 4 · título pendiente",
-            "Episodio 5 · título pendiente",
-            "Episodio 6 · título pendiente",
-            "Episodio 7 · título pendiente",
-            "Episodio 8 · título pendiente"
-          ]
-        }
-      ],
-      "providerReviewedOn": "2026-12-02",
-      "providerStatus": "Ended"
-    },
     "what-we-do-in-the-shadows": {
       "reviewedOn": "2026-12-02",
       "seasons": [
@@ -6564,12 +6518,6 @@ const RELEASE_REVIEW = {
         "url": "https://www.tvmaze.com/shows/45419/the-circle"
       }
     ],
-    "summertime": [
-      {
-        "label": "TVmaze · ficha y episodios registrados",
-        "url": "https://www.tvmaze.com/shows/46660/summertime"
-      }
-    ],
     "what-we-do-in-the-shadows": [
       {
         "label": "TVmaze · ficha y episodios registrados",
@@ -6586,7 +6534,7 @@ const RELEASE_REVIEW = {
   "calendarComplete": true,
   "fullReviewedOn": "2026-12-02",
   "reviewScope": "full",
-  "reviewedSeriesCount": 101,
+  "reviewedSeriesCount": 100,
   "reviewedSeriesIds": [
     "koh-lanta",
     "secret-story",
@@ -6686,7 +6634,6 @@ const RELEASE_REVIEW = {
     "l-agence-immobilier-de-luxe-en-famille",
     "schitts-creek",
     "the-circle-us",
-    "summertime",
     "what-we-do-in-the-shadows",
     "rooster"
   ],
@@ -10728,14 +10675,6 @@ const RELEASE_REVIEW = {
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":24,"episode":9,"date":"2020-04-24","title":"L'Île des héros - Épisode 9","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3173952/koh-lanta-24x09-lile-des-heros-episode-9","releaseAt":"2020-04-24T18:45:00+00:00"},
     {"serieId":"westworld","serie":"Westworld","season":3,"episode":7,"date":"2020-04-27","title":"Passed Pawn","platform":"HBO (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1800151/westworld-3x07-passed-pawn","releaseAt":"2020-04-27T01:00:00+00:00"},
     {"serieId":"on-the-case-with-paula-zahn","serie":"On the Case with Paula Zahn","season":20,"episode":1,"date":"2020-04-27","title":"Shadow Of Suspicion","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1827657/on-the-case-with-paula-zahn-20x01-shadow-of-suspicion","releaseAt":"2020-04-27T02:00:00+00:00"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":1,"date":"2020-04-29","title":"Odio l'estate","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1815110/summertime-1x01-odio-lestate"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":2,"date":"2020-04-29","title":"Qui abbandonati","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1847880/summertime-1x02-qui-abbandonati"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":3,"date":"2020-04-29","title":"Un momento la notte","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1847881/summertime-1x03-un-momento-la-notte"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":4,"date":"2020-04-29","title":"Un po' di pace","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1847882/summertime-1x04-un-po-di-pace"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":5,"date":"2020-04-29","title":"Senza te","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1847883/summertime-1x05-senza-te"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":6,"date":"2020-04-29","title":"Noi che restiamo","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1847884/summertime-1x06-noi-che-restiamo"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":7,"date":"2020-04-29","title":"Don't You Cry","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1853467/summertime-1x07-dont-you-cry"},
-    {"serieId":"summertime","serie":"Summertime","season":1,"episode":8,"date":"2020-04-29","title":"Un altro inverno","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1853468/summertime-1x08-un-altro-inverno"},
     {"serieId":"see-no-evil","serie":"See No Evil","season":6,"episode":6,"date":"2020-04-30","title":"Where's Mom?","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1839047/see-no-evil-6x06-wheres-mom","releaseAt":"2020-04-30T01:00:00+00:00"},
     {"serieId":"what-we-do-in-the-shadows","serie":"What We Do in the Shadows","season":2,"episode":4,"date":"2020-04-30","title":"The Curse","platform":"FX (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1788166/what-we-do-in-the-shadows-2x04-the-curse","releaseAt":"2020-04-30T02:00:00+00:00"},
     {"serieId":"upload","serie":"Upload","season":1,"episode":1,"date":"2020-05-01","title":"Welcome to Upload","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1817764/upload-1x01-welcome-to-upload"},
@@ -11011,14 +10950,6 @@ const RELEASE_REVIEW = {
     {"serieId":"people-magazine-investigates","serie":"People Magazine Investigates","season":5,"episode":11,"date":"2021-06-01","title":"Red Christmas","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2093228/people-magazine-investigates-5x11-red-christmas","releaseAt":"2021-06-01T00:00:00+00:00"},
     {"serieId":"hacks","serie":"Hacks","season":1,"episode":7,"date":"2021-06-03","title":"Tunnel of Love","platform":"HBO Max","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2089076/hacks-1x07-tunnel-of-love"},
     {"serieId":"hacks","serie":"Hacks","season":1,"episode":8,"date":"2021-06-03","title":"1.69 Million","platform":"HBO Max","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2089077/hacks-1x08-169-million"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":1,"date":"2021-06-03","title":"Episodio 1 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2094980/summertime-2x01-episodio-1"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":2,"date":"2021-06-03","title":"Episodio 2 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105203/summertime-2x02-episodio-2"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":3,"date":"2021-06-03","title":"Episodio 3 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105204/summertime-2x03-episodio-3"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":4,"date":"2021-06-03","title":"Episodio 4 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105205/summertime-2x04-episodio-4"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":5,"date":"2021-06-03","title":"Episodio 5 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105206/summertime-2x05-episodio-5"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":6,"date":"2021-06-03","title":"Episodio 6 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105207/summertime-2x06-episodio-6"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":7,"date":"2021-06-03","title":"Episodio 7 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105208/summertime-2x07-episodio-7"},
-    {"serieId":"summertime","serie":"Summertime","season":2,"episode":8,"date":"2021-06-03","title":"Episodio 8 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2105209/summertime-2x08-episodio-8"},
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":26,"episode":13,"date":"2021-06-04","title":"Les armes secrètes - Épisode 13","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3173986/koh-lanta-26x13-les-armes-secretes-episode-13","releaseAt":"2021-06-04T18:45:00+00:00"},
     {"serieId":"dynasty-2017","serie":"Dynasty (2017)","season":4,"episode":5,"date":"2021-06-05","title":"New Hopes, New Beginnings","platform":"The CW (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2091426/dynasty-4x05-new-hopes-new-beginnings","releaseAt":"2021-06-05T01:00:00+00:00"},
     {"serieId":"people-magazine-investigates","serie":"People Magazine Investigates","season":5,"episode":12,"date":"2021-06-08","title":"Bible Belt Massacre","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2100146/people-magazine-investigates-5x12-bible-belt-massacre","releaseAt":"2021-06-08T02:00:00+00:00"},
@@ -11365,14 +11296,6 @@ const RELEASE_REVIEW = {
     {"serieId":"dynasty-2017","serie":"Dynasty (2017)","season":5,"episode":9,"date":"2022-04-30","title":"A Friendly Kiss Between Friends","platform":"The CW (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2310015/dynasty-5x09-a-friendly-kiss-between-friends","releaseAt":"2022-04-30T01:00:00+00:00"},
     {"serieId":"on-the-case-with-paula-zahn","serie":"On the Case with Paula Zahn","season":24,"episode":10,"date":"2022-05-02","title":"Eyes in the Darkness","platform":"Investigation Discovery (Estados Unidos)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2313313/on-the-case-with-paula-zahn-24x10-eyes-in-the-darkness","releaseAt":"2022-05-02T02:00:00+00:00"},
     {"serieId":"koh-lanta","serie":"Koh-Lanta","season":28,"episode":10,"date":"2022-05-03","title":"Le totem maudit - Épisode 10","platform":"TF1 (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3174011/koh-lanta-28x10-le-totem-maudit-episode-10","releaseAt":"2022-05-03T18:45:00+00:00"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":1,"date":"2022-05-04","title":"Episodio 1 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2308410/summertime-3x01-episodio-1"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":2,"date":"2022-05-04","title":"Episodio 2 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323461/summertime-3x02-episodio-2"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":3,"date":"2022-05-04","title":"Episodio 3 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323462/summertime-3x03-episodio-3"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":4,"date":"2022-05-04","title":"Episodio 4 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323463/summertime-3x04-episodio-4"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":5,"date":"2022-05-04","title":"Episodio 5 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323464/summertime-3x05-episodio-5"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":6,"date":"2022-05-04","title":"Episodio 6 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323465/summertime-3x06-episodio-6"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":7,"date":"2022-05-04","title":"Episodio 7 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323466/summertime-3x07-episodio-7"},
-    {"serieId":"summertime","serie":"Summertime","season":3,"episode":8,"date":"2022-05-04","title":"Episodio 8 · título pendiente","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323467/summertime-3x08-episodio-8"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":4,"episode":1,"date":"2022-05-04","title":"A Spicy Start","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2308857/the-circle-4x01-a-spicy-start"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":4,"episode":2,"date":"2022-05-04","title":"Cake Me As I Am","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323468/the-circle-4x02-cake-me-as-i-am"},
     {"serieId":"the-circle-us","serie":"The Circle (US)","season":4,"episode":3,"date":"2022-05-04","title":"90's Party Surprise","platform":"Netflix","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2323469/the-circle-4x03-90s-party-surprise"},

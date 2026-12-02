@@ -1,8 +1,8 @@
 {
   "reviewedOn": "2026-12-02",
   "timeZone": "Europe/Madrid",
-  "catalogSize": 101,
-  "scope": "Revisión completa del 02/12/2026 de las 101 series: 100 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultados también Brain Games: On the Road y anuncios oficiales. Revisados los 6.975 títulos del catálogo: dos nombres nuevos de The Circle y ocho identificadores de parte en capítulos dobles. Corregido el calendario de Only Murders ante el estreno doble oficial y el final del 26/01/2027; se señalan las fechas calculadas y la discrepancia con TVmaze. Paramount+ confirma el 04/12 de Dexter. Furia T2 completa y continuidad pendiente. Se conservan las traducciones, la numeración regional, los especiales y el progreso; no se inventan títulos ni horarios.",
+  "catalogSize": 100,
+  "scope": "Revisión completa del 02/12/2026 de las 100 series: 99 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultados también Brain Games: On the Road y anuncios oficiales. Revisados los 6.951 títulos del catálogo: dos nombres nuevos de The Circle y ocho identificadores de parte en capítulos dobles. Corregido el calendario de Only Murders ante el estreno doble oficial y el final del 26/01/2027; se señalan las fechas calculadas y la discrepancia con TVmaze. Paramount+ confirma el 04/12 de Dexter. Furia T2 completa y continuidad pendiente. Se conservan las traducciones, la numeración regional, los especiales y el progreso; no se inventan títulos ni horarios. Summertime retirada del catálogo y de los recuentos el 02/12/2026.",
   "series": [
     {
       "id": "lol-qui-rit-sort-france",
@@ -13487,100 +13487,6 @@
       }
     },
     {
-      "id": "summertime",
-      "name": "Summertime",
-      "reviewedOn": "2026-12-02",
-      "provider": {
-        "id": 46660,
-        "name": "Summertime",
-        "language": "Italian",
-        "network": "Netflix",
-        "url": "https://www.tvmaze.com/shows/46660/summertime",
-        "status": "Ended"
-      },
-      "upcomingInProvider": [],
-      "note": "Ficha, temporadas y episodios (incluidos los especiales) consultados de nuevo el 02/12/2026. Se mantienen los anuncios oficiales y la numeración de la app; las fechas de TVmaze se identifican como registros del proveedor.",
-      "catalogStatus": "Finalizada · 3 temporadas · 24 capítulos",
-      "sources": [
-        {
-          "label": "TVmaze · ficha y episodios registrados",
-          "url": "https://www.tvmaze.com/shows/46660/summertime"
-        }
-      ],
-      "confirmedUpcoming": [],
-      "registeredUpcoming": [],
-      "calendarCoverage": {
-        "datedEpisodes": 24,
-        "unresolvedSeasons": [
-          {
-            "season": 1,
-            "catalogEpisodes": 8,
-            "datedEpisodes": 8,
-            "reason": "Netflix"
-          },
-          {
-            "season": 2,
-            "catalogEpisodes": 8,
-            "datedEpisodes": 8,
-            "reason": "Netflix"
-          },
-          {
-            "season": 3,
-            "catalogEpisodes": 8,
-            "datedEpisodes": 8,
-            "reason": "Netflix"
-          }
-        ]
-      },
-      "availableEpisodes": 24,
-      "providerReviewedOn": "2026-12-02",
-      "verification": {
-        "checkedOn": "2026-12-02",
-        "sources": [
-          "https://api.tvmaze.com/shows/46660?embed=seasons",
-          "https://api.tvmaze.com/shows/46660/episodes?specials=1"
-        ],
-        "method": "Ficha, todas las temporadas y lista completa de episodios, incluidos especiales, consultadas el 02/12/2026. Títulos cotejados por identificador estable, temporada y número; se conservan las traducciones, las variantes oficiales y la numeración regional. Los anuncios oficiales prevalecen sobre los registros del proveedor; las marcas automáticas sin airtime no se consideran horarios anunciados.",
-        "fetchedAt": "2026-12-02T15:20:40.072389+00:00",
-        "providerUpdatedAt": "2022-05-11T11:29:51+00:00",
-        "regularEpisodes": 24,
-        "specials": 0,
-        "seasons": [
-          {
-            "number": 1,
-            "episodeOrder": 8,
-            "premiereDate": "2020-04-29",
-            "endDate": "2020-04-29"
-          },
-          {
-            "number": 2,
-            "episodeOrder": 8,
-            "premiereDate": "2021-06-03",
-            "endDate": "2021-06-03"
-          },
-          {
-            "number": 3,
-            "episodeOrder": 8,
-            "premiereDate": "2022-05-04",
-            "endDate": "2022-05-04"
-          }
-        ],
-        "sha256": {
-          "show": "283cc6e9bf89a8359cd8cfe1c536502186cd84e4ae86250e39652a7da4258a18",
-          "episodes": "8737b3e02994b9b66a48660ed5b09799d1b8a036a65971525073a871075bfdd9"
-        }
-      },
-      "titleReview": {
-        "checkedOn": "2026-12-02",
-        "catalogEpisodeTitles": 24,
-        "updatedTitles": 0,
-        "pendingSpecificTitles": 16,
-        "method": "Revisada la lista completa de títulos. Se completan nombres publicados y partes de capítulos dobles, conservando traducciones y variantes oficiales. Las diferencias de numeración y los títulos genéricos originales no se sustituyen por nombres inventados.",
-        "providerEpisodeTitles": 24,
-        "updatedEpisodeTitles": []
-      }
-    },
-    {
       "id": "what-we-do-in-the-shadows",
       "name": "What We Do in the Shadows",
       "reviewedOn": "2026-12-02",
@@ -13797,10 +13703,10 @@
       }
     }
   ],
-  "calendarEventCount": 6945,
+  "calendarEventCount": 6921,
   "fullReviewedOn": "2026-12-02",
   "reviewScope": "full",
-  "reviewedSeriesCount": 101,
+  "reviewedSeriesCount": 100,
   "reviewedSeriesIds": [
     "koh-lanta",
     "secret-story",
@@ -13900,7 +13806,6 @@
     "l-agence-immobilier-de-luxe-en-famille",
     "schitts-creek",
     "the-circle-us",
-    "summertime",
     "what-we-do-in-the-shadows",
     "rooster"
   ],
@@ -14230,7 +14135,7 @@
         }
       }
     ],
-    "providerSeriesChecked": 100,
+    "providerSeriesChecked": 99,
     "officialOnlySeriesChecked": 1,
     "additionalProviderSeriesChecked": 1,
     "providerStatusChanges": [
@@ -14336,9 +14241,12 @@
     "upgradedOfficialDates": 3,
     "addedConfirmedSeasons": [],
     "addedSeries": [],
-    "existingEpisodeTitlesReviewed": 6975,
-    "providerResponsesChecked": 202,
-    "unchangedProviderSeasonSchedules": true
+    "existingEpisodeTitlesReviewed": 6951,
+    "providerResponsesChecked": 200,
+    "unchangedProviderSeasonSchedules": true,
+    "removedSeries": [
+      "summertime"
+    ]
   },
   "upcomingEventCount": 51,
   "snapshotAt": "2026-12-02T15:20:42.749166+00:00",
