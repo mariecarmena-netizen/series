@@ -2,6 +2,11 @@
 
 Aplicación estática para seguir capítulos, progreso y próximos estrenos.
 
+## Incorporaciones del 3 de diciembre de 2026
+
+Añadidas **Mínima seguridad**, **Ciencia para aficionados**, **Farsante (Phony)**, **R.J. Decker**, **The Shards**, **Paquita Salas** y **Vigilados: Person of Interest**, con portadas, sinopsis, temporadas, títulos de capítulos y fuentes. Las siete figuran también en `lista de series.pages`, dentro de su lista alfabética. El catálogo reúne **107 series** y **7.253 estrenos fechados**. Las nuevas fichas se revisaron el 03/12/2026; se conserva la revisión completa del 02/12/2026 para las otras 100 series y el progreso guardado. Actualizada la caché sin conexión.
+
+Ciencia para aficionados conserva las ocho temporadas y los 172 capítulos registrados en TVmaze; Disney+ España muestra seis temporadas y se señala que T7–T8 no tienen disponibilidad española confirmada. The Shards distingue el estreno español del 06/08 de sus fechas originales en Hulu. Los horarios de ABC y CBS se convierten a Europe/Madrid; los demás capítulos sin hora contrastada conservan solo su fecha. No se añaden nuevas temporadas sin confirmar.
 ## Retirada de Summertime del 2 de diciembre de 2026
 
 Retirada **Summertime** del catálogo, el calendario y las listas e historiales guardados. El catálogo queda en **100 series** y **6.921 estrenos fechados**. Actualizados los recuentos del informe y la caché sin conexión para recibir el cambio al volver a abrir la app. Se conserva el progreso de las demás series.

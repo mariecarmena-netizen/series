@@ -1,9 +1,574 @@
 {
   "reviewedOn": "2026-12-02",
   "timeZone": "Europe/Madrid",
-  "catalogSize": 100,
-  "scope": "Revisión completa del 02/12/2026 de las 100 series: 99 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultados también Brain Games: On the Road y anuncios oficiales. Revisados los 6.951 títulos del catálogo: dos nombres nuevos de The Circle y ocho identificadores de parte en capítulos dobles. Corregido el calendario de Only Murders ante el estreno doble oficial y el final del 26/01/2027; se señalan las fechas calculadas y la discrepancia con TVmaze. Paramount+ confirma el 04/12 de Dexter. Furia T2 completa y continuidad pendiente. Se conservan las traducciones, la numeración regional, los especiales y el progreso; no se inventan títulos ni horarios. Summertime retirada del catálogo y de los recuentos el 02/12/2026.",
+  "catalogSize": 107,
+  "scope": "Revisión completa del 02/12/2026 de las 100 series: 99 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultados también Brain Games: On the Road y anuncios oficiales. Revisados los 6.951 títulos del catálogo: dos nombres nuevos de The Circle y ocho identificadores de parte en capítulos dobles. Corregido el calendario de Only Murders ante el estreno doble oficial y el final del 26/01/2027; se señalan las fechas calculadas y la discrepancia con TVmaze. Paramount+ confirma el 04/12 de Dexter. Furia T2 completa y continuidad pendiente. Se conservan las traducciones, la numeración regional, los especiales y el progreso; no se inventan títulos ni horarios. Summertime retirada del catálogo y de los recuentos el 02/12/2026. Añadidas y revisadas siete series el 03/12/2026: Mínima seguridad, Ciencia para aficionados, Farsante, R.J. Decker, The Shards, Paquita Salas y Vigilados: Person of Interest. Catálogo: 107 series; se conserva la revisión completa del 02/12 para las 100 anteriores.",
   "series": [
+    {
+      "id": "person-of-interest",
+      "name": "Vigilados: Person of Interest",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 2,
+        "name": "Person of Interest",
+        "language": "English",
+        "network": "CBS",
+        "url": "https://www.tvmaze.com/shows/2/person-of-interest",
+        "status": "Ended"
+      },
+      "upcomingInProvider": [],
+      "note": "Serie finalizada con cinco temporadas y 103 episodios regulares (23, 22, 23, 22 y 13). Títulos originales y emisiones de CBS (Estados Unidos) de TVmaze; las horas se convierten a Europe/Madrid y no corresponden al estreno español en streaming. Netflix y Prime Video figuran como plataformas españolas en JustWatch. Duración orientativa de 44 minutos sin publicidad.",
+      "catalogStatus": "Finalizada · 103 capítulos",
+      "sources": [
+        {
+          "label": "JustWatch España · disponibilidad de Vigilados: Person of Interest",
+          "url": "https://www.justwatch.com/es/serie/vigilados-person-of-interest"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/2/person-of-interest"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 103,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 103,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/2?embed=seasons",
+          "https://api.tvmaze.com/shows/2/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2026-11-23T21:48:08.000Z",
+        "regularEpisodes": 103,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 23,
+            "premiereDate": "2011-09-22",
+            "endDate": "2012-05-17"
+          },
+          {
+            "number": 2,
+            "episodeOrder": 22,
+            "premiereDate": "2012-09-27",
+            "endDate": "2013-05-09"
+          },
+          {
+            "number": 3,
+            "episodeOrder": 23,
+            "premiereDate": "2013-09-24",
+            "endDate": "2014-05-13"
+          },
+          {
+            "number": 4,
+            "episodeOrder": 22,
+            "premiereDate": "2014-09-23",
+            "endDate": "2015-05-05"
+          },
+          {
+            "number": 5,
+            "episodeOrder": 13,
+            "premiereDate": "2016-05-03",
+            "endDate": "2016-06-21"
+          }
+        ],
+        "sha256": {
+          "show": "69cf4daf3f093a8829ed0c4367919647759c4ad804cc77e4e2d2fcd0a20c0474",
+          "episodes": "10aa5057258a312e88d2b85a1cbe5f0c84836ddc7777454ff9c7123a4567ec35"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 103,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 103,
+        "updatedEpisodeTitles": []
+      }
+    },
+    {
+      "id": "paquita-salas",
+      "name": "Paquita Salas",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 22157,
+        "name": "Paquita Salas",
+        "language": "Spanish",
+        "network": "Flooxer",
+        "url": "https://www.tvmaze.com/shows/22157/paquita-salas",
+        "status": "Running"
+      },
+      "upcomingInProvider": [],
+      "note": "Tres temporadas publicadas: 5, 5 y 6 capítulos (16 en total). T1 se estrenó en Flooxer en 2016; T2 y T3 en Netflix en 2018 y 2019. El calendario distingue estas plataformas originales. La etiqueta Running de TVmaze no confirma una cuarta temporada: no se añade ninguna temporada nueva sin anuncio verificable. Se conservan los títulos registrados en el proveedor, incluidos los dos títulos de T3 publicados allí en inglés.",
+      "catalogStatus": "3 temporadas completas · 16 capítulos · Continuidad pendiente de confirmación",
+      "sources": [
+        {
+          "label": "Netflix España · ficha y tres temporadas",
+          "url": "https://www.netflix.com/es/title/80195828"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/22157/paquita-salas"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 16,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 16,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/22157?embed=seasons",
+          "https://api.tvmaze.com/shows/22157/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2024-01-09T10:13:21.000Z",
+        "regularEpisodes": 16,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": null,
+            "premiereDate": "2016-07-06",
+            "endDate": "2016-10-25"
+          },
+          {
+            "number": 2,
+            "episodeOrder": null,
+            "premiereDate": "2018-06-29",
+            "endDate": "2018-06-29"
+          },
+          {
+            "number": 3,
+            "episodeOrder": null,
+            "premiereDate": "2019-06-28",
+            "endDate": "2019-06-28"
+          }
+        ],
+        "sha256": {
+          "show": "16ff7a4a25353e1fe4d543c3fee5b63fe1694273be54235b7f29a4c0aac5fdb3",
+          "episodes": "c2382fa46fd46fa38981ac88d53ec7e1a4da2f5958f8bdcee1e7791bd12920eb"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 16,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 16,
+        "updatedEpisodeTitles": []
+      }
+    },
+    {
+      "id": "the-shards",
+      "name": "The Shards",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 68193,
+        "name": "The Shards",
+        "language": "English",
+        "network": "Hulu",
+        "url": "https://www.tvmaze.com/shows/68193/the-shards",
+        "status": "To Be Determined"
+      },
+      "upcomingInProvider": [],
+      "note": "T1 completa: nueve capítulos. Disney España confirma el estreno del 06/08/2026; el calendario conserva por separado las fechas originales de Hulu (Estados Unidos), del 05/08 al 09/09, sin afirmar disponibilidad española en esas fechas. Títulos originales de TVmaze. No se utilizan marcas automáticas sin airtime como horarios. Continuidad pendiente.",
+      "catalogStatus": "Temporada 1 completa · 9 capítulos · Continuidad pendiente de confirmación",
+      "sources": [
+        {
+          "label": "Disney España · estreno español el 06/08/2026",
+          "url": "https://prensa.disney.es/noticias/the-shards-la-nueva-serie-de-fx-que-mezcla-suspense,-seducci%C3%B3n-y-obsesi%C3%B3n-llega-en-exclusiva-a-disney%2B-el-6-de-agosto"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/68193/the-shards"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 9,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 9,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/68193?embed=seasons",
+          "https://api.tvmaze.com/shows/68193/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2026-09-12T14:39:09.000Z",
+        "regularEpisodes": 9,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 9,
+            "premiereDate": "2026-08-05",
+            "endDate": "2026-09-09"
+          }
+        ],
+        "sha256": {
+          "show": "819b61477135e4ca0ea3476de5dbc714f2aa79165f52d076d9fc05cd219b3a99",
+          "episodes": "26551f4f066761c015082c9fcfb59e30a81f81a6beecc975c48443299cabd42e"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 9,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 9,
+        "updatedEpisodeTitles": []
+      }
+    },
+    {
+      "id": "rj-decker",
+      "name": "R.J. Decker",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 84527,
+        "name": "R.J. Decker",
+        "language": "English",
+        "network": "ABC",
+        "url": "https://www.tvmaze.com/shows/84527/rj-decker",
+        "status": "To Be Determined"
+      },
+      "upcomingInProvider": [],
+      "note": "Dos temporadas completas registradas en TVmaze, de nueve y siete capítulos (16 en total). Disney+ muestra dos temporadas. Las fechas y horas del calendario corresponden a ABC (Estados Unidos), convertidas a Europe/Madrid; no son fechas de disponibilidad en Disney+ España. Duración orientativa de 44 minutos sin publicidad. Continuidad pendiente.",
+      "catalogStatus": "2 temporadas completas · 16 capítulos · Continuidad pendiente de confirmación",
+      "sources": [
+        {
+          "label": "Disney+ España · ficha y dos temporadas",
+          "url": "https://www.disneyplus.com/es-es/browse/entity-0b2d6236-0d4d-43da-87ca-424dc4c6cb3a"
+        },
+        {
+          "label": "ABC · ficha oficial de R.J. Decker",
+          "url": "https://abc.com/show/42dc1837-dd3d-4192-8185-9cda9628808c"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/84527/rj-decker"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 16,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 16,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/84527?embed=seasons",
+          "https://api.tvmaze.com/shows/84527/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2026-10-28T23:48:28.000Z",
+        "regularEpisodes": 16,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 9,
+            "premiereDate": "2026-03-03",
+            "endDate": "2026-04-28"
+          },
+          {
+            "number": 2,
+            "episodeOrder": 7,
+            "premiereDate": "2026-09-15",
+            "endDate": "2026-10-27"
+          }
+        ],
+        "sha256": {
+          "show": "4dbd7d41ea3e2bc0ce73f802b78fc2f7057b58408ef65f17cf2538f157648931",
+          "episodes": "172711814c79e7ea7b3f8c856482fed9a64e238627a8d1ddd116914276f21e65"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 16,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 16,
+        "updatedEpisodeTitles": []
+      }
+    },
+    {
+      "id": "farsante",
+      "name": "Farsante",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 63873,
+        "name": "Phony",
+        "language": "English",
+        "network": "Hulu",
+        "url": "https://www.tvmaze.com/shows/63873/phony",
+        "status": "To Be Determined"
+      },
+      "upcomingInProvider": [],
+      "note": "Farsante es Phony, de Nick Paley. T1 completa: ocho capítulos, del 20/10 al 01/12/2026 según TVmaze. Disney España confirma el estreno del 20/10; las demás fechas corresponden a Hulu (Estados Unidos) y no acreditan el calendario español. Se conservan los títulos originales publicados; no se asigna hora a marcas automáticas sin airtime. Continuidad pendiente.",
+      "catalogStatus": "Temporada 1 completa · 8 capítulos · Continuidad pendiente de confirmación",
+      "sources": [
+        {
+          "label": "Disney+ España · Farsante (Phony)",
+          "url": "https://www.disneyplus.com/es-es/browse/entity-2840c159-ed3f-4aa2-954e-7bedf79efa45"
+        },
+        {
+          "label": "Disney España · estreno del 20/10/2026",
+          "url": "https://prensa.disney.es/noticias/farsante-la-nueva-serie-de-misterio-llega-en-exclusiva-el-20-de-octubre-a-disney%2B"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/63873/phony"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 8,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 8,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/63873?embed=seasons",
+          "https://api.tvmaze.com/shows/63873/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2026-12-02T02:09:14.000Z",
+        "regularEpisodes": 8,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 8,
+            "premiereDate": "2026-10-20",
+            "endDate": "2026-12-01"
+          }
+        ],
+        "sha256": {
+          "show": "cd7ba9dd6426a981f85848c611623099300bc2bcc71faca2ca56a04681a9ecde",
+          "episodes": "1b4031d8caf4fb77dba189e829f1a482803e4912b1aaf8b0b3bef1a5264fbffa"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 8,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 8,
+        "updatedEpisodeTitles": []
+      }
+    },
+    {
+      "id": "ciencia-para-aficionados",
+      "name": "Ciencia para aficionados",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 2840,
+        "name": "Science of Stupid",
+        "language": "English",
+        "network": "National Geographic",
+        "url": "https://www.tvmaze.com/shows/2840/science-of-stupid",
+        "status": "Ended"
+      },
+      "upcomingInProvider": [],
+      "note": "Science of Stupid: ocho temporadas y 172 episodios regulares registrados en TVmaze (14, 34, 34, 14, 20, 20, 20 y 16). Disney+ España muestra seis temporadas; no se confirma allí la disponibilidad de T7–T8. Se conserva la numeración de TVmaze, que puede diferir entre ediciones regionales. Las fechas son las del proveedor para National Geographic, no estrenos españoles. Los títulos genéricos se muestran como Episodio N; no se inventan títulos específicos. Se omiten horarios históricos cuya correspondencia regional no está contrastada.",
+      "catalogStatus": "Finalizada · 172 capítulos · Disney+ España: T1–T6",
+      "sources": [
+        {
+          "label": "Disney+ España · ficha y seis temporadas disponibles",
+          "url": "https://www.disneyplus.com/es-es/browse/entity-184200bd-5140-4c1a-85a9-a125a54402b4"
+        },
+        {
+          "label": "National Geographic España · Ciencia para aficionados",
+          "url": "https://www.natgeotv.com/es/series/natgeo/ciencia-para-aficionados"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/2840/science-of-stupid"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 172,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 172,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/2840?embed=seasons",
+          "https://api.tvmaze.com/shows/2840/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2024-01-17T15:16:26.000Z",
+        "regularEpisodes": 172,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 14,
+            "premiereDate": "2014-04-09",
+            "endDate": "2014-05-14"
+          },
+          {
+            "number": 2,
+            "episodeOrder": 34,
+            "premiereDate": "2015-04-13",
+            "endDate": "2015-09-04"
+          },
+          {
+            "number": 3,
+            "episodeOrder": 34,
+            "premiereDate": "2016-04-01",
+            "endDate": "2017-01-24"
+          },
+          {
+            "number": 4,
+            "episodeOrder": 14,
+            "premiereDate": "2017-02-03",
+            "endDate": "2017-03-17"
+          },
+          {
+            "number": 5,
+            "episodeOrder": 20,
+            "premiereDate": "2017-09-29",
+            "endDate": "2018-05-23"
+          },
+          {
+            "number": 6,
+            "episodeOrder": 20,
+            "premiereDate": "2018-06-20",
+            "endDate": "2018-08-22"
+          },
+          {
+            "number": 7,
+            "episodeOrder": null,
+            "premiereDate": "2019-04-04",
+            "endDate": "2019-06-06"
+          },
+          {
+            "number": 8,
+            "episodeOrder": null,
+            "premiereDate": "2020-04-29",
+            "endDate": "2020-06-17"
+          }
+        ],
+        "sha256": {
+          "show": "808f84aa875bc52bd2c9347e3d782ddf7e128a795d90a63f32a2a11bac923a98",
+          "episodes": "e1d44e283a861f292573688d6956e2ac4d08f5c856457f480342eb39e9eb68bf"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 172,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 122,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 172,
+        "updatedEpisodeTitles": []
+      }
+    },
+    {
+      "id": "minima-seguridad",
+      "name": "Mínima seguridad",
+      "reviewedOn": "2026-12-03",
+      "provider": {
+        "id": 93846,
+        "name": "Surveillant!",
+        "language": "French",
+        "network": "Disney+",
+        "url": "https://www.tvmaze.com/shows/93846/surveillant",
+        "status": "To Be Determined"
+      },
+      "upcomingInProvider": [],
+      "note": "Surveillant! es el título original de Mínima seguridad. T1 completa: ocho capítulos publicados el 16/09/2026. Se utilizan los títulos españoles de Disney+. Continuidad pendiente; no se añade una temporada sin confirmar ni se usan las marcas automáticas de mediodía como horarios.",
+      "catalogStatus": "Temporada 1 completa · 8 capítulos · Continuidad pendiente de confirmación",
+      "sources": [
+        {
+          "label": "Disney+ España · ficha y títulos de los ocho capítulos",
+          "url": "https://www.disneyplus.com/es-es/browse/entity-b825ad89-e504-4117-92fb-e791f0f452c6"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/93846/surveillant"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 8,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 8,
+      "providerReviewedOn": "2026-12-03",
+      "verification": {
+        "checkedOn": "2026-12-03",
+        "sources": [
+          "https://api.tvmaze.com/shows/93846?embed=seasons",
+          "https://api.tvmaze.com/shows/93846/episodes?specials=1"
+        ],
+        "method": "Consultadas la ficha, todas las temporadas y la lista completa de episodios, incluidos especiales. Contraste de identidad y disponibilidad con las fuentes indicadas; se distinguen los estrenos originales de la disponibilidad española. No se usan marcas automáticas sin airtime como horarios.",
+        "fetchedAt": "2026-12-03T15:12:43.426035+00:00",
+        "providerUpdatedAt": "2026-10-01T13:02:37.000Z",
+        "regularEpisodes": 8,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 8,
+            "premiereDate": "2026-09-16",
+            "endDate": "2026-09-16"
+          }
+        ],
+        "sha256": {
+          "show": "9f46edd0f05a613f31bcfcd2bb3d797f392e2864e13d3be14ac03c5ccf721ff7",
+          "episodes": "c1c31491191891519183f716143fa9ee8f497822aee9df895af5763ec5e15b24"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-03",
+        "catalogEpisodeTitles": 8,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; Mínima seguridad utiliza los ocho títulos españoles de Disney+. Se localizan los identificadores genéricos Episode N sin inventar títulos específicos.",
+        "providerEpisodeTitles": 8,
+        "updatedEpisodeTitles": []
+      }
+    },
     {
       "id": "lol-qui-rit-sort-france",
       "name": "LOL : qui rit, sort ! (Francia)",
@@ -13703,7 +14268,7 @@
       }
     }
   ],
-  "calendarEventCount": 6921,
+  "calendarEventCount": 7253,
   "fullReviewedOn": "2026-12-02",
   "reviewScope": "full",
   "reviewedSeriesCount": 100,
@@ -14246,9 +14811,24 @@
     "unchangedProviderSeasonSchedules": true,
     "removedSeries": [
       "summertime"
-    ]
+    ],
+    "catalogAddition": {
+      "checkedOn": "2026-12-03",
+      "addedSeries": [
+        "minima-seguridad",
+        "ciencia-para-aficionados",
+        "farsante",
+        "rj-decker",
+        "the-shards",
+        "paquita-salas",
+        "person-of-interest"
+      ],
+      "addedCalendarEvents": 332,
+      "providerSeriesChecked": 7,
+      "providerResponsesChecked": 14
+    }
   },
   "upcomingEventCount": 51,
   "snapshotAt": "2026-12-02T15:20:42.749166+00:00",
-  "catalogUpdatedOn": "2026-12-02"
+  "catalogUpdatedOn": "2026-12-03"
 }

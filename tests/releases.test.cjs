@@ -24,8 +24,8 @@ function app(seed = null, instant = '2026-10-08T14:00:00Z') {
 }
 
 const fresh = app();
-assert.equal(fresh.read('catalog.length'), 100);
-assert.equal(fresh.read('new Set(catalog.map(s => s.id)).size'), 100);
+assert.equal(fresh.read('catalog.length'), 107);
+assert.equal(fresh.read('new Set(catalog.map(s => s.id)).size'), 107);
 assert.equal(fresh.read('new Set(releaseEvents.map(e => `${e.serieId}:${e.season}:${e.episode}`)).size'), fresh.read('releaseEvents.length'));
 assert.equal(fresh.read('releaseEvents.every(e => /^\u005cd{4}-\u005cd{2}-\u005cd{2}$/.test(e.date) && catalog.some(s => s.id === e.serieId && s.seasons.some(t => t.season === e.season && t.total >= e.episode)))'), true);
 assert.equal(fresh.read('catalog.every(s => new Set(s.seasons.map(t => t.season)).size === s.seasons.length)'), true);
@@ -38,13 +38,13 @@ assert.equal(fresh.read('RELEASE_REVIEW.reviewScope'), 'full');
 assert.equal(fresh.read('RELEASE_REVIEW.reviewedSeriesCount'), 100);
 assert.equal(fresh.read('new Set(RELEASE_REVIEW.reviewedSeriesIds).size'), fresh.read('RELEASE_REVIEW.reviewedSeriesCount'));
 assert.equal(fresh.read("RELEASE_REVIEW.reviewedSeriesIds.every(id => RELEASE_REVIEW.series[id]?.reviewedOn === RELEASE_REVIEW.reviewedOn && getCatalogSerie(id))"), true);
-assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-02');
-assert.equal(fresh.read('new Set(releaseEvents.map(e => e.serieId)).size'), 100);
+assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-03');
+assert.equal(fresh.read('new Set(releaseEvents.map(e => e.serieId)).size'), 107);
 assert.ok(fresh.read('releaseEvents.length') > 6000);
 const audit = JSON.parse(fs.readFileSync(path.join(root, 'catalog-review.json'), 'utf8'));
-assert.equal(audit.catalogSize, 100);
+assert.equal(audit.catalogSize, 107);
 assert.equal(audit.calendarEventCount, fresh.read('releaseEvents.length'));
-assert.equal(audit.series.length, 100);
+assert.equal(audit.series.length, 107);
 assert.equal(audit.reviewedSeriesCount, 100);
 assert.equal(audit.reviewedSeriesIds.length, 100);
 assert.ok(audit.series.filter(s => audit.reviewedSeriesIds.includes(s.id)).every(s => s.reviewedOn === audit.reviewedOn));
@@ -53,7 +53,7 @@ assert.ok(audit.series.every(s => s.reviewedOn <= audit.catalogUpdatedOn && s.so
 assert.equal(fresh.read("Object.values(RELEASE_REVIEW.series).filter(s => s.providerReviewedOn === '2026-12-02').length"), 99);
 assert.equal(audit.changes.providerSeriesChecked + audit.changes.officialOnlySeriesChecked, audit.reviewedSeriesCount);
 assert.ok(audit.series.filter(s => s.provider?.id).every(s => s.verification.regularEpisodes > 0 && /^[a-f0-9]{64}$/.test(s.verification.sha256.show) && /^[a-f0-9]{64}$/.test(s.verification.sha256.episodes)));
-assert.equal(fresh.read('releaseEvents.length'), 6921);
+assert.equal(fresh.read('releaseEvents.length'), 7253);
 assert.equal(fresh.read('releaseEvents.every(e => typeof e.title === "string" && e.title.trim().length > 0)'), true);
 assert.equal(fresh.read('catalog.every(s => s.seasons.every(t => t.episodes.every(e => e.number <= t.total)))'), true);
 
@@ -84,7 +84,7 @@ assert.equal(fresh.read("releaseEvents.some(e => /Celebrating Champions/.test(e.
 
 const today = app(null, '2026-10-11T10:00:00Z');
 assert.equal(today.read("availableEpisodeLimit(getCatalogSerie('the-traitors-us'), getCatalogSerie('the-traitors-us').seasons.find(s => s.season === 5))"), 5);
-assert.equal(today.read('calendarUpcomingEvents(Infinity).length'), 150);
+assert.equal(today.read('calendarUpcomingEvents(Infinity).length'), 161);
 assert.equal(today.read("undatedUpcomingForFollowedSeries().some(e => e.serieId === 'dexter-resurrection')"), false);
 assert.equal(today.read("ui.calendarScope = 'followed'; calendarUpcomingEvents(Infinity).length"), 0);
 
@@ -228,8 +228,8 @@ assert.equal(migrated.read("getSerie('love-is-blind-uk').seasons.find(s => s.sea
 assert.equal(migrated.read("ui.calendarScope = 'followed'; calendarSourceEvents().every(e => state.mySeries.some(s => s.id === e.serieId))"), true);
 
 const reviewed = app(null, '2026-10-19T12:00:00Z');
-assert.equal(reviewed.read('calendarUpcomingEvents(Infinity).length'), 140);
-assert.match(reviewed.read('dataReviewSummary()'), /100 series revisadas el 02\/12\/2026.*catálogo completo/);
+assert.equal(reviewed.read('calendarUpcomingEvents(Infinity).length'), 150);
+assert.match(reviewed.read('dataReviewSummary()'), /Catálogo actualizado el 03\/12\/2026.*107 series.*Revisión completa del 02\/12\/2026/);
 assert.equal(available(reviewed, 'furia', 2), 2);
 assert.equal(available(reviewed, 'koh-lanta', 34), 8);
 assert.equal(available(reviewed, 'the-traitors-us', 5), 6);
@@ -333,7 +333,7 @@ assert.equal(preserved.read('state.watchHistory.length'), 1);
 assert.equal(audit.changes.providerResponsesChecked, 200);
 assert.equal(audit.changes.existingEpisodeTitlesReviewed, 6951);
 assert.equal(audit.changes.updatedEpisodeTitles.length, 10);
-assert.ok(audit.series.every(s => s.titleReview.checkedOn === audit.reviewedOn));
+assert.ok(audit.series.every(s => s.titleReview.checkedOn === s.reviewedOn));
 for (const change of audit.changes.updatedEpisodeTitles) {
   const {serieId, season, episode, after} = change;
   assert.equal(current.read(`getCatalogSerie('${serieId}').seasons.find(s => s.season === ${season}).episodes.find(e => e.number === ${episode}).title`), after);
