@@ -56,8 +56,8 @@ async function offlineRequest(url, mode = 'same-origin') {
   const offlineHtml = await offlineRequest('/series/', 'navigate');
   assert.ok(offlineHtml.toString().includes('./release-data.js'));
   const releaseData = await offlineRequest('./release-data.js');
-  assert.ok(releaseData.toString().includes('"reviewedOn": "2026-12-02"'));
-  assert.ok(releaseData.toString().includes('"catalogUpdatedOn": "2026-12-03"'));
+  assert.ok(releaseData.toString().includes('"reviewedOn": "2026-12-10"'));
+  assert.ok(releaseData.toString().includes('"catalogUpdatedOn": "2026-12-10"'));
   assert.ok(offlineHtml.toString().includes('"id": "el-plan-del-diablo"'));
   assert.ok(releaseData.toString().includes('"serieId":"el-plan-del-diablo"'));
   assert.ok(releaseData.toString().includes('2026-11-09T02:00:00Z'));
@@ -65,6 +65,9 @@ async function offlineRequest(url, mode = 'same-origin') {
   assert.ok(releaseData.toString().includes('2027-03-19T01:00:00Z'));
   assert.ok(releaseData.toString().includes('Identity Showdown'));
   assert.ok(releaseData.toString().includes('Panic Attack'));
+  assert.ok(releaseData.toString().includes('A Very Sketchy Christmas'));
+  assert.ok(releaseData.toString().includes('Le buisson qui cache la forêt'));
+  assert.ok(releaseData.toString().includes('Cámara, acción... y venganza'));
   assert.ok(await offlineRequest('./manifest.webmanifest'));
   console.log('OK: app y calendario en caché sin conexión; otras aplicaciones conservan su caché.');
 })().catch(error => {console.error(error); process.exitCode = 1;});

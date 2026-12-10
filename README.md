@@ -1,5 +1,19 @@
 # Tus series
 
+## Revisión completa del 10 de diciembre de 2026
+
+Revisadas las **107 series** del catálogo: 106 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road. Se han contrastado los **7.283 títulos existentes**; el catálogo contiene ahora **7.293 títulos**. `catalog-review.json` conserva las fuentes, las huellas de las **214 respuestas** del proveedor, los cambios y las diferencias de numeración que se mantienen.
+
+Completados cuatro títulos de The Circle T8: **A New Game Plan**, **Loyalties Exposed**, **Pink is the New Block** y **A Very Sketchy Christmas** (capítulos 8–11). Corregidos los dos primeros títulos de Only Murders T6 a **The Changing of the Guard** y **The Girls with the Curls**. El capítulo 9 de The Ultimatum T4 muestra **Ultimatum Day**. [JustWatch España](https://www.justwatch.com/es/serie/furia-2024/temporada-2) publica **Cámara, acción... y venganza** para Furia T2, capítulo 1; los otros siete siguen sin título específico contrastable. La final de The Traitors T6 muestra una etiqueta de final de temporada, identificada como genérica. Se conservan las traducciones, las variantes oficiales y las partes de capítulos dobles.
+
+Incorporada la **T3 de Loups Garous**, con los diez capítulos que confirma [CANAL+](https://www.canalplus.com/divertissement/loups-garous-saison-3/h/32371058_50001/saison-3/) y tres títulos publicados: La manita, Le buisson qui cache la forêt y Dans la sauce. [El anuncio oficial](https://www.canalplus.com/articles/series/loups-garous-quand-debute-la-saison-3-sur-canal) establece el estreno doble del 04/12 y un capítulo cada viernes. TVmaze registra las cinco primeras fechas; las cinco restantes, hasta el 29/01/2027, se calculan por esa pauta y se señalan como pendientes de confirmación individual. No se asigna hora de streaming ni disponibilidad española a esas emisiones francesas.
+
+[Disney España](https://prensa.disney.es/noticias/solo-asesinatos-en-el-edificio-disponibles-el-tr%C3%A1iler-y-p%C3%B3ster-de-la-sexta-temporada-que-llega-en-exclusiva-a-disney%2B-el-8-de-diciembre) confirma Only Murders T6 en España: estreno doble del 08/12, nuevos episodios los martes y final el 26/01/2027. TVmaze ya coincide con el calendario corregido, incluidas las tandas dobles y las fechas de enero; la discrepancia anterior queda documentada como resuelta. [Paramount+](https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/) confirma ahora también el 11/12 para Dexter: Resurrection T2, capítulo 7.
+
+The Beauty pasa a finalizada según TVmaze. Se identifica como información de prensa la cancelación comunicada por The Ankler y recogida por [Bloody Disgusting](https://bloody-disgusting.com/movie/3975602/ryan-murphy-the-beauty-grotesquerie-canceled-fx/), sin atribuir a FX un anuncio público. Las temporadas nuevas que siguen sin fecha permanecen pendientes.
+
+El calendario reúne **7.263 estrenos fechados**, diez más, con **52 próximos** en el momento de la revisión. Only Murders T6 tiene 2/10 capítulos disponibles; Dexter T2, 6/10; The Circle T8, 11/16; y Loups Garous T3, 2/10. Actualizadas las fichas, la fecha de revisión visible y la caché sin conexión. Las pruebas verifican los títulos en ficha y calendario, las fechas sin hora, las temporadas ampliadas y la conservación del progreso, las repeticiones y el historial.
+
 Aplicación estática para seguir capítulos, progreso y próximos estrenos.
 
 ## Incorporaciones del 3 de diciembre de 2026
