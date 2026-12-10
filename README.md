@@ -1,5 +1,11 @@
 # Tus series
 
+## Incorporación de The Amazing Race (USA) del 10 de diciembre de 2026
+
+Añadida **The Amazing Race (USA)** con portada, sinopsis, las **39 temporadas completas** y los títulos de sus **469 capítulos regulares** registrados en [TVmaze](https://www.tvmaze.com/shows/18/the-amazing-race). [CBS / Paramount Press Express](https://www.paramountpressexpress.com/cbs-entertainment/shows/the-amazing-race/episodes/) confirma los doce títulos y las fechas de T39, incluida la final del 09/12 en Estados Unidos, madrugada del **10/12 a las 03:30 en Madrid**. Las fechas de CBS se convierten a Europe/Madrid y no confirman disponibilidad en España. El especial documental del 25.º aniversario se ha consultado y queda fuera de la numeración regular.
+
+La **T40 está renovada**, según la entrevista con la presidenta de CBS recogida por [TVLine](https://www.tvline.com/2341235/the-amazing-race-renewed-season-40-cbs/). Figura pendiente, sin fecha ni número de capítulos confirmados. El catálogo reúne **108 series**, **7.762 títulos** y **7.732 estrenos fechados**. La nueva ficha se ha revisado el mismo día que las otras 107; el informe conserva las fuentes y las huellas de ambas respuestas de TVmaze. Añadido también el título en orden alfabético en `lista de series.pages`. Actualizada la caché sin conexión. Se conserva el progreso guardado.
+
 ## Revisión completa del 10 de diciembre de 2026
 
 Revisadas las **107 series** del catálogo: 106 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road. Se han contrastado los **7.283 títulos existentes**; el catálogo contiene ahora **7.293 títulos**. `catalog-review.json` conserva las fuentes, las huellas de las **214 respuestas** del proveedor, los cambios y las diferencias de numeración que se mantienen.
