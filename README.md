@@ -1,5 +1,17 @@
 # Tus series
 
+## Revisión completa del 17 de diciembre de 2026
+
+Revisadas las **108 series**: 107 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road. Se han repasado los **7.762 títulos** existentes. `catalog-review.json` conserva las fuentes, las huellas de las **216 respuestas** del proveedor y las diferencias de numeración. No se han registrado nuevos capítulos fechados: el calendario mantiene **7.732 estrenos**, con **43 próximos** en el momento de la revisión.
+
+Incorporados **ocho títulos** a las fichas y al calendario: **Sleigh the Game**, **You Can't Handle the Truth Box** y **Double the Blocking, Double the Fun** de The Circle T8 (12–14), publicados por [Disney+ / Hulu](https://www.disneyplus.com/browse/entity-9b7eb48e-e6a1-429a-a5af-6f7202b540d4); **Scary Poppins**, **The 100th** y **Woodstoned** de Ghosts T6 (5–7 del seguimiento), contrastados en TVmaze y [TheTVDB](https://thetvdb.com/series/ghosts-us/allseasons/official); y **Anatomie d'une chute** y **Chifoumi** de Loups Garous T3 (4–5), publicados en la programación de CANAL+ Francia de [Ouest-France](https://programmetv.ouest-france.fr/divers/jeu/loups-garous-m338415983/s03e04-anatomie-d-une-chute-c453031183/). Se conservan las traducciones, las variantes oficiales y las partes de capítulos dobles. Los nombres específicos que siguen sin publicarse permanecen pendientes.
+
+[Netflix Tudum](https://www.netflix.com/tudum/features/the-golden-ticket-season-2-casting-news) confirma la renovación de **El Billete Dorado de Willy Wonka T2** y la apertura del casting el 15/12. Se añade como temporada pendiente, sin fecha ni total de capítulos. Los doce billetes del casting representan plazas de participantes.
+
+Las [bases oficiales de The Circle](https://thecircle.interactnow.tv/Jpe2viW/rules) confirman la final del 18/12 en Estados Unidos. [Tom’s Guide](https://www.tomsguide.com/news/new-tv-shows) publica el horario de las 21:00 ET: el calendario la sitúa a las **03:00 del 19/12 en Madrid**, con el horario identificado como información de prensa. [Paramount+](https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/) confirma ahora las tres fechas restantes de Dexter: Resurrection T2, hasta el 01/01/2027. Estas emisiones estadounidenses no confirman disponibilidad en España.
+
+La revisión refleja **14/16** capítulos disponibles de The Circle T8, **7/10** de Dexter T2, **4/10** de Only Murders T6, **4/22** de Ghosts T6 y **3/10** de Loups Garous T3. Actualizadas las fechas visibles y la caché sin conexión. El calendario enlaza también la fuente del título cuando difiere de la fuente de la fecha. Se conservan el progreso, las repeticiones, el ritmo y el historial de visionado.
+
 ## Incorporación de The Amazing Race (USA) del 10 de diciembre de 2026
 
 Añadida **The Amazing Race (USA)** con portada, sinopsis, las **39 temporadas completas** y los títulos de sus **469 capítulos regulares** registrados en [TVmaze](https://www.tvmaze.com/shows/18/the-amazing-race). [CBS / Paramount Press Express](https://www.paramountpressexpress.com/cbs-entertainment/shows/the-amazing-race/episodes/) confirma los doce títulos y las fechas de T39, incluida la final del 09/12 en Estados Unidos, madrugada del **10/12 a las 03:30 en Madrid**. Las fechas de CBS se convierten a Europe/Madrid y no confirman disponibilidad en España. El especial documental del 25.º aniversario se ha consultado y queda fuera de la numeración regular.

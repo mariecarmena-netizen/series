@@ -32,13 +32,13 @@ assert.equal(fresh.read('catalog.every(s => new Set(s.seasons.map(t => t.season)
 assert.equal(fresh.read('RELEASE_REVIEW.events.every(e => releaseEvents.find(r => r.serieId === e.serieId && r.season === e.season && r.episode === e.episode).serie === getCatalogSerie(e.serieId).name)'), true);
 assert.equal(fresh.read("releaseEvents.filter(e => e.date === '2026-10-23')[0].serieId"), 'the-traitors-us');
 assert.equal(fresh.read('catalog.every(s => RELEASE_REVIEW.providerSources[s.id]?.length > 0)'), true);
-assert.equal(fresh.read('RELEASE_REVIEW.reviewedOn'), '2026-12-10');
-assert.equal(fresh.read('RELEASE_REVIEW.fullReviewedOn'), '2026-12-10');
+assert.equal(fresh.read('RELEASE_REVIEW.reviewedOn'), '2026-12-17');
+assert.equal(fresh.read('RELEASE_REVIEW.fullReviewedOn'), '2026-12-17');
 assert.equal(fresh.read('RELEASE_REVIEW.reviewScope'), 'full');
 assert.equal(fresh.read('RELEASE_REVIEW.reviewedSeriesCount'), 108);
 assert.equal(fresh.read('new Set(RELEASE_REVIEW.reviewedSeriesIds).size'), fresh.read('RELEASE_REVIEW.reviewedSeriesCount'));
 assert.equal(fresh.read("RELEASE_REVIEW.reviewedSeriesIds.every(id => RELEASE_REVIEW.series[id]?.reviewedOn === RELEASE_REVIEW.reviewedOn && getCatalogSerie(id))"), true);
-assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-10');
+assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-17');
 assert.equal(fresh.read('new Set(releaseEvents.map(e => e.serieId)).size'), 108);
 assert.ok(fresh.read('releaseEvents.length') > 6000);
 const audit = JSON.parse(fs.readFileSync(path.join(root, 'catalog-review.json'), 'utf8'));
@@ -50,7 +50,7 @@ assert.equal(audit.reviewedSeriesIds.length, 108);
 assert.ok(audit.series.filter(s => audit.reviewedSeriesIds.includes(s.id)).every(s => s.reviewedOn === audit.reviewedOn));
 assert.ok(audit.series.every(s => fresh.read(`RELEASE_REVIEW.series[${JSON.stringify(s.id)}].reviewedOn`) === s.reviewedOn));
 assert.ok(audit.series.every(s => s.reviewedOn <= audit.catalogUpdatedOn && s.sources.length > 0 && s.verification.checkedOn === s.reviewedOn));
-assert.equal(fresh.read("Object.values(RELEASE_REVIEW.series).filter(s => s.providerReviewedOn === '2026-12-10').length"), 107);
+assert.equal(fresh.read("Object.values(RELEASE_REVIEW.series).filter(s => s.providerReviewedOn === '2026-12-17').length"), 107);
 assert.equal(audit.changes.providerSeriesChecked + audit.changes.officialOnlySeriesChecked, audit.reviewedSeriesCount);
 assert.ok(audit.series.filter(s => s.provider?.id).every(s => s.verification.regularEpisodes > 0 && /^[a-f0-9]{64}$/.test(s.verification.sha256.show) && /^[a-f0-9]{64}$/.test(s.verification.sha256.episodes)));
 assert.equal(fresh.read('releaseEvents.length'), 7732);
@@ -229,7 +229,7 @@ assert.equal(migrated.read("ui.calendarScope = 'followed'; calendarSourceEvents(
 
 const reviewed = app(null, '2026-10-19T12:00:00Z');
 assert.equal(reviewed.read('calendarUpcomingEvents(Infinity).length'), 168);
-assert.match(reviewed.read('dataReviewSummary()'), /108 series revisadas el 10\/12\/2026.*catálogo completo/);
+assert.match(reviewed.read('dataReviewSummary()'), /108 series revisadas el 17\/12\/2026.*catálogo completo/);
 assert.equal(available(reviewed, 'furia', 2), 2);
 assert.equal(available(reviewed, 'koh-lanta', 34), 8);
 assert.equal(available(reviewed, 'the-traitors-us', 5), 6);
@@ -245,7 +245,7 @@ assert.equal(reviewed.read("releaseEvents.filter(e => ['furia','dexter-resurrect
 // La revisión completa incluye estrenos recientes, nuevos calendarios y sus límites de certeza.
 const current = app(null, audit.snapshotAt);
 assert.equal(current.read('calendarUpcomingEvents(Infinity).length'), audit.upcomingEventCount);
-assert.equal(audit.upcomingEventCount, 52);
+assert.equal(audit.upcomingEventCount, 43);
 assert.equal(available(current, 'vision-quest', 1), 8);
 assert.equal(available(current, 'nobody-wants-this', 3), 10);
 assert.equal(available(current, 'lupin', 4), 8);
@@ -253,11 +253,11 @@ assert.equal(available(current, 'koh-lanta', 34), 13);
 assert.equal(available(current, 'love-is-blind-us', 11), 13);
 assert.equal(available(current, 'furia', 2), 8);
 assert.equal(available(current, 'the-traitors-us', 5), 12);
-assert.equal(available(current, 'dexter-resurrection', 2), 6);
-assert.equal(available(current, 'the-circle-us', 8), 11);
+assert.equal(available(current, 'dexter-resurrection', 2), 7);
+assert.equal(available(current, 'the-circle-us', 8), 14);
 assert.equal(available(current, 'el-plan-del-diablo', 3), 14);
 assert.equal(available(current, 'black-doves', 2), 6);
-assert.equal(available(current, 'ghosts-us', 6), 2);
+assert.equal(available(current, 'ghosts-us', 6), 4);
 assert.equal(current.read("RELEASE_REVIEW.series['grande-de-espana'].providerStatus"), 'To Be Determined');
 assert.equal(current.read("RELEASE_REVIEW.series.lupin.providerStatus"), 'To Be Determined');
 assert.match(current.read("releaseStatusText(getCatalogSerie('lupin'))"), /Nueva parte sin anunciar/);
@@ -269,7 +269,7 @@ assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'black-doves'
 assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'black-doves' && e.season === 2 && e.episode > 1).every(e => e.sourceKind === 'provider' && !e.releaseAt)"), true);
 assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).total"), 16);
 assert.match(current.read("getCatalogSerie('the-circle-us').platform"), /Hulu/);
-assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'the-circle-us' && e.season === 8).every(e => e.sourceKind === (e.episode <= 15 ? 'official' : 'provider') && Boolean(e.releaseAt) === (e.episode <= 15) && /Hulu/.test(e.platform))"), true);
+assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'the-circle-us' && e.season === 8).every(e => e.sourceKind === (e.episode <= 15 ? 'official' : 'press') && Boolean(e.releaseAt) && /Hulu/.test(e.platform))"), true);
 assert.equal(current.read("releaseEvents.filter(e => e.serieId === 'ghosts-us' && e.season === 6).length"), 17);
 current.at('2026-11-17T12:00:00Z');
 assert.equal(available(current, 'the-circle-us', 8), 0);
@@ -279,8 +279,10 @@ current.at('2026-11-18T02:00:00Z');
 assert.equal(available(current, 'the-circle-us', 8), 1);
 assert.equal(current.read("releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 1).date"), '2026-11-18');
 assert.equal(current.read("releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 15).releaseAt"), '2026-12-18T02:00:00Z');
-assert.equal(current.read("releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 16).releaseAt"), undefined);
-current.at('2026-12-18T23:00:00Z');
+assert.equal(current.read("releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 16).releaseAt"), '2026-12-19T02:00:00Z');
+current.at('2026-12-19T01:59:59Z');
+assert.equal(available(current, 'the-circle-us', 8), 15);
+current.at('2026-12-19T02:00:00Z');
 assert.equal(available(current, 'the-circle-us', 8), 16);
 
 // Renovación oficial sin inventar capítulos ni fechas; títulos nuevos en ficha y calendario.
@@ -329,16 +331,16 @@ assert.equal(preserved.read("getSerie('on-the-case-with-paula-zahn').seasons.fin
 assert.equal(preserved.read("getSerie('on-the-case-with-paula-zahn').episodesPerDay"), 4);
 assert.equal(preserved.read('state.watchHistory.length'), 1);
 
-// Revisión del 10/12: nombres publicados en la ficha y el calendario, con su fuente.
+// Revisión del 17/12: nombres publicados en la ficha y el calendario, con su fuente.
 assert.equal(audit.changes.providerResponsesChecked, 216);
-assert.equal(audit.changes.existingEpisodeTitlesReviewed, 7283);
-assert.equal(audit.changes.updatedEpisodeTitles.length, 9);
+assert.equal(audit.changes.existingEpisodeTitlesReviewed, 7762);
+assert.equal(audit.changes.updatedEpisodeTitles.length, 8);
 assert.ok(audit.series.every(s => s.titleReview.checkedOn === s.reviewedOn));
 for (const change of audit.changes.updatedEpisodeTitles) {
   const {serieId, season, episode, after} = change;
   assert.equal(current.read(`getCatalogSerie('${serieId}').seasons.find(s => s.season === ${season}).episodes.find(e => e.number === ${episode}).title`), after);
   assert.equal(current.read(`releaseEvents.find(e => e.serieId === '${serieId}' && e.season === ${season} && e.episode === ${episode}).title`), after);
-  assert.match(change.sourceUrl, /^https:\/\/www\.(tvmaze\.com\/episodes\/|justwatch\.com\/es\/serie\/)/);
+  assert.match(change.sourceUrl, /^https:\/\/(?:www\.(?:tvmaze\.com\/episodes\/|disneyplus\.com\/)|thetvdb\.com\/|programmetv\.ouest-france\.fr\/)/);
 }
 assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[4].title"), 'Identity Showdown');
 assert.equal(current.read("getCatalogSerie('dexter-resurrection').seasons.find(s => s.season === 2).episodes[5].title"), 'Panic Attack');
@@ -346,7 +348,7 @@ assert.equal(current.read("getCatalogSerie('recale').seasons[0].episodes[0].titl
 assert.equal(current.read("getCatalogSerie('les-traitres-m6').seasons.find(s => s.season === 6).total"), 8);
 
 // Revisión de títulos completa: nombres nuevos, partes y variantes oficiales conservadas.
-assert.equal(audit.changes.newlyPublishedEpisodeTitles, 6);
+assert.equal(audit.changes.newlyPublishedEpisodeTitles, 8);
 assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[5].title"), 'Thanks for Nothing');
 assert.equal(current.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[6].title"), "America's Catfish");
 assert.equal(current.read("getCatalogSerie('modern-family').seasons.find(s => s.season === 6).episodes[1].title"), 'Do Not Push');
@@ -401,8 +403,8 @@ assert.equal(winter.read("getCatalogSerie('the-traitors-us').seasons.find(s => s
 
 // Loups Garous: diez capítulos oficiales, títulos nuevos y fechas calculadas señaladas.
 const december = app(null, audit.snapshotAt);
-assert.equal(available(december, 'loups-garous-canal-plus', 3), 2);
-assert.equal(available(december, 'only-murders-in-the-building', 6), 2);
+assert.equal(available(december, 'loups-garous-canal-plus', 3), 3);
+assert.equal(available(december, 'only-murders-in-the-building', 6), 4);
 assert.equal(december.read("getCatalogSerie('loups-garous-canal-plus').seasons.find(s => s.season === 3).total"), 10);
 assert.equal(december.read("releaseEvents.filter(e => e.serieId === 'loups-garous-canal-plus' && e.season === 3).length"), 10);
 assert.equal(december.read("releaseEvents.filter(e => e.serieId === 'loups-garous-canal-plus' && e.season === 3).every(e => !e.releaseAt)"), true);
@@ -416,9 +418,9 @@ assert.equal(december.read("getCatalogSerie('the-beauty').seasons.length"), 1);
 assert.equal(december.read("RELEASE_REVIEW.series['the-beauty'].providerStatus"), 'Ended');
 assert.equal(december.read("getCatalogSerie('furia').seasons.find(s => s.season === 2).episodes[0].title"), 'Cámara, acción... y venganza');
 assert.match(december.read("releaseEvents.find(e => e.serieId === 'furia' && e.season === 2 && e.episode === 1).titleSourceUrl"), /justwatch/);
-assert.equal(december.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[11].title"), 'Episodio 12 · título pendiente');
+assert.equal(december.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[11].title"), 'Sleigh the Game');
 assert.equal(audit.series.reduce((count, s) => count + s.titleReview.catalogEpisodeTitles, 0), 7762);
-assert.equal(audit.series.find(s => s.id === 'brain-games').verification.additionalVerification.checkedOn, '2026-12-10');
+assert.equal(audit.series.find(s => s.id === 'brain-games').verification.additionalVerification.checkedOn, '2026-12-17');
 
 // La ampliación de una temporada pendiente conserva los visionados y el ritmo anteriores.
 const loupsSaved = JSON.parse(december.read("JSON.stringify(getCatalogSerie('loups-garous-canal-plus'))"));
@@ -434,5 +436,26 @@ assert.equal(loupsMigrated.read("getSerie('loups-garous-canal-plus').seasons[2].
 assert.equal(loupsMigrated.read("getSerie('loups-garous-canal-plus').episodesPerDay"), 4);
 assert.equal(loupsMigrated.read('state.watchHistory.length'), 1);
 assert.equal(loupsMigrated.read("completedWatchCount('loups-garous-canal-plus')"), 1);
+
+// La renovación añade una temporada sin inventar fecha, total ni plazas de episodios.
+const wonkaSaved = JSON.parse(december.read("JSON.stringify(getCatalogSerie('wonkas-the-golden-ticket'))"));
+wonkaSaved.seasons = wonkaSaved.seasons.filter(s => s.season === 1);
+wonkaSaved.seasons[0].watched = 9;
+wonkaSaved.episodesPerDay = 3;
+const wonkaUpdated = app({mySeries:[wonkaSaved], watchHistory:[{serieId:wonkaSaved.id, season:1, watchedAt:'2026-10-01T20:00:00'}], viewingHistory:{[wonkaSaved.id]:1}}, audit.snapshotAt);
+assert.equal(wonkaUpdated.read("getSerie('wonkas-the-golden-ticket').seasons[0].watched"), 9);
+assert.equal(wonkaUpdated.read("getSerie('wonkas-the-golden-ticket').episodesPerDay"), 3);
+assert.equal(wonkaUpdated.read("completedWatchCount('wonkas-the-golden-ticket')"), 1);
+assert.equal(wonkaUpdated.read('state.watchHistory.length'), 1);
+assert.equal(wonkaUpdated.read("getSerie('wonkas-the-golden-ticket').seasons.find(s => s.season === 2).total"), 0);
+assert.equal(wonkaUpdated.read("getSerie('wonkas-the-golden-ticket').seasons.find(s => s.season === 2).totalKnown"), false);
+assert.equal(wonkaUpdated.read("catalogFilterKind(getCatalogSerie('wonkas-the-golden-ticket'))"), 'upcoming');
+assert.equal(wonkaUpdated.read("releaseEvents.some(e => e.serieId === 'wonkas-the-golden-ticket' && e.season === 2)"), false);
+
+// La final de Hulu cambia de día al convertir 21:00 ET a Madrid; la fuente es prensa.
+assert.equal(wonkaUpdated.read("releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 16).date"), '2026-12-19');
+assert.match(wonkaUpdated.read("calendarEventHtml(releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 16))"), /Programación publicada en prensa/);
+assert.match(wonkaUpdated.read("calendarEventHtml(releaseEvents.find(e => e.serieId === 'the-circle-us' && e.season === 8 && e.episode === 12))"), /Fuente del título/);
+assert.equal(wonkaUpdated.read("releaseEvents.filter(e => e.serieId === 'dexter-resurrection' && e.season === 2).every(e => e.sourceKind === 'official' && !e.releaseAt)"), true);
 
 console.log(`OK: ${fresh.read('catalog.length')} series, calendario, horarios, estrenos progresivos y conservación del progreso.`);
