@@ -1,5 +1,15 @@
 # Tus series
 
+## Incorporaciones de Apple TV del 20 de diciembre de 2026
+
+Añadidas **Pluribus**, **Brothers**, **Hermanas hasta la muerte (Bad Sisters)** y **Mono malo (Bad Monkey)** a la app, con portadas, sinopsis, temporadas, títulos originales y fuentes. Los cuatro títulos figuran también en orden alfabético en `lista de series.pages`. El catálogo reúne **115 series**, con **49 títulos nuevos** y **55 estrenos fechados** incorporados al calendario, que contiene **8.593 registros**.
+
+Pluribus conserva los nueve capítulos de T1. Su T2 queda pendiente de fecha, con diez capítulos anunciados por Rhea Seehorn en Jimmy Kimmel Live! el 15/12, según [BroadwayWorld](https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216). Se identifica como información de prensa; TVmaze aún no publica el total. **Brothers** corresponde a la comedia de Apple TV con Matthew McConaughey y Woody Harrelson: sus ocho capítulos están completos y el calendario coincide con [el anuncio oficial](https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/). **Hermanas hasta la muerte** incorpora sus 18 capítulos de dos temporadas, sin tercera confirmada; no se atribuye a Apple un anuncio de cancelación a partir del estado del proveedor.
+
+**Mono malo** incorpora T1 completa y los diez estrenos de T2: tres capítulos disponibles al 20/12 y el próximo el 23/12. [Apple confirma](https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/) estrenos cada miércoles hasta el 03/02/2027 y la renovación de T3, que se añade sin fecha ni total. Se conocen los títulos hasta T2 E4; los seis restantes permanecen pendientes. No se asignan horas automáticas del proveedor a los estrenos de streaming.
+
+`catalog-review.json` conserva las fuentes y las huellas de las ocho respuestas de TVmaze, con una incorporación independiente de la revisión completa del 17/12/2026. Actualizada la caché sin conexión. Se conserva el progreso guardado.
+
 ## Incorporaciones del 20 de diciembre de 2026
 
 Añadidas **Faites entrer l’accusé**, **Enquêtes criminelles** y **Chroniques criminelles** a la app y a la lista alfabética de `lista de series.pages`. Las fichas incluyen portada, sinopsis, plataformas francesas y fuentes. El catálogo reúne **111 series**.

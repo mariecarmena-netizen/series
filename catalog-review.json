@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-17",
   "timeZone": "Europe/Madrid",
-  "catalogSize": 111,
+  "catalogSize": 115,
   "scope": "Revisión completa del 17/12/2026 de las 108 series: 107 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road: 216 respuestas del proveedor verificadas. Repasados los 7.762 títulos existentes; ocho nombres publicados incorporados a fichas y calendario. Renovación oficial de Willy Wonka T2, sin fecha ni total. Corregida la final de The Circle a las 03:00 del 19/12 de Madrid con horario atribuido a prensa; las bases oficiales confirman el 18/12 estadounidense. Paramount+ confirma las tres fechas restantes de Dexter T2. Se conservan traducciones, variantes oficiales, numeración regional y progreso.",
   "series": [
     {
@@ -11833,9 +11833,494 @@
           "note": "La programación oficial de TFX confirma emisiones en diciembre de 2026; el catálogo de episodios de TheTVDB es parcial y antiguo."
         }
       ]
+    },
+    {
+      "id": "pluribus",
+      "name": "Pluribus",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 86175,
+        "name": "Pluribus",
+        "language": "English",
+        "network": "Apple TV",
+        "url": "https://www.tvmaze.com/shows/86175/pluribus",
+        "status": "Running"
+      },
+      "upcomingInProvider": [],
+      "note": "T1 completa: nueve títulos originales y fechas registrados en TVmaze. Apple TV confirma la segunda temporada. Rhea Seehorn anuncia diez capítulos y confirma el rodaje en su entrevista del 15/12/2026 en Jimmy Kimmel Live!, recogida por BroadwayWorld; se identifica como información de prensa. TVmaze aún no publica el total de T2. Se incorporan los diez capítulos previstos, sin inventar sus títulos ni fechas. Las fechas históricas conservan la fuente individual del proveedor; no se usan sus marcas automáticas como horas de estreno.",
+      "catalogStatus": "Temporada 1 completa · 9 capítulos · T2 en rodaje, sin fecha de estreno",
+      "sources": [
+        {
+          "label": "Apple TV España · ficha y disponibilidad",
+          "url": "https://tv.apple.com/es/show/pluribus/umc.cmc.37axgovs2yozlyh3c2cmwzlza"
+        },
+        {
+          "label": "Apple TV · segunda temporada confirmada",
+          "url": "https://www.youtube.com/watch?v=_lPkj-BbS5I"
+        },
+        {
+          "label": "BroadwayWorld · entrevista de Rhea Seehorn en Jimmy Kimmel Live! (15/12/2026)",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/86175/pluribus"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 9,
+        "unresolvedSeasons": [
+          {
+            "season": 2,
+            "catalogEpisodes": 10,
+            "documentedEpisodeTitles": 0,
+            "datedEpisodes": 0,
+            "reason": "T2 en rodaje · 10 capítulos anunciados por Rhea Seehorn en Jimmy Kimmel Live! (15/12/2026), según BroadwayWorld · fecha y títulos pendientes"
+          }
+        ]
+      },
+      "availableEpisodes": 9,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://api.tvmaze.com/shows/86175?embed=seasons",
+          "https://api.tvmaze.com/shows/86175/episodes?specials=1"
+        ],
+        "method": "Ficha y todas las temporadas y episodios, incluidos especiales, consultados en TVmaze. Identidad, disponibilidad y novedades contrastadas con Apple TV. Los títulos originales publicados se conservan; TBA no se adopta como título. Las fechas sin hora anunciada no usan las marcas automáticas del proveedor. Las renovaciones y los totales procedentes de entrevistas se atribuyen a su fuente.",
+        "fetchedAt": "2026-12-20T16:08:27.297312+00:00",
+        "providerUpdatedAt": "2026-07-04T16:32:04+00:00",
+        "regularEpisodes": 9,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 9,
+            "premiereDate": "2025-11-07",
+            "endDate": "2025-12-24"
+          },
+          {
+            "number": 2,
+            "episodeOrder": null,
+            "premiereDate": null,
+            "endDate": null
+          }
+        ],
+        "sha256": {
+          "show": "6201f855ddb73bc8a18615e981194ca87508c599c468c8854a1c094f672ff8dd",
+          "episodes": "aea1ace6fe400fcdcdeb590d762af9f16e1fbc3e8587ca540f340c97893b00c4"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 9,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 10,
+        "method": "Títulos originales de TVmaze; las posiciones sin nombre publicado permanecen pendientes.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 9
+      },
+      "resolvedProviderDiscrepancies": [
+        {
+          "field": "season 2 episodeOrder",
+          "providerValue": null,
+          "catalogValue": 10,
+          "sourceUrl": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216",
+          "note": "Total anunciado por Rhea Seehorn en Jimmy Kimmel Live! el 15/12/2026, recogido por BroadwayWorld. Fecha y títulos pendientes."
+        }
+      ]
+    },
+    {
+      "id": "brothers",
+      "name": "Brothers",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 68625,
+        "name": "Brothers",
+        "language": "English",
+        "network": "Apple TV",
+        "url": "https://www.tvmaze.com/shows/68625/brothers",
+        "status": "Running"
+      },
+      "upcomingInProvider": [],
+      "note": "Comedia de Apple TV de 2026 con Matthew McConaughey y Woody Harrelson; no corresponde a las series homónimas de otros años. Ocho capítulos con títulos originales de TVmaze. Apple confirma el estreno doble del 23/09/2026 y un episodio cada miércoles hasta el 04/11/2026, coincidentes con el proveedor. Sin segunda temporada confirmada en las fuentes consultadas. Fechas sin hora anunciada; no se adoptan las marcas automáticas de streaming del proveedor.",
+      "catalogStatus": "1 temporada completa · 8 capítulos · sin segunda temporada confirmada",
+      "sources": [
+        {
+          "label": "Apple TV España · ficha y disponibilidad",
+          "url": "https://tv.apple.com/es/show/brothers/umc.cmc.17g1y5mzqp92sc0ge1c0hdorg"
+        },
+        {
+          "label": "Apple TV · ocho capítulos y calendario oficial de T1",
+          "url": "https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/68625/brothers"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 8,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 8,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://api.tvmaze.com/shows/68625?embed=seasons",
+          "https://api.tvmaze.com/shows/68625/episodes?specials=1"
+        ],
+        "method": "Ficha y todas las temporadas y episodios, incluidos especiales, consultados en TVmaze. Identidad, disponibilidad y novedades contrastadas con Apple TV. Los títulos originales publicados se conservan; TBA no se adopta como título. Las fechas sin hora anunciada no usan las marcas automáticas del proveedor. Las renovaciones y los totales procedentes de entrevistas se atribuyen a su fuente.",
+        "fetchedAt": "2026-12-20T16:08:27.297312+00:00",
+        "providerUpdatedAt": "2026-11-04T14:57:32+00:00",
+        "regularEpisodes": 8,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 8,
+            "premiereDate": "2026-09-23",
+            "endDate": "2026-11-04"
+          }
+        ],
+        "sha256": {
+          "show": "0b44f3b752318856864cc9a808318439b1a33a6305d0e3b3d29bf7daa3309e5b",
+          "episodes": "ce54607e89e3828fd2b72c7ca13a02e45bbbc1fd8d0c503a6374a4759b61aaa3"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 8,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; las posiciones sin nombre publicado permanecen pendientes.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 8
+      }
+    },
+    {
+      "id": "bad-sisters",
+      "name": "Hermanas hasta la muerte",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 61235,
+        "name": "Bad Sisters",
+        "language": "English",
+        "network": "Apple TV",
+        "url": "https://www.tvmaze.com/shows/61235/bad-sisters",
+        "status": "Ended"
+      },
+      "upcomingInProvider": [],
+      "note": "Bad Sisters, titulada Hermanas hasta la muerte en España. Dos temporadas completas de diez y ocho capítulos; títulos originales y fechas históricas de TVmaze. Apple España confirma la ficha y el estreno de T2 del 13/11/2024. TVmaze marca Ended; se muestra la situación comprobable de dos temporadas completas, sin tercera confirmada, sin atribuir a Apple un anuncio de cancelación. Las fechas individuales conservan su fuente de proveedor; las marcas automáticas no se tratan como horarios anunciados.",
+      "catalogStatus": "2 temporadas completas · 18 capítulos · sin tercera temporada confirmada",
+      "sources": [
+        {
+          "label": "Apple TV España · Hermanas hasta la muerte",
+          "url": "https://tv.apple.com/es/show/hermanas-hasta-la-muerte/umc.cmc.14kr4vv65unannh7doqgvlh20"
+        },
+        {
+          "label": "Apple TV Press España · ficha oficial de T2",
+          "url": "https://www.apple.com/es/tv-pr/originals/bad-sisters/"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/61235/bad-sisters"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 18,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 18,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://api.tvmaze.com/shows/61235?embed=seasons",
+          "https://api.tvmaze.com/shows/61235/episodes?specials=1"
+        ],
+        "method": "Ficha y todas las temporadas y episodios, incluidos especiales, consultados en TVmaze. Identidad, disponibilidad y novedades contrastadas con Apple TV. Los títulos originales publicados se conservan; TBA no se adopta como título. Las fechas sin hora anunciada no usan las marcas automáticas del proveedor. Las renovaciones y los totales procedentes de entrevistas se atribuyen a su fuente.",
+        "fetchedAt": "2026-12-20T16:08:27.297312+00:00",
+        "providerUpdatedAt": "2026-05-25T14:56:37+00:00",
+        "regularEpisodes": 18,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 10,
+            "premiereDate": "2022-08-19",
+            "endDate": "2022-10-14"
+          },
+          {
+            "number": 2,
+            "episodeOrder": 8,
+            "premiereDate": "2024-11-13",
+            "endDate": "2024-12-24"
+          }
+        ],
+        "sha256": {
+          "show": "703df12b0bff041be33cdf4fcd32b0dadd3264b052ad1089936db57e2dad577c",
+          "episodes": "167650f05fb4f740ed05b81d79eaf0e53309653fd16a39a10ed13f7444adea46"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 18,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos originales de TVmaze; las posiciones sin nombre publicado permanecen pendientes.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 18
+      },
+      "resolvedProviderDiscrepancies": [
+        {
+          "field": "status",
+          "providerValue": "Ended",
+          "catalogValue": "2 temporadas completas · 18 capítulos · sin tercera temporada confirmada",
+          "sourceUrl": "https://www.apple.com/es/tv-pr/originals/bad-sisters/",
+          "note": "La ficha oficial acredita dos temporadas. No se atribuye a Apple un anuncio de cancelación ni se crea una tercera temporada sin confirmar."
+        }
+      ]
+    },
+    {
+      "id": "bad-monkey",
+      "name": "Mono malo",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 56778,
+        "name": "Bad Monkey",
+        "language": "English",
+        "network": "Apple TV",
+        "url": "https://www.tvmaze.com/shows/56778/bad-monkey",
+        "status": "Running"
+      },
+      "upcomingInProvider": [
+        {
+          "season": 2,
+          "episode": 4,
+          "date": "2026-12-23",
+          "title": "Wolves Are Pack Animals"
+        },
+        {
+          "season": 2,
+          "episode": 5,
+          "date": "2026-12-30",
+          "title": "TBA"
+        },
+        {
+          "season": 2,
+          "episode": 6,
+          "date": "2027-01-06",
+          "title": "TBA"
+        },
+        {
+          "season": 2,
+          "episode": 7,
+          "date": "2027-01-13",
+          "title": "TBA"
+        },
+        {
+          "season": 2,
+          "episode": 8,
+          "date": "2027-01-20",
+          "title": "TBA"
+        },
+        {
+          "season": 2,
+          "episode": 9,
+          "date": "2027-01-27",
+          "title": "TBA"
+        },
+        {
+          "season": 2,
+          "episode": 10,
+          "date": "2027-02-03",
+          "title": "TBA"
+        }
+      ],
+      "note": "Bad Monkey, titulada Mono malo en España. T1 completa: diez capítulos. T2 tiene diez capítulos y tres disponibles al 20/12/2026. Apple confirma un estreno cada miércoles desde el 02/12/2026 hasta el 03/02/2027; las diez fechas coinciden con TVmaze y se atribuyen al anuncio oficial, sin hora inventada. Los títulos originales publicados llegan hasta T2 E4; E5–E10 siguen pendientes y no se importan como TBA. Apple renovó T3 el 30/11/2026; queda pendiente, sin fecha ni total, aunque TVmaze aún no la enumera.",
+      "catalogStatus": "Temporada 2 en emisión · 3/10 capítulos disponibles · T3 renovada",
+      "sources": [
+        {
+          "label": "Apple TV España · Mono malo y estreno de T2",
+          "url": "https://www.apple.com/es/tv-pr/originals/bad-monkey/"
+        },
+        {
+          "label": "Apple TV · calendario de T2 y renovación oficial de T3 (30/11/2026)",
+          "url": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/56778/bad-monkey"
+        }
+      ],
+      "confirmedUpcoming": [
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 4,
+          "date": "2026-12-23",
+          "title": "Wolves Are Pack Animals",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada",
+          "titleSourceUrl": "https://www.tvmaze.com/episodes/3706177/bad-monkey-2x04-wolves-are-pack-animals"
+        },
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 5,
+          "date": "2026-12-30",
+          "title": "Capítulo 5 · título pendiente",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada"
+        },
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 6,
+          "date": "2027-01-06",
+          "title": "Capítulo 6 · título pendiente",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada"
+        },
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 7,
+          "date": "2027-01-13",
+          "title": "Capítulo 7 · título pendiente",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada"
+        },
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 8,
+          "date": "2027-01-20",
+          "title": "Capítulo 8 · título pendiente",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada"
+        },
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 9,
+          "date": "2027-01-27",
+          "title": "Capítulo 9 · título pendiente",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada"
+        },
+        {
+          "serieId": "bad-monkey",
+          "serie": "Mono malo",
+          "season": 2,
+          "episode": 10,
+          "date": "2027-02-03",
+          "title": "Capítulo 10 · título pendiente",
+          "platform": "Apple TV",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Estreno en Apple TV · fecha sin hora anunciada"
+        }
+      ],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 20,
+        "unresolvedSeasons": [
+          {
+            "season": 3,
+            "catalogEpisodes": 0,
+            "documentedEpisodeTitles": 0,
+            "datedEpisodes": 0,
+            "reason": "T3 renovada por Apple TV el 30/11/2026 · adaptación de Razor Girl · fecha y total de capítulos pendientes"
+          }
+        ]
+      },
+      "availableEpisodes": 13,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://api.tvmaze.com/shows/56778?embed=seasons",
+          "https://api.tvmaze.com/shows/56778/episodes?specials=1"
+        ],
+        "method": "Ficha y todas las temporadas y episodios, incluidos especiales, consultados en TVmaze. Identidad, disponibilidad y novedades contrastadas con Apple TV. Los títulos originales publicados se conservan; TBA no se adopta como título. Las fechas sin hora anunciada no usan las marcas automáticas del proveedor. Las renovaciones y los totales procedentes de entrevistas se atribuyen a su fuente.",
+        "fetchedAt": "2026-12-20T16:08:27.297312+00:00",
+        "providerUpdatedAt": "2026-12-16T12:38:12+00:00",
+        "regularEpisodes": 20,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 10,
+            "premiereDate": "2024-08-14",
+            "endDate": "2024-10-09"
+          },
+          {
+            "number": 2,
+            "episodeOrder": 10,
+            "premiereDate": "2026-12-02",
+            "endDate": "2027-02-03"
+          }
+        ],
+        "sha256": {
+          "show": "d07261f36f67f2c6ed4f58e98b2b6c645f047c277af30ff53108a86d1287dbb0",
+          "episodes": "2cd3dda0ee4fa53f7e5769d8a2686056555b816015a7a8e6da5d57890366e029"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 14,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 6,
+        "method": "Títulos originales de TVmaze; las posiciones sin nombre publicado permanecen pendientes.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 14
+      },
+      "resolvedProviderDiscrepancies": [
+        {
+          "field": "seasons",
+          "providerValue": [
+            1,
+            2
+          ],
+          "catalogValue": [
+            1,
+            2,
+            3
+          ],
+          "sourceUrl": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/",
+          "note": "Apple confirma T3; se añade pendiente, sin fecha ni total."
+        }
+      ]
     }
   ],
-  "calendarEventCount": 8538,
+  "calendarEventCount": 8593,
   "fullReviewedOn": "2026-12-17",
   "reviewScope": "full",
   "reviewedSeriesCount": 108,
@@ -12110,7 +12595,7 @@
     ],
     "unchangedProviderSeasonSchedules": true
   },
-  "upcomingEventCount": 43,
+  "upcomingEventCount": 50,
   "snapshotAt": "2026-12-17T16:52:29+00:00",
   "catalogUpdatedOn": "2026-12-20",
   "catalogAdditions": [
@@ -12183,6 +12668,40 @@
         }
       },
       "note": "Incorporación de tres programas. La revisión completa anterior del 17/12/2026 y sus métricas se conservan. Los catálogos históricos de Enquêtes criminelles y Chroniques criminelles son parciales; no se afirma una revisión completa de los 111 programas."
+    },
+    {
+      "addedOn": "2026-12-20",
+      "seriesIds": [
+        "pluribus",
+        "brothers",
+        "bad-sisters",
+        "bad-monkey"
+      ],
+      "addedEpisodeTitles": 49,
+      "addedCalendarEvents": 55,
+      "series": {
+        "pluribus": {
+          "titles": 9,
+          "datedEpisodes": 9,
+          "seasons": 2
+        },
+        "brothers": {
+          "titles": 8,
+          "datedEpisodes": 8,
+          "seasons": 1
+        },
+        "bad-sisters": {
+          "titles": 18,
+          "datedEpisodes": 18,
+          "seasons": 2
+        },
+        "bad-monkey": {
+          "titles": 14,
+          "datedEpisodes": 20,
+          "seasons": 3
+        }
+      },
+      "note": "Cuatro series de Apple TV incorporadas con títulos originales y fechas verificadas. Pluribus T2: diez capítulos anunciados por su protagonista, sin fecha. Mono malo T2: calendario oficial; T3 renovada sin fecha ni total. Se conserva la revisión completa del 17/12/2026 y sus métricas; las incorporaciones del 20/12 tienen revisión individual."
     }
   ]
 }

@@ -58,7 +58,7 @@ async function offlineRequest(url, mode = 'same-origin') {
   const releaseData = await offlineRequest('./release-data.js');
   assert.ok(releaseData.toString().includes('"reviewedOn": "2026-12-17"'));
   assert.ok(releaseData.toString().includes('"catalogUpdatedOn": "2026-12-20"'));
-  for (const id of ['faites-entrer-laccuse', 'enquetes-criminelles', 'chroniques-criminelles']) {
+  for (const id of ['faites-entrer-laccuse', 'enquetes-criminelles', 'chroniques-criminelles', 'pluribus', 'brothers', 'bad-sisters', 'bad-monkey']) {
     assert.ok(offlineHtml.toString().includes(`"id": "${id}"`));
     assert.ok(releaseData.toString().includes(`"serieId":"${id}"`));
   }

@@ -6,6 +6,86 @@ const RELEASE_REVIEW = {
   "catalogUpdatedOn": "2026-12-20",
   "timeZone": "Europe/Madrid",
   "series": {
+    "pluribus": {
+      "reviewedOn": "2026-12-20",
+      "sources": [
+        {
+          "label": "Apple TV España · ficha y disponibilidad",
+          "url": "https://tv.apple.com/es/show/pluribus/umc.cmc.37axgovs2yozlyh3c2cmwzlza"
+        },
+        {
+          "label": "Apple TV · segunda temporada confirmada",
+          "url": "https://www.youtube.com/watch?v=_lPkj-BbS5I"
+        },
+        {
+          "label": "BroadwayWorld · entrevista de Rhea Seehorn en Jimmy Kimmel Live! (15/12/2026)",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216"
+        }
+      ],
+      "providerReviewedOn": "2026-12-20",
+      "providerStatus": "Running",
+      "dataNote": "T1 completa: nueve títulos originales y fechas registrados en TVmaze. Apple TV confirma la segunda temporada. Rhea Seehorn anuncia diez capítulos y confirma el rodaje en su entrevista del 15/12/2026 en Jimmy Kimmel Live!, recogida por BroadwayWorld; se identifica como información de prensa. TVmaze aún no publica el total de T2. Se incorporan los diez capítulos previstos, sin inventar sus títulos ni fechas. Las fechas históricas conservan la fuente individual del proveedor; no se usan sus marcas automáticas como horas de estreno.",
+      "status": "Temporada 1 completa · 9 capítulos · T2 en rodaje, sin fecha de estreno"
+    },
+    "brothers": {
+      "reviewedOn": "2026-12-20",
+      "sources": [
+        {
+          "label": "Apple TV España · ficha y disponibilidad",
+          "url": "https://tv.apple.com/es/show/brothers/umc.cmc.17g1y5mzqp92sc0ge1c0hdorg"
+        },
+        {
+          "label": "Apple TV · ocho capítulos y calendario oficial de T1",
+          "url": "https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/"
+        }
+      ],
+      "providerReviewedOn": "2026-12-20",
+      "providerStatus": "Running",
+      "dataNote": "Comedia de Apple TV de 2026 con Matthew McConaughey y Woody Harrelson; no corresponde a las series homónimas de otros años. Ocho capítulos con títulos originales de TVmaze. Apple confirma el estreno doble del 23/09/2026 y un episodio cada miércoles hasta el 04/11/2026, coincidentes con el proveedor. Sin segunda temporada confirmada en las fuentes consultadas. Fechas sin hora anunciada; no se adoptan las marcas automáticas de streaming del proveedor.",
+      "status": "1 temporada completa · 8 capítulos · sin segunda temporada confirmada"
+    },
+    "bad-sisters": {
+      "reviewedOn": "2026-12-20",
+      "sources": [
+        {
+          "label": "Apple TV España · Hermanas hasta la muerte",
+          "url": "https://tv.apple.com/es/show/hermanas-hasta-la-muerte/umc.cmc.14kr4vv65unannh7doqgvlh20"
+        },
+        {
+          "label": "Apple TV Press España · ficha oficial de T2",
+          "url": "https://www.apple.com/es/tv-pr/originals/bad-sisters/"
+        }
+      ],
+      "providerReviewedOn": "2026-12-20",
+      "providerStatus": "Ended",
+      "dataNote": "Bad Sisters, titulada Hermanas hasta la muerte en España. Dos temporadas completas de diez y ocho capítulos; títulos originales y fechas históricas de TVmaze. Apple España confirma la ficha y el estreno de T2 del 13/11/2024. TVmaze marca Ended; se muestra la situación comprobable de dos temporadas completas, sin tercera confirmada, sin atribuir a Apple un anuncio de cancelación. Las fechas individuales conservan su fuente de proveedor; las marcas automáticas no se tratan como horarios anunciados.",
+      "status": "2 temporadas completas · 18 capítulos · sin tercera temporada confirmada"
+    },
+    "bad-monkey": {
+      "reviewedOn": "2026-12-20",
+      "sources": [
+        {
+          "label": "Apple TV España · Mono malo y estreno de T2",
+          "url": "https://www.apple.com/es/tv-pr/originals/bad-monkey/"
+        },
+        {
+          "label": "Apple TV · calendario de T2 y renovación oficial de T3 (30/11/2026)",
+          "url": "https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/"
+        }
+      ],
+      "providerReviewedOn": "2026-12-20",
+      "providerStatus": "Running",
+      "dataNote": "Bad Monkey, titulada Mono malo en España. T1 completa: diez capítulos. T2 tiene diez capítulos y tres disponibles al 20/12/2026. Apple confirma un estreno cada miércoles desde el 02/12/2026 hasta el 03/02/2027; las diez fechas coinciden con TVmaze y se atribuyen al anuncio oficial, sin hora inventada. Los títulos originales publicados llegan hasta T2 E4; E5–E10 siguen pendientes y no se importan como TBA. Apple renovó T3 el 30/11/2026; queda pendiente, sin fecha ni total, aunque TVmaze aún no la enumera.",
+      "status": "Temporada 2 en emisión · 3/10 capítulos disponibles · T3 renovada",
+      "trackingSeason": 2,
+      "renewalNote": "T3 renovada por Apple · fecha y capítulos pendientes",
+      "seasons": [
+        {
+          "season": 3,
+          "totalKnown": false
+        }
+      ]
+    },
     "faites-entrer-laccuse": {
       "reviewedOn": "2026-12-20",
       "sources": [
@@ -6316,6 +6396,30 @@ const RELEASE_REVIEW = {
     }
   },
   "providerSources": {
+    "pluribus": [
+      {
+        "label": "TVmaze · ficha, temporadas y episodios registrados",
+        "url": "https://www.tvmaze.com/shows/86175/pluribus"
+      }
+    ],
+    "brothers": [
+      {
+        "label": "TVmaze · ficha, temporadas y episodios registrados",
+        "url": "https://www.tvmaze.com/shows/68625/brothers"
+      }
+    ],
+    "bad-sisters": [
+      {
+        "label": "TVmaze · ficha, temporadas y episodios registrados",
+        "url": "https://www.tvmaze.com/shows/61235/bad-sisters"
+      }
+    ],
+    "bad-monkey": [
+      {
+        "label": "TVmaze · ficha, temporadas y episodios registrados",
+        "url": "https://www.tvmaze.com/shows/56778/bad-monkey"
+      }
+    ],
     "faites-entrer-laccuse": [
       {
         "label": "TVmaze · ficha, temporadas y episodios registrados",
@@ -7098,6 +7202,61 @@ const RELEASE_REVIEW = {
     "the-amazing-race-us"
   ],
   "events": [
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":1,"date":"2025-11-07","title":"We Is Us","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314578/pluribus-1x01-we-is-us","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":2,"date":"2025-11-07","title":"Pirate Lady","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314579/pluribus-1x02-pirate-lady","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":3,"date":"2025-11-14","title":"Grenade","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314580/pluribus-1x03-grenade","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":4,"date":"2025-11-21","title":"Please, Carol","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314581/pluribus-1x04-please-carol","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":5,"date":"2025-11-26","title":"Got Milk","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314582/pluribus-1x05-got-milk","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":6,"date":"2025-12-05","title":"HDP","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314583/pluribus-1x06-hdp","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":7,"date":"2025-12-12","title":"The Gap","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314584/pluribus-1x07-the-gap","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":8,"date":"2025-12-19","title":"Charm Offensive","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314585/pluribus-1x08-charm-offensive","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"pluribus","serie":"Pluribus","season":1,"episode":9,"date":"2025-12-24","title":"La Chica o El Mundo","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/3314586/pluribus-1x09-la-chica-o-el-mundo","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":1,"date":"2026-09-23","title":"On the Road","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648835/brothers-1x01-on-the-road"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":2,"date":"2026-09-23","title":"The Hunt","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648836/brothers-1x02-the-hunt"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":3,"date":"2026-09-30","title":"Little Woody","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648837/brothers-1x03-little-woody"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":4,"date":"2026-10-07","title":"The Band","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648838/brothers-1x04-the-band"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":5,"date":"2026-10-14","title":"Valentine's Day","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648839/brothers-1x05-valentines-day"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":6,"date":"2026-10-21","title":"The Dance","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648840/brothers-1x06-the-dance"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":7,"date":"2026-10-28","title":"The Interview","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648841/brothers-1x07-the-interview"},
+    {"serieId":"brothers","serie":"Brothers","season":1,"episode":8,"date":"2026-11-04","title":"On the Road Again…Again","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/06/apple-tvs-new-comedy-series-brothers-starring-matthew-mcconaughey-and-woody-harrelson-to-make-global-debut-on-wednesday-september-23/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3648842/brothers-1x08-on-the-road-againagain"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":1,"date":"2022-08-19","title":"The Prick","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347309/bad-sisters-1x01-the-prick","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":2,"date":"2022-08-19","title":"Explode a Man","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347310/bad-sisters-1x02-explode-a-man","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":3,"date":"2022-08-26","title":"Chopped Liver","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347311/bad-sisters-1x03-chopped-liver","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":4,"date":"2022-09-02","title":"Baby Becka","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347312/bad-sisters-1x04-baby-becka","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":5,"date":"2022-09-09","title":"Eye for an Eye","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347313/bad-sisters-1x05-eye-for-an-eye","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":6,"date":"2022-09-16","title":"Splash","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347314/bad-sisters-1x06-splash","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":7,"date":"2022-09-23","title":"Rest in Peace","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347315/bad-sisters-1x07-rest-in-peace","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":8,"date":"2022-09-30","title":"The Cold Truth","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347316/bad-sisters-1x08-the-cold-truth","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":9,"date":"2022-10-07","title":"Going Rogue","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347317/bad-sisters-1x09-going-rogue","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":1,"episode":10,"date":"2022-10-14","title":"Saving Grace","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2347318/bad-sisters-1x10-saving-grace","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":1,"date":"2024-11-13","title":"Good Sisters","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982444/bad-sisters-2x01-good-sisters","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":2,"date":"2024-11-13","title":"Penance","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982445/bad-sisters-2x02-penance","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":3,"date":"2024-11-20","title":"Missing","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982473/bad-sisters-2x03-missing","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":4,"date":"2024-11-27","title":"Person of Interest","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982474/bad-sisters-2x04-person-of-interest","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":5,"date":"2024-12-04","title":"Boom","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982475/bad-sisters-2x05-boom","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":6,"date":"2024-12-11","title":"Who by Water","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982476/bad-sisters-2x06-who-by-water","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":7,"date":"2024-12-18","title":"How to Pick a Prick","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982477/bad-sisters-2x07-how-to-pick-a-prick","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-sisters","serie":"Hermanas hasta la muerte","season":2,"episode":8,"date":"2024-12-24","title":"Cliff Hanger","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2982478/bad-sisters-2x08-cliff-hanger","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":1,"date":"2024-08-14","title":"The Floating-Human-Body-Parts Capital of America","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878876/bad-monkey-1x01-the-floating-human-body-parts-capital-of-america","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":2,"date":"2024-08-14","title":"A Hundred Bucks Says You Won't","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878877/bad-monkey-1x02-a-hundred-bucks-says-you-wont","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":3,"date":"2024-08-21","title":"Nobody Said He Was Alvin Einstein","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878878/bad-monkey-1x03-nobody-said-he-was-alvin-einstein","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":4,"date":"2024-08-28","title":"Nothing's Wrong With It, I Just Don't Need It Anymore","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878879/bad-monkey-1x04-nothings-wrong-with-it-i-just-dont-need-it-anymore","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":5,"date":"2024-09-04","title":"That Damn Arm Is Back","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878880/bad-monkey-1x05-that-damn-arm-is-back","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":6,"date":"2024-09-11","title":"Yo, Would You Tell Ms. Chase I Still Love Her Like Crazy","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878881/bad-monkey-1x06-yo-would-you-tell-ms-chase-i-still-love-her-like-crazy","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":7,"date":"2024-09-18","title":"A Total Cat Person","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878882/bad-monkey-1x07-a-total-cat-person","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":8,"date":"2024-09-25","title":"The Russian Mob Is Very Active in Key West","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878883/bad-monkey-1x08-the-russian-mob-is-very-active-in-key-west","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":9,"date":"2024-10-02","title":"You Really Don't Want to Kill This Scrumptious Little Puppy","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878884/bad-monkey-1x09-you-really-dont-want-to-kill-this-scrumptious-little-puppy","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":1,"episode":10,"date":"2024-10-09","title":"We're in the Memory-Making Business","platform":"Apple TV","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2878885/bad-monkey-1x10-were-in-the-memory-making-business","note":"Fecha de estreno en Apple TV registrada en TVmaze · hora sin confirmar"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":1,"date":"2026-12-02","title":"You Can't Save All the Turtles","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3705781/bad-monkey-2x01-you-cant-save-all-the-turtles"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":2,"date":"2026-12-09","title":"Andrew Yancy, Animal Vigilante","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3706175/bad-monkey-2x02-andrew-yancy-animal-vigilante"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":3,"date":"2026-12-16","title":"Like a Surgeon, but Better","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3706176/bad-monkey-2x03-like-a-surgeon-but-better"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":4,"date":"2026-12-23","title":"Wolves Are Pack Animals","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada","titleSourceUrl":"https://www.tvmaze.com/episodes/3706177/bad-monkey-2x04-wolves-are-pack-animals"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":5,"date":"2026-12-30","title":"Capítulo 5 · título pendiente","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":6,"date":"2027-01-06","title":"Capítulo 6 · título pendiente","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":7,"date":"2027-01-13","title":"Capítulo 7 · título pendiente","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":8,"date":"2027-01-20","title":"Capítulo 8 · título pendiente","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":9,"date":"2027-01-27","title":"Capítulo 9 · título pendiente","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada"},
+    {"serieId":"bad-monkey","serie":"Mono malo","season":2,"episode":10,"date":"2027-02-03","title":"Capítulo 10 · título pendiente","platform":"Apple TV","sourceKind":"official","sourceUrl":"https://www.apple.com/tv-pr/news/2026/11/apple-tvs-globally-celebrated-comedy-bad-monkey-lands-early-renewal-for-season-three/","note":"Estreno en Apple TV · fecha sin hora anunciada"},
     {"serieId":"faites-entrer-laccuse","serie":"Faites entrer l’accusé","season":1,"episode":1,"date":"2000-06-06","title":"Les empreintes du crime","platform":"RMC Story / RMC+ (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1823059/faites-entrer-laccuse-1x01-les-empreintes-du-crime","note":"Emisión original registrada en Francia · hora y disponibilidad en España sin confirmar"},
     {"serieId":"faites-entrer-laccuse","serie":"Faites entrer l’accusé","season":1,"episode":2,"date":"2000-06-20","title":"Psychologie du crime","platform":"RMC Story / RMC+ (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1823060/faites-entrer-laccuse-1x02-psychologie-du-crime","note":"Emisión original registrada en Francia · hora y disponibilidad en España sin confirmar"},
     {"serieId":"faites-entrer-laccuse","serie":"Faites entrer l’accusé","season":1,"episode":3,"date":"2000-11-19","title":"Mystérieuses disparitions","platform":"RMC Story / RMC+ (Francia)","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/1823061/faites-entrer-laccuse-1x03-mysterieuses-disparitions","note":"Emisión original registrada en Francia · hora y disponibilidad en España sin confirmar"},
