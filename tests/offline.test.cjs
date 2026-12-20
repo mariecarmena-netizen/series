@@ -57,7 +57,11 @@ async function offlineRequest(url, mode = 'same-origin') {
   assert.ok(offlineHtml.toString().includes('./release-data.js'));
   const releaseData = await offlineRequest('./release-data.js');
   assert.ok(releaseData.toString().includes('"reviewedOn": "2026-12-17"'));
-  assert.ok(releaseData.toString().includes('"catalogUpdatedOn": "2026-12-17"'));
+  assert.ok(releaseData.toString().includes('"catalogUpdatedOn": "2026-12-20"'));
+  for (const id of ['faites-entrer-laccuse', 'enquetes-criminelles', 'chroniques-criminelles']) {
+    assert.ok(offlineHtml.toString().includes(`"id": "${id}"`));
+    assert.ok(releaseData.toString().includes(`"serieId":"${id}"`));
+  }
   assert.ok(offlineHtml.toString().includes('"id": "el-plan-del-diablo"'));
   assert.ok(releaseData.toString().includes('"serieId":"el-plan-del-diablo"'));
   assert.ok(releaseData.toString().includes('2026-11-09T02:00:00Z'));

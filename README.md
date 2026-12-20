@@ -1,5 +1,17 @@
 # Tus series
 
+## Incorporaciones del 20 de diciembre de 2026
+
+Añadidas **Faites entrer l’accusé**, **Enquêtes criminelles** y **Chroniques criminelles** a la app y a la lista alfabética de `lista de series.pages`. Las fichas incluyen portada, sinopsis, plataformas francesas y fuentes. El catálogo reúne **111 series**.
+
+**Faites entrer l’accusé** incorpora los **320 títulos de 27 temporadas** registrados en [TVmaze](https://www.tvmaze.com/shows/46889/faites-entrer-laccuse). [RMC+](https://www.rmcplus.fr/programme/faites-entrer-laccuse-18395) confirma la continuidad y los replays. T27 conserva cuatro capítulos conocidos; el total y los próximos estrenos siguen pendientes.
+
+**Enquêtes criminelles** incorpora **353 títulos en 17 temporadas** del catálogo histórico de [TheTVDB](https://thetvdb.com/series/249508-show/allseasons/official), parcial y con fechas hasta marzo de 2025. [M6+](https://www.m6.fr/enquetes-criminelles-p_986) confirma la continuidad en W9 y publica replays actuales. Se documenta una colisión de numeración: el segundo T16 E3 del proveedor se sigue como E4, por su emisión del 27/09/2023. Los huecos de T10, T11 y T15 se mantienen sin título ni fecha.
+
+**Chroniques criminelles** incorpora **153 títulos de T1–T10** del catálogo histórico parcial de [TheTVDB](https://thetvdb.com/series/293102-show/allseasons/official). Sus huecos de numeración y veinte fechas ausentes quedan pendientes. [TF1+](https://www.tf1.fr/tf1/chroniques-criminelles/videos/replay) y [TF1 Pro](https://tf1pro.com/index.php/programmes/produit/chroniques-criminelles) confirman que continúa en TFX en 2026; no se adopta el estado finalizado del proveedor. Los reportajes posteriores siguen pendientes de una correspondencia de numeración verificable.
+
+Incorporados **806 estrenos históricos fechados** al calendario, que reúne **8.538 registros**. Las fechas proceden de los proveedores y corresponden a Francia; no se deducen horarios ni disponibilidad en España ni se convierten las fechas de replay en estrenos. `catalog-review.json` conserva las fuentes, las huellas de las respuestas y la cobertura parcial. Actualizada la caché sin conexión. Se mantiene la revisión completa del 17/12/2026 de las 108 series anteriores y se conserva el progreso guardado.
+
 ## Revisión completa del 17 de diciembre de 2026
 
 Revisadas las **108 series**: 107 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road. Se han repasado los **7.762 títulos** existentes. `catalog-review.json` conserva las fuentes, las huellas de las **216 respuestas** del proveedor y las diferencias de numeración. No se han registrado nuevos capítulos fechados: el calendario mantiene **7.732 estrenos**, con **43 próximos** en el momento de la revisión.

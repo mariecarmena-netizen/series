@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-17",
   "timeZone": "Europe/Madrid",
-  "catalogSize": 108,
+  "catalogSize": 111,
   "scope": "Revisión completa del 17/12/2026 de las 108 series: 107 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales, y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road: 216 respuestas del proveedor verificadas. Repasados los 7.762 títulos existentes; ocho nombres publicados incorporados a fichas y calendario. Renovación oficial de Willy Wonka T2, sin fecha ni total. Corregida la final de The Circle a las 03:00 del 19/12 de Madrid con horario atribuido a prensa; las bases oficiales confirman el 18/12 estadounidense. Paramount+ confirma las tres fechas restantes de Dexter T2. Se conservan traducciones, variantes oficiales, numeración regional y progreso.",
   "series": [
     {
@@ -11527,9 +11527,315 @@
           "note": "La ficha de temporada de TVmaze comienza con el especial documental del 29/09. El primer capítulo regular se emitió el 30/09 en CBS, 01/10 a las 03:30 en Madrid; ambos registros de episodio coinciden."
         }
       ]
+    },
+    {
+      "id": "faites-entrer-laccuse",
+      "name": "Faites entrer l’accusé",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 46889,
+        "name": "Faites entrer l’accusé",
+        "service": "TVmaze",
+        "language": "French",
+        "url": "https://www.tvmaze.com/shows/46889/faites-entrer-laccuse"
+      },
+      "upcomingInProvider": [],
+      "note": "320 capítulos con la numeración y los títulos registrados en TVmaze. La T27 tiene cuatro capítulos conocidos; su total y las próximas fechas siguen pendientes. RMC+ confirma la continuidad y la disponibilidad de replays en Francia. La numeración de sus colecciones de replay puede diferir de las temporadas originales. Las fechas del calendario son las emisiones originales registradas por el proveedor; no se asigna hora ni disponibilidad española.",
+      "catalogStatus": "En emisión · 27 temporadas registradas · 320 capítulos conocidos · próximos capítulos pendientes",
+      "sources": [
+        {
+          "label": "RMC+ · ficha oficial y replays en Francia",
+          "url": "https://www.rmcplus.fr/programme/faites-entrer-laccuse-18395"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/46889/faites-entrer-laccuse"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 320,
+        "unresolvedSeasons": [
+          {
+            "season": 27,
+            "catalogEpisodes": 4,
+            "documentedEpisodeTitles": 4,
+            "datedEpisodes": 4,
+            "missingEpisodeNumbers": [],
+            "reason": "Temporada 27 · 4 títulos registrados en TVmaze · Catálogo parcial; total pendiente"
+          }
+        ],
+        "partial": true
+      },
+      "availableEpisodes": 320,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://api.tvmaze.com/shows/46889?embed=seasons",
+          "https://api.tvmaze.com/shows/46889/episodes?specials=1",
+          "https://www.rmcplus.fr/programme/faites-entrer-laccuse-18395"
+        ],
+        "method": "Identidad y continuidad contrastadas con la plataforma oficial. Se importan los títulos y la numeración del catálogo citado. Los huecos, las fechas ausentes y la cobertura parcial se documentan expresamente; no se deducen horarios ni futuros estrenos.",
+        "regularEpisodes": 320,
+        "specials": 0,
+        "sha256": {
+          "show": "ef67b0ed759881c4355e4382b89028ea0beaff0b58b67c8623b985a05c923701",
+          "episodes": "cae280ea56c1f574f97e18c081d170b5d16d542affef42d5a4097fa56e638c08"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 320,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Títulos incorporados desde el proveedor citado; numeración original conservada salvo la colisión documentada de Enquêtes criminelles T16.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 320
+      },
+      "resolvedProviderDiscrepancies": []
+    },
+    {
+      "id": "enquetes-criminelles",
+      "name": "Enquêtes criminelles",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 249508,
+        "name": "Enquêtes criminelles",
+        "service": "TheTVDB",
+        "language": "French",
+        "url": "https://thetvdb.com/series/249508-show"
+      },
+      "upcomingInProvider": [],
+      "note": "Catálogo histórico parcial: 353 títulos en 17 temporadas de TheTVDB, con registros hasta marzo de 2025. M6+ confirma que el programa continúa y publica replays actuales; estos pueden dividir cada emisión en dos partes. No se confunde con Paris Enquêtes Criminelles. TheTVDB duplica T16 E3: el reportaje del 27/09/2023 se sigue como E4, respetando el orden de emisión. Los números T10 E19, T11 E8 y T15 E5 quedan sin título ni fecha verificados. Los totales de esas temporadas y los capítulos posteriores al catálogo histórico siguen pendientes. Las fechas del calendario son registros de emisiones francesas, sin hora ni disponibilidad española confirmadas.",
+      "catalogStatus": "En emisión · catálogo histórico parcial · 17 temporadas y 353 títulos documentados",
+      "sources": [
+        {
+          "label": "M6+ · ficha oficial, presentadores y replays en Francia",
+          "url": "https://www.m6.fr/enquetes-criminelles-p_986"
+        },
+        {
+          "label": "TheTVDB · catálogo histórico parcial y numeración registrada",
+          "url": "https://thetvdb.com/series/249508-show/allseasons/official"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 353,
+        "unresolvedSeasons": [
+          {
+            "season": 10,
+            "catalogEpisodes": 22,
+            "documentedEpisodeTitles": 21,
+            "datedEpisodes": 21,
+            "missingEpisodeNumbers": [
+              19
+            ],
+            "reason": "Temporada 10 · 21 títulos registrados en TheTVDB · Numeración sin título ni fecha verificados: 19 · Catálogo parcial; total pendiente"
+          },
+          {
+            "season": 11,
+            "catalogEpisodes": 22,
+            "documentedEpisodeTitles": 21,
+            "datedEpisodes": 21,
+            "missingEpisodeNumbers": [
+              8
+            ],
+            "reason": "Temporada 11 · 21 títulos registrados en TheTVDB · Numeración sin título ni fecha verificados: 8 · Catálogo parcial; total pendiente"
+          },
+          {
+            "season": 15,
+            "catalogEpisodes": 14,
+            "documentedEpisodeTitles": 13,
+            "datedEpisodes": 13,
+            "missingEpisodeNumbers": [
+              5
+            ],
+            "reason": "Temporada 15 · 13 títulos registrados en TheTVDB · Numeración sin título ni fecha verificados: 5 · Catálogo parcial; total pendiente"
+          },
+          {
+            "season": 17,
+            "catalogEpisodes": 15,
+            "documentedEpisodeTitles": 15,
+            "datedEpisodes": 15,
+            "missingEpisodeNumbers": [],
+            "reason": "Temporada 17 · 15 títulos registrados en TheTVDB · Catálogo parcial; total pendiente"
+          }
+        ],
+        "partial": true
+      },
+      "availableEpisodes": 353,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://thetvdb.com/series/249508-show",
+          "https://thetvdb.com/series/249508-show/allseasons/official",
+          "https://www.m6.fr/enquetes-criminelles-p_986"
+        ],
+        "method": "Identidad y continuidad contrastadas con la plataforma oficial. Se importan los títulos y la numeración del catálogo citado. Los huecos, las fechas ausentes y la cobertura parcial se documentan expresamente; no se deducen horarios ni futuros estrenos.",
+        "regularEpisodes": 353,
+        "specials": 0,
+        "sha256": {
+          "show": "d7b3c7fcd9a6303157790f93a1b6bfe981cc02afdd721d9d223c84ffa0f38c8d",
+          "episodes": "e09704218db471b388f3c3dab7a5dae4b3860551d61ee5edfc05dd92d8feba09"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 353,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 3,
+        "method": "Títulos incorporados desde el proveedor citado; numeración original conservada salvo la colisión documentada de Enquêtes criminelles T16.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 353
+      },
+      "resolvedProviderDiscrepancies": [
+        {
+          "season": 16,
+          "field": "episodeNumber",
+          "providerValue": 3,
+          "catalogValue": 4,
+          "sourceUrl": "https://thetvdb.com/series/249508-show/episodes/10374703",
+          "note": "El proveedor asigna E3 tanto al 20/09 como al 27/09/2023 y omite E4. Se sitúa la segunda emisión en E4 para conservar ambas sin duplicar la clave; la ficha explica la correspondencia."
+        }
+      ]
+    },
+    {
+      "id": "chroniques-criminelles",
+      "name": "Chroniques criminelles",
+      "reviewedOn": "2026-12-20",
+      "provider": {
+        "id": 293102,
+        "name": "Chroniques criminelles",
+        "service": "TheTVDB",
+        "language": "French",
+        "url": "https://thetvdb.com/series/293102-show"
+      },
+      "upcomingInProvider": [],
+      "note": "Catálogo histórico parcial: 153 títulos distribuidos entre T1 y T10 de TheTVDB, con registros fechados hasta marzo de 2023. TF1+ y la programación de TF1 Pro confirman que el programa continúa en 2026; no se adopta el estado finalizado de TheTVDB. La numeración histórica contiene huecos en T4 y T5; se conservan los números publicados y se dejan los huecos sin título ni fecha. Veinte títulos carecen de fecha en el proveedor y se conservan en la ficha sin asignarles un estreno. Las temporadas y los reportajes posteriores siguen pendientes de una correspondencia de numeración verificable. Los replays actuales no se presentan como estrenos. Las fechas del calendario son registros de emisiones francesas, sin hora ni disponibilidad española confirmadas.",
+      "catalogStatus": "En emisión en TFX · catálogo histórico parcial · 153 títulos documentados",
+      "sources": [
+        {
+          "label": "TF1+ · ficha oficial y replays actuales en Francia",
+          "url": "https://www.tf1.fr/tf1/chroniques-criminelles/videos/replay"
+        },
+        {
+          "label": "TF1 Pro · emisiones actuales y continuidad en TFX",
+          "url": "https://tf1pro.com/index.php/programmes/produit/chroniques-criminelles"
+        },
+        {
+          "label": "TheTVDB · catálogo histórico parcial y numeración registrada",
+          "url": "https://thetvdb.com/series/293102-show/allseasons/official"
+        }
+      ],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 133,
+        "unresolvedSeasons": [
+          {
+            "season": 4,
+            "catalogEpisodes": 22,
+            "documentedEpisodeTitles": 14,
+            "datedEpisodes": 11,
+            "missingEpisodeNumbers": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "reason": "Temporada 4 · 14 títulos registrados en TheTVDB · Numeración sin título ni fecha verificados: 13, 14, 15, 16, 17, 18, 19, 20 · Catálogo parcial; total pendiente · Fechas pendientes: 12, 21, 22"
+          },
+          {
+            "season": 5,
+            "catalogEpisodes": 33,
+            "documentedEpisodeTitles": 17,
+            "datedEpisodes": 4,
+            "missingEpisodeNumbers": [
+              9,
+              14,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "reason": "Temporada 5 · 17 títulos registrados en TheTVDB · Numeración sin título ni fecha verificados: 9, 14, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 · Catálogo parcial; total pendiente · Fechas pendientes: 3, 5, 6, 8, 10, 11, 12, 13, 15, 19, 31, 32, 33"
+          },
+          {
+            "season": 6,
+            "catalogEpisodes": 22,
+            "documentedEpisodeTitles": 22,
+            "datedEpisodes": 18,
+            "missingEpisodeNumbers": [],
+            "reason": "Temporada 6 · 22 títulos registrados en TheTVDB · Fechas pendientes: 17, 18, 19, 20"
+          },
+          {
+            "season": 10,
+            "catalogEpisodes": 1,
+            "documentedEpisodeTitles": 1,
+            "datedEpisodes": 1,
+            "missingEpisodeNumbers": [],
+            "reason": "Temporada 10 · 1 títulos registrados en TheTVDB · Catálogo parcial; total pendiente"
+          }
+        ],
+        "partial": true
+      },
+      "availableEpisodes": 153,
+      "providerReviewedOn": "2026-12-20",
+      "verification": {
+        "checkedOn": "2026-12-20",
+        "sources": [
+          "https://thetvdb.com/series/293102-show",
+          "https://thetvdb.com/series/293102-show/allseasons/official",
+          "https://www.tf1.fr/tf1/chroniques-criminelles/videos/replay",
+          "https://tf1pro.com/index.php/programmes/produit/chroniques-criminelles"
+        ],
+        "method": "Identidad y continuidad contrastadas con la plataforma oficial. Se importan los títulos y la numeración del catálogo citado. Los huecos, las fechas ausentes y la cobertura parcial se documentan expresamente; no se deducen horarios ni futuros estrenos.",
+        "regularEpisodes": 153,
+        "specials": 0,
+        "sha256": {
+          "show": "fa884cfe006081b3615a3b4f83bcdbbbed30dbf37e40c423768284885ab60223",
+          "episodes": "341f5f176bf13fd3beadd999f41b22e4ceb6b1f9d8adc2e0cf849e066d6d1553"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-20",
+        "catalogEpisodeTitles": 153,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 24,
+        "method": "Títulos incorporados desde el proveedor citado; numeración original conservada salvo la colisión documentada de Enquêtes criminelles T16.",
+        "updatedEpisodeTitles": [],
+        "providerEpisodeTitles": 153
+      },
+      "resolvedProviderDiscrepancies": [
+        {
+          "field": "status",
+          "providerValue": "Ended",
+          "catalogValue": "En emisión",
+          "sourceUrl": "https://tf1pro.com/index.php/programmes/produit/chroniques-criminelles",
+          "note": "La programación oficial de TFX confirma emisiones en diciembre de 2026; el catálogo de episodios de TheTVDB es parcial y antiguo."
+        }
+      ]
     }
   ],
-  "calendarEventCount": 7732,
+  "calendarEventCount": 8538,
   "fullReviewedOn": "2026-12-17",
   "reviewScope": "full",
   "reviewedSeriesCount": 108,
@@ -11806,5 +12112,77 @@
   },
   "upcomingEventCount": 43,
   "snapshotAt": "2026-12-17T16:52:29+00:00",
-  "catalogUpdatedOn": "2026-12-17"
+  "catalogUpdatedOn": "2026-12-20",
+  "catalogAdditions": [
+    {
+      "addedOn": "2026-12-20",
+      "seriesIds": [
+        "faites-entrer-laccuse",
+        "enquetes-criminelles",
+        "chroniques-criminelles"
+      ],
+      "addedEpisodeTitles": 826,
+      "addedCalendarEvents": 806,
+      "series": {
+        "faites-entrer-laccuse": {
+          "titles": 320,
+          "datedEpisodes": 320,
+          "seasons": 27,
+          "missingNumbers": {}
+        },
+        "enquetes-criminelles": {
+          "titles": 353,
+          "datedEpisodes": 353,
+          "seasons": 17,
+          "missingNumbers": {
+            "10": [
+              19
+            ],
+            "11": [
+              8
+            ],
+            "15": [
+              5
+            ]
+          }
+        },
+        "chroniques-criminelles": {
+          "titles": 153,
+          "datedEpisodes": 133,
+          "seasons": 10,
+          "missingNumbers": {
+            "4": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "5": [
+              9,
+              14,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ]
+          }
+        }
+      },
+      "note": "Incorporación de tres programas. La revisión completa anterior del 17/12/2026 y sus métricas se conservan. Los catálogos históricos de Enquêtes criminelles y Chroniques criminelles son parciales; no se afirma una revisión completa de los 111 programas."
+    }
+  ]
 }
