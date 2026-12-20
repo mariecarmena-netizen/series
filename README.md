@@ -1,5 +1,23 @@
 # Tus series
 
+## Revisión de todas las series del 20 de diciembre de 2026
+
+Revisadas las **115 series**, con **8.637 títulos existentes** y todos sus registros de calendario. Consultadas 112 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; los dos listados históricos de TheTVDB; y Una fiesta de muerte en Antena 3. También se ha consultado Brain Games: On the Road. `catalog-review.json` conserva las fuentes, las fechas de consulta, las huellas de las **230 respuestas de proveedores** y el historial de la revisión anterior.
+
+[Netflix España](https://about.netflix.com/es_es/news/the-final-season-of-alpha-males-premieres-march-5-on-netflix) confirma el estreno global de los **diez capítulos de la sexta y última temporada de Machos alfa el 05/03/2027**. Se añaden las diez fechas con fuente oficial y sin hora de disponibilidad inventada. TVmaze registra por ahora solo el primer capítulo; sus títulos siguen pendientes. El calendario contiene ahora **8.603 estrenos fechados**, con **56 próximos** en el momento de la revisión.
+
+Completados dos títulos de **The Circle T8** en ficha y calendario: **And the Shade Goes To...** (E15), publicado por [Disney+ / Hulu](https://www.disneyplus.com/browse/entity-9b7eb48e-e6a1-429a-a5af-6f7202b540d4), y **The Winner's Circle** (E16), publicado en [TVmaze](https://www.tvmaze.com/episodes/3794046/the-circle-8x16-the-winners-circle), que sustituye a la etiqueta genérica de final. La temporada está completa, **16/16**. Se conserva la final del 19/12 a las 03:00 de Madrid, con su horario atribuido a prensa.
+
+Actualizados los estados y las notas de las fichas: **Dexter: Resurrection T2, 8/10**; **Only Murders T6, 4/10**; **Loups Garous T3, 4/10**; y **Ghosts T6, 4/22**. Se mantiene la numeración que incluye los especiales de Ghosts. TVmaze confirma ahora también The 100th para su segundo capítulo regular, posición 6 del seguimiento. CANAL+ confirma el título Anatomie d’une chute para Loups Garous T3 E4; los títulos de E6–E10 siguen pendientes. No se reutiliza Destination finale de T2 E6 a partir de una URL ambigua.
+
+**The Traitors** conserva su numeración de seguimiento: New Blood T1 ocupa T5 y la edición con famosos T5 de Peacock ocupa T6. [NBCUniversal](https://www.nbcuniversal.com/article/peacock-unveils-first-look-season-5-emmyr-award-winning-series-traitors-returning-jan-14) confirma el encargo de tres ediciones con famosos; [TVLine](https://www.tvline.com/2319494/the-traitors-season-6-release-date-peacock-family-guy-holiday-special-hulu/) recoge la aclaración de Peacock de que, al numerar por separado las dos series, cubre las temporadas oficiales 5–7. Se conserva T7 y se añade **T8 del seguimiento**, ambas sin fecha ni total. La renovación independiente de New Blood T2 no se asigna a otra posición de la app.
+
+Repasados también los nombres pendientes de Furia, The Traitors, El plan del diablo, Atasco, The Four Seasons, A Good Girl’s Guide to Murder, Pluribus y Mono malo. Se conservan las traducciones, las variantes oficiales y las partes de capítulos dobles. Los nombres específicos que las fuentes aún no publican siguen pendientes. Las nuevas temporadas sin fecha confirmada no reciben fechas estimadas.
+
+Los catálogos históricos de **Enquêtes criminelles** y **Chroniques criminelles** siguen siendo **parciales**: sus listados numerados no han añadido entradas y los reportajes recientes de M6+ y TFX no ofrecen una correspondencia completa verificable. Los replays y las redifusiones no se convierten en nuevos estrenos. La revisión de las 115 fichas no implica que esas dos fuentes dispongan de un catálogo exhaustivo.
+
+Actualizadas las fechas de revisión visibles y la caché sin conexión. Se conservan el progreso, el ritmo, las repeticiones y el historial de visionado.
+
 ## Incorporaciones de Apple TV del 20 de diciembre de 2026
 
 Añadidas **Pluribus**, **Brothers**, **Hermanas hasta la muerte (Bad Sisters)** y **Mono malo (Bad Monkey)** a la app, con portadas, sinopsis, temporadas, títulos originales y fuentes. Los cuatro títulos figuran también en orden alfabético en `lista de series.pages`. El catálogo reúne **115 series**, con **49 títulos nuevos** y **55 estrenos fechados** incorporados al calendario, que contiene **8.593 registros**.
