@@ -1,5 +1,13 @@
 # Tus series
 
+## Incorporaciones del 25 de diciembre de 2026
+
+Añadidas **Mascarade : Qui est qui ?** y **LOL: Si te ríes, pierdes (España)** a la app, con portadas, sinopsis, temporadas, títulos y fuentes, y a la lista alfabética de `lista de series.pages`. El catálogo reúne **117 series** y **8.627 estrenos fechados**, con 24 capítulos incorporados.
+
+[Prime Video Francia](https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4) publica los seis títulos de Mascarade y su estreno conjunto del 20/11/2026. No se atribuye disponibilidad española ni se añade una segunda temporada sin confirmar. **LOL España** conserva una ficha independiente de la edición francesa: tres temporadas de seis capítulos. [Prime Video](https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH) confirma los seis títulos de T3 y su calendario: E1–E4 el 18/12 y E5–E6 el 25/12/2026. Se mantienen los títulos y fechas históricas de [TVmaze](https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes) para T1–T2; la discrepancia regional del primer capítulo de T1 queda documentada. No se inventan horarios ni una cuarta temporada.
+
+Las dos fichas tienen revisión del 25/12/2026. Se conserva la revisión completa del 20/12/2026 de las 115 series anteriores y sus métricas en `catalog-review.json`, junto con las fuentes y las huellas de las nuevas consultas. Actualizada la caché sin conexión. Se conserva el progreso guardado; los estrenos sin hora confirmada pasan a disponibles al finalizar su día, según el comportamiento existente de la app.
+
 ## Revisión de todas las series del 20 de diciembre de 2026
 
 Revisadas las **115 series**, con **8.637 títulos existentes** y todos sus registros de calendario. Consultadas 112 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; los dos listados históricos de TheTVDB; y Una fiesta de muerte en Antena 3. También se ha consultado Brain Games: On the Road. `catalog-review.json` conserva las fuentes, las fechas de consulta, las huellas de las **230 respuestas de proveedores** y el historial de la revisión anterior.

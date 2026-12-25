@@ -1,8 +1,8 @@
 {
   "reviewedOn": "2026-12-20",
   "timeZone": "Europe/Madrid",
-  "catalogSize": 115,
-  "scope": "Revisión del 20/12/2026 de las 115 series del catálogo: 112 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; dos catálogos históricos de TheTVDB, cuya cobertura sigue siendo parcial; y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road. Verificadas 230 respuestas de proveedores y repasados los 8.637 títulos existentes. Dos nombres nuevos de The Circle incorporados a ficha y calendario. Añadidas las diez fechas oficiales de Machos alfa T6, para el 05/03/2027. Añadida T8 del seguimiento de The Traitors, renovada dentro del encargo de ediciones con famosos, sin fecha ni total y con la numeración aclarada por Peacock en TVLine. Se mantienen los calendarios oficiales, las traducciones, la numeración regional y el progreso guardado.",
+  "catalogSize": 117,
+  "scope": "Revisión del 20/12/2026 de las 115 series del catálogo: 112 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; dos catálogos históricos de TheTVDB, cuya cobertura sigue siendo parcial; y Una fiesta de muerte en Antena 3. Consultado también Brain Games: On the Road. Verificadas 230 respuestas de proveedores y repasados los 8.637 títulos existentes. Dos nombres nuevos de The Circle incorporados a ficha y calendario. Añadidas las diez fechas oficiales de Machos alfa T6, para el 05/03/2027. Añadida T8 del seguimiento de The Traitors, renovada dentro del encargo de ediciones con famosos, sin fecha ni total y con la numeración aclarada por Peacock en TVLine. Se mantienen los calendarios oficiales, las traducciones, la numeración regional y el progreso guardado. Incorporadas Mascarade y LOL España el 25/12/2026 con revisión individual; el catálogo contiene 117 series. La revisión completa y sus métricas de consulta siguen correspondiendo a las 115 series del 20/12/2026.",
   "series": [
     {
       "id": "person-of-interest",
@@ -12549,9 +12549,171 @@
           "note": "Apple confirma T3; se añade pendiente, sin fecha ni total."
         }
       ]
+    },
+    {
+      "id": "mascarade-qui-est-qui",
+      "name": "Mascarade : Qui est qui ?",
+      "reviewedOn": "2026-12-25",
+      "note": "Los seis títulos, las duraciones aproximadas y el estreno conjunto del 20/11/2026 están publicados en la ficha oficial de Prime Video Francia. Sin segunda temporada confirmada en las fuentes consultadas. No se asigna hora ni disponibilidad española a este estreno francés. La búsqueda de TVmaze no ha identificado una ficha de este programa; no se utiliza una serie homónima.",
+      "catalogStatus": "1 temporada completa · 6 capítulos · sin segunda temporada confirmada",
+      "sources": [
+        {
+          "label": "Prime Video Francia · seis capítulos, títulos y fechas oficiales",
+          "url": "https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4"
+        }
+      ],
+      "upcomingInProvider": [],
+      "confirmedUpcoming": [],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 6,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 6,
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "sources": [
+          "https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4"
+        ],
+        "method": "Lectura de la ficha oficial de Prime Video Francia: seis títulos, fechas de estreno y duraciones. Sin ficha coincidente en TVmaze.",
+        "fetchedAt": "2026-12-25T16:20:08.990Z",
+        "regularEpisodes": 6,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 6,
+            "premiereDate": "2026-11-20",
+            "endDate": "2026-11-20"
+          }
+        ],
+        "sha256": {
+          "officialPage": "6ea00050803e4bbf753b8b8965517afd7800c2bf143a870007868f4d580fbf73"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-25",
+        "catalogEpisodeTitles": 6,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Todos los títulos se incorporan de las fuentes consultadas; no se usan etiquetas pendientes."
+      }
+    },
+    {
+      "id": "lol-si-te-ries-pierdes-espana",
+      "name": "LOL: Si te ríes, pierdes (España)",
+      "reviewedOn": "2026-12-25",
+      "note": "Edición española independiente de LOL Francia. Tres temporadas de seis capítulos. TVmaze registra los 18 títulos y las fechas; Prime Video confirma los seis títulos y el calendario de T3: cuatro capítulos el 18/12/2026 y dos el 25/12/2026. Se conservan las fechas históricas de TVmaze para T1–T2; la ficha regional de Prime Video muestra 13/05/2021 para T1 E1 frente al 14/05/2021 del proveedor, sin hora o zona que permita resolver la diferencia. Sin cuarta temporada confirmada. No se adoptan las marcas automáticas de streaming como horarios anunciados; la app espera al final del día cuando no se conoce la hora.",
+      "catalogStatus": "2 temporadas completas · T3 de 6 capítulos · final el 25/12/2026",
+      "sources": [
+        {
+          "label": "Prime Video · títulos y calendario oficial de T3",
+          "url": "https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH"
+        },
+        {
+          "label": "Prime Video · primera temporada",
+          "url": "https://www.primevideo.com/-/es/detail/0RE81DIYPNJJHAJPRV9NQ7DYAR"
+        },
+        {
+          "label": "Prime Video · segunda temporada",
+          "url": "https://www.primevideo.com/-/es/detail/0MPK3UGWFDY26QE1193NIWNJU9"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes"
+        }
+      ],
+      "upcomingInProvider": [],
+      "confirmedUpcoming": [
+        {
+          "serieId": "lol-si-te-ries-pierdes-espana",
+          "serie": "LOL: Si te ríes, pierdes (España)",
+          "season": 3,
+          "episode": 5,
+          "date": "2026-12-25",
+          "title": "Marvin, el retorno",
+          "platform": "Prime Video",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH",
+          "note": "Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"
+        },
+        {
+          "serieId": "lol-si-te-ries-pierdes-espana",
+          "serie": "LOL: Si te ríes, pierdes (España)",
+          "season": 3,
+          "episode": 6,
+          "date": "2026-12-25",
+          "title": "Navidad, Navidad.... Llegó la Gran Final",
+          "platform": "Prime Video",
+          "sourceKind": "official",
+          "sourceUrl": "https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH",
+          "note": "Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"
+        }
+      ],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 18,
+        "unresolvedSeasons": []
+      },
+      "availableEpisodes": 16,
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "sources": [
+          "https://api.tvmaze.com/shows/55278?embed=seasons",
+          "https://api.tvmaze.com/shows/55278/episodes?specials=1",
+          "https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH",
+          "https://www.primevideo.com/-/es/detail/0RE81DIYPNJJHAJPRV9NQ7DYAR",
+          "https://www.primevideo.com/-/es/detail/0MPK3UGWFDY26QE1193NIWNJU9"
+        ],
+        "method": "Ficha, todas las temporadas y lista completa de episodios de TVmaze; cotejo de títulos, fechas y totales con Prime Video. Se documenta la diferencia regional de fecha de T1 E1 y se conserva la fecha de proveedor. T3 usa las fechas oficiales sin hora inventada.",
+        "fetchedAt": "2026-12-25T16:20:08.990Z",
+        "regularEpisodes": 18,
+        "specials": 0,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 6,
+            "premiereDate": "2021-05-14",
+            "endDate": "2021-05-21"
+          },
+          {
+            "number": 2,
+            "episodeOrder": 6,
+            "premiereDate": "2022-05-20",
+            "endDate": "2022-05-20"
+          },
+          {
+            "number": 3,
+            "episodeOrder": 6,
+            "premiereDate": "2026-12-18",
+            "endDate": "2026-12-25"
+          }
+        ],
+        "sha256": {
+          "show": "04aa4e8981def6024134040f6f50ac532a4d1843aa9a7fb918b5feee76d6e141",
+          "episodes": "151239d6624a459aa6ef0d3114e38f17edd1f36f402f0b735643730d3c4098b8"
+        },
+        "providerUpdatedAt": "2026-12-24T11:46:15.000Z"
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-25",
+        "catalogEpisodeTitles": 18,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 0,
+        "method": "Todos los títulos se incorporan de las fuentes consultadas; no se usan etiquetas pendientes."
+      },
+      "provider": {
+        "id": 55278,
+        "name": "LOL: Si te ríes, pierdes",
+        "language": "Spanish",
+        "network": "Prime Video",
+        "url": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes",
+        "status": "Running"
+      },
+      "providerReviewedOn": "2026-12-25"
     }
   ],
-  "calendarEventCount": 8603,
+  "calendarEventCount": 8627,
   "fullReviewedOn": "2026-12-20",
   "reviewScope": "full",
   "reviewedSeriesCount": 115,
@@ -12907,9 +13069,9 @@
     ],
     "officialOnlyResponsesRecorded": 1
   },
-  "upcomingEventCount": 56,
+  "upcomingEventCount": 58,
   "snapshotAt": "2026-12-20T16:24:07.425640+00:00",
-  "catalogUpdatedOn": "2026-12-20",
+  "catalogUpdatedOn": "2026-12-25",
   "catalogAdditions": [
     {
       "addedOn": "2026-12-20",
@@ -13014,6 +13176,33 @@
         }
       },
       "note": "Cuatro series de Apple TV incorporadas con títulos originales y fechas verificadas. Pluribus T2: diez capítulos anunciados por su protagonista, sin fecha. Mono malo T2: calendario oficial; T3 renovada sin fecha ni total. Se conserva la revisión completa del 17/12/2026 y sus métricas; las incorporaciones del 20/12 tienen revisión individual."
+    },
+    {
+      "addedOn": "2026-12-25",
+      "snapshotAt": "2026-12-25T16:20:08.990Z",
+      "seriesIds": [
+        "mascarade-qui-est-qui",
+        "lol-si-te-ries-pierdes-espana"
+      ],
+      "previousCatalogSize": 115,
+      "catalogSize": 117,
+      "addedEpisodeTitles": 24,
+      "addedCalendarEvents": 24,
+      "providerResponsesChecked": 2,
+      "officialPagesChecked": 4,
+      "series": {
+        "mascarade-qui-est-qui": {
+          "titles": 6,
+          "datedEpisodes": 6,
+          "seasons": 1
+        },
+        "lol-si-te-ries-pierdes-espana": {
+          "titles": 18,
+          "datedEpisodes": 18,
+          "seasons": 3
+        }
+      },
+      "note": "Dos programas incorporados con portadas, sinopsis, temporadas, títulos y fechas. T3 de LOL España usa Prime Video como fuente oficial. Las fichas nuevas tienen revisión del 25/12/2026; se conserva la revisión completa del 20/12/2026 de las 115 series anteriores y el progreso guardado."
     }
   ],
   "reviewHistory": [

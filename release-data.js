@@ -1,9 +1,9 @@
 // Revisión completa: 115 series el 20 de diciembre de 2026.
-// Revisados todos los títulos y el calendario; se conserva el progreso guardado.
+// Incorporadas Mascarade y LOL España el 25 de diciembre de 2026: 117 series.
 // Horarios de Europe/Madrid. Se distinguen fuentes oficiales, registros y horarios de prensa.
 const RELEASE_REVIEW = {
   "reviewedOn": "2026-12-20",
-  "catalogUpdatedOn": "2026-12-20",
+  "catalogUpdatedOn": "2026-12-25",
   "timeZone": "Europe/Madrid",
   "series": {
     "pluribus": {
@@ -6450,6 +6450,43 @@ const RELEASE_REVIEW = {
         }
       ],
       "status": "Temporada 39 completa · 12/12 capítulos disponibles · T40 renovada por CBS · fecha y capítulos pendientes"
+    },
+    "mascarade-qui-est-qui": {
+      "reviewedOn": "2026-12-25",
+      "sources": [
+        {
+          "label": "Prime Video Francia · seis capítulos, títulos y fechas oficiales",
+          "url": "https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4"
+        }
+      ],
+      "dataNote": "Los seis títulos, las duraciones aproximadas y el estreno conjunto del 20/11/2026 están publicados en la ficha oficial de Prime Video Francia. Sin segunda temporada confirmada en las fuentes consultadas. No se asigna hora ni disponibilidad española a este estreno francés. La búsqueda de TVmaze no ha identificado una ficha de este programa; no se utiliza una serie homónima.",
+      "status": "1 temporada completa · 6 capítulos · sin segunda temporada confirmada"
+    },
+    "lol-si-te-ries-pierdes-espana": {
+      "reviewedOn": "2026-12-25",
+      "sources": [
+        {
+          "label": "Prime Video · títulos y calendario oficial de T3",
+          "url": "https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH"
+        },
+        {
+          "label": "Prime Video · primera temporada",
+          "url": "https://www.primevideo.com/-/es/detail/0RE81DIYPNJJHAJPRV9NQ7DYAR"
+        },
+        {
+          "label": "Prime Video · segunda temporada",
+          "url": "https://www.primevideo.com/-/es/detail/0MPK3UGWFDY26QE1193NIWNJU9"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y episodios registrados",
+          "url": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes"
+        }
+      ],
+      "dataNote": "Edición española independiente de LOL Francia. Tres temporadas de seis capítulos. TVmaze registra los 18 títulos y las fechas; Prime Video confirma los seis títulos y el calendario de T3: cuatro capítulos el 18/12/2026 y dos el 25/12/2026. Se conservan las fechas históricas de TVmaze para T1–T2; la ficha regional de Prime Video muestra 13/05/2021 para T1 E1 frente al 14/05/2021 del proveedor, sin hora o zona que permita resolver la diferencia. Sin cuarta temporada confirmada. No se adoptan las marcas automáticas de streaming como horarios anunciados; la app espera al final del día cuando no se conoce la hora.",
+      "status": "2 temporadas completas · T3 de 6 capítulos · final el 25/12/2026",
+      "providerReviewedOn": "2026-12-25",
+      "providerStatus": "Running",
+      "trackingSeason": 3
     }
   },
   "providerSources": {
@@ -7141,6 +7178,18 @@ const RELEASE_REVIEW = {
       {
         "label": "TVmaze · ficha, 39 temporadas y episodios registrados",
         "url": "https://www.tvmaze.com/shows/18/the-amazing-race"
+      }
+    ],
+    "mascarade-qui-est-qui": [
+      {
+        "label": "Prime Video Francia · seis capítulos, títulos y fechas oficiales",
+        "url": "https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4"
+      }
+    ],
+    "lol-si-te-ries-pierdes-espana": [
+      {
+        "label": "TVmaze · ficha, temporadas y episodios registrados",
+        "url": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes"
       }
     ]
   },
@@ -15868,6 +15917,30 @@ const RELEASE_REVIEW = {
     {"serieId":"machos-alfa","serie":"Machos Alfa","season":6,"episode":7,"date":"2027-03-05","title":"Capítulo 7 · título pendiente","platform":"Netflix","sourceKind":"official","sourceUrl":"https://about.netflix.com/es_es/news/the-final-season-of-alpha-males-premieres-march-5-on-netflix","note":"Estreno global de la sexta y última temporada en Netflix · 10 capítulos confirmados · títulos y hora pendientes"},
     {"serieId":"machos-alfa","serie":"Machos Alfa","season":6,"episode":8,"date":"2027-03-05","title":"Capítulo 8 · título pendiente","platform":"Netflix","sourceKind":"official","sourceUrl":"https://about.netflix.com/es_es/news/the-final-season-of-alpha-males-premieres-march-5-on-netflix","note":"Estreno global de la sexta y última temporada en Netflix · 10 capítulos confirmados · títulos y hora pendientes"},
     {"serieId":"machos-alfa","serie":"Machos Alfa","season":6,"episode":9,"date":"2027-03-05","title":"Capítulo 9 · título pendiente","platform":"Netflix","sourceKind":"official","sourceUrl":"https://about.netflix.com/es_es/news/the-final-season-of-alpha-males-premieres-march-5-on-netflix","note":"Estreno global de la sexta y última temporada en Netflix · 10 capítulos confirmados · títulos y hora pendientes"},
-    {"serieId":"machos-alfa","serie":"Machos Alfa","season":6,"episode":10,"date":"2027-03-05","title":"Capítulo 10 · título pendiente","platform":"Netflix","sourceKind":"official","sourceUrl":"https://about.netflix.com/es_es/news/the-final-season-of-alpha-males-premieres-march-5-on-netflix","note":"Estreno global de la sexta y última temporada en Netflix · 10 capítulos confirmados · títulos y hora pendientes"}
+    {"serieId":"machos-alfa","serie":"Machos Alfa","season":6,"episode":10,"date":"2027-03-05","title":"Capítulo 10 · título pendiente","platform":"Netflix","sourceKind":"official","sourceUrl":"https://about.netflix.com/es_es/news/the-final-season-of-alpha-males-premieres-march-5-on-netflix","note":"Estreno global de la sexta y última temporada en Netflix · 10 capítulos confirmados · títulos y hora pendientes"},
+    {"serieId":"mascarade-qui-est-qui","serie":"Mascarade : Qui est qui ?","season":1,"episode":1,"date":"2026-11-20","title":"Mascarade","platform":"Prime Video (Francia)","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4","note":"Estreno en Prime Video Francia · fecha oficial sin hora anunciada; disponibilidad española sin confirmar"},
+    {"serieId":"mascarade-qui-est-qui","serie":"Mascarade : Qui est qui ?","season":1,"episode":2,"date":"2026-11-20","title":"Désillusion","platform":"Prime Video (Francia)","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4","note":"Estreno en Prime Video Francia · fecha oficial sin hora anunciada; disponibilidad española sin confirmar"},
+    {"serieId":"mascarade-qui-est-qui","serie":"Mascarade : Qui est qui ?","season":1,"episode":3,"date":"2026-11-20","title":"Débandade","platform":"Prime Video (Francia)","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4","note":"Estreno en Prime Video Francia · fecha oficial sin hora anunciada; disponibilidad española sin confirmar"},
+    {"serieId":"mascarade-qui-est-qui","serie":"Mascarade : Qui est qui ?","season":1,"episode":4,"date":"2026-11-20","title":"Trahison","platform":"Prime Video (Francia)","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4","note":"Estreno en Prime Video Francia · fecha oficial sin hora anunciada; disponibilidad española sin confirmar"},
+    {"serieId":"mascarade-qui-est-qui","serie":"Mascarade : Qui est qui ?","season":1,"episode":5,"date":"2026-11-20","title":"Manipulation","platform":"Prime Video (Francia)","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4","note":"Estreno en Prime Video Francia · fecha oficial sin hora anunciada; disponibilidad española sin confirmar"},
+    {"serieId":"mascarade-qui-est-qui","serie":"Mascarade : Qui est qui ?","season":1,"episode":6,"date":"2026-11-20","title":"Élu","platform":"Prime Video (Francia)","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/fr/detail/0I0DVUM2PIKPS3YBXO927487E4","note":"Estreno en Prime Video Francia · fecha oficial sin hora anunciada; disponibilidad española sin confirmar"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":1,"episode":1,"date":"2021-05-14","title":"Un maligno, una guarida y 10 cómicos","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2090343/lol-si-te-ries-pierdes-1x01-un-maligno-una-guarida-y-10-comicos","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":1,"episode":2,"date":"2021-05-14","title":"Unas piernas de vedette, unos buñuelos picantes y tocamientos indecentes","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2090344/lol-si-te-ries-pierdes-1x02-unas-piernas-de-vedette-unos-bunuelos-picantes-y-tocamientos-indecentes","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":1,"episode":3,"date":"2021-05-14","title":"Un pescadazo, una flauta e Islandia en Eurovisión","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2090345/lol-si-te-ries-pierdes-1x03-un-pescadazo-una-flauta-e-islandia-en-eurovision","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":1,"episode":4,"date":"2021-05-14","title":"Un crimen, un ventrílocuo y la niña de la curva","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2090346/lol-si-te-ries-pierdes-1x04-un-crimen-un-ventrilocuo-y-la-nina-de-la-curva","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":1,"episode":5,"date":"2021-05-14","title":"Guerra de tartas, viento de cara y un escape de pis","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2090347/lol-si-te-ries-pierdes-1x05-guerra-de-tartas-viento-de-cara-y-un-escape-de-pis","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":1,"episode":6,"date":"2021-05-21","title":"Quién ríe el último…","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2090348/lol-si-te-ries-pierdes-1x06-quien-rie-el-ultimo","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":2,"episode":1,"date":"2022-05-20","title":"Nueve cómicos, un aterrizaje accidental y la gran sorpresa final","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2331184/lol-si-te-ries-pierdes-2x01-nueve-comicos-un-aterrizaje-accidental-y-la-gran-sorpresa-final","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":2,"episode":2,"date":"2022-05-20","title":"Duelo de zascas, un huevo de hormigón y un comodín surrealista","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2331185/lol-si-te-ries-pierdes-2x02-duelo-de-zascas-un-huevo-de-hormigon-y-un-comodin-surrealista","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":2,"episode":3,"date":"2022-05-20","title":"Masterclass de twerking, un bautizo satánico y una avería inesperada","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2331186/lol-si-te-ries-pierdes-2x03-masterclass-de-twerking-un-bautizo-satanico-y-una-averia-inesperada","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":2,"episode":4,"date":"2022-05-20","title":"Un hipnotizador de pacotilla, un bingo loco y el \"Lolígrafo\" de la verdad","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2331187/lol-si-te-ries-pierdes-2x04-un-hipnotizador-de-pacotilla-un-bingo-loco-y-el-loligrafo-de-la-verdad","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":2,"episode":5,"date":"2022-05-20","title":"Un control de aeropuerto, la bella Molly y el regreso de una eliminada","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2331188/lol-si-te-ries-pierdes-2x05-un-control-de-aeropuerto-la-bella-molly-y-el-regreso-de-una-eliminada","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":2,"episode":6,"date":"2022-05-20","title":"Solo puede ganar uno","platform":"Prime Video","sourceKind":"provider","sourceUrl":"https://www.tvmaze.com/episodes/2331189/lol-si-te-ries-pierdes-2x06-solo-puede-ganar-uno","note":"Estreno histórico registrado en TVmaze · fecha sin hora confirmada"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":1,"date":"2026-12-18","title":"LOL vuelve a Prime Video por Navidad","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":2,"date":"2026-12-18","title":"LOLcura en estado puro","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":3,"date":"2026-12-18","title":"Había una vez en... LOLywood","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":4,"date":"2026-12-18","title":"Que entre el VAR","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":5,"date":"2026-12-25","title":"Marvin, el retorno","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":6,"date":"2026-12-25","title":"Navidad, Navidad.... Llegó la Gran Final","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"}
   ]
 };

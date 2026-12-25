@@ -24,8 +24,8 @@ function app(seed = null, instant = '2026-10-08T14:00:00Z') {
 }
 
 const fresh = app();
-assert.equal(fresh.read('catalog.length'), 115);
-assert.equal(fresh.read('new Set(catalog.map(s => s.id)).size'), 115);
+assert.equal(fresh.read('catalog.length'), 117);
+assert.equal(fresh.read('new Set(catalog.map(s => s.id)).size'), 117);
 assert.equal(fresh.read('new Set(releaseEvents.map(e => `${e.serieId}:${e.season}:${e.episode}`)).size'), fresh.read('releaseEvents.length'));
 assert.equal(fresh.read('releaseEvents.every(e => /^\u005cd{4}-\u005cd{2}-\u005cd{2}$/.test(e.date) && catalog.some(s => s.id === e.serieId && s.seasons.some(t => t.season === e.season && t.total >= e.episode)))'), true);
 assert.equal(fresh.read('catalog.every(s => new Set(s.seasons.map(t => t.season)).size === s.seasons.length)'), true);
@@ -38,13 +38,13 @@ assert.equal(fresh.read('RELEASE_REVIEW.reviewScope'), 'full');
 assert.equal(fresh.read('RELEASE_REVIEW.reviewedSeriesCount'), 115);
 assert.equal(fresh.read('new Set(RELEASE_REVIEW.reviewedSeriesIds).size'), fresh.read('RELEASE_REVIEW.reviewedSeriesCount'));
 assert.equal(fresh.read("RELEASE_REVIEW.reviewedSeriesIds.every(id => RELEASE_REVIEW.series[id]?.reviewedOn === RELEASE_REVIEW.reviewedOn && getCatalogSerie(id))"), true);
-assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-20');
-assert.equal(fresh.read('new Set(releaseEvents.map(e => e.serieId)).size'), 115);
+assert.equal(fresh.read('RELEASE_REVIEW.catalogUpdatedOn'), '2026-12-25');
+assert.equal(fresh.read('new Set(releaseEvents.map(e => e.serieId)).size'), 117);
 assert.ok(fresh.read('releaseEvents.length') > 6000);
 const audit = JSON.parse(fs.readFileSync(path.join(root, 'catalog-review.json'), 'utf8'));
-assert.equal(audit.catalogSize, 115);
+assert.equal(audit.catalogSize, 117);
 assert.equal(audit.calendarEventCount, fresh.read('releaseEvents.length'));
-assert.equal(audit.series.length, 115);
+assert.equal(audit.series.length, 117);
 assert.equal(audit.reviewedSeriesCount, 115);
 assert.equal(audit.reviewedSeriesIds.length, 115);
 assert.ok(audit.series.filter(s => audit.reviewedSeriesIds.includes(s.id)).every(s => s.reviewedOn === audit.reviewedOn));
@@ -53,9 +53,26 @@ assert.ok(audit.series.every(s => s.reviewedOn <= audit.catalogUpdatedOn && s.so
 assert.equal(fresh.read("Object.values(RELEASE_REVIEW.series).filter(s => s.providerReviewedOn === '2026-12-20').length"), 114);
 assert.equal(audit.changes.providerSeriesChecked + audit.changes.officialOnlySeriesChecked, audit.reviewedSeriesCount);
 assert.ok(audit.series.filter(s => s.provider?.id).every(s => s.verification.regularEpisodes > 0 && /^[a-f0-9]{64}$/.test(s.verification.sha256.show) && /^[a-f0-9]{64}$/.test(s.verification.sha256.episodes)));
-assert.equal(fresh.read('releaseEvents.length'), 8603);
+assert.equal(fresh.read('releaseEvents.length'), 8627);
 assert.equal(fresh.read('releaseEvents.every(e => typeof e.title === "string" && e.title.trim().length > 0)'), true);
 assert.equal(fresh.read('catalog.every(s => s.seasons.every(t => t.episodes.every(e => e.number <= t.total)))'), true);
+
+// Incorporaciones independientes: LOL España respeta las dos tandas sin inventar horas.
+const primeAdditions = app(null, '2026-12-18T12:00:00Z');
+assert.equal(primeAdditions.read("getCatalogSerie('mascarade-qui-est-qui').seasons[0].episodes.length"), 6);
+assert.equal(primeAdditions.read("getCatalogSerie('lol-si-te-ries-pierdes-espana').seasons.length"), 3);
+assert.equal(primeAdditions.read("serieTotals(clone(getCatalogSerie('lol-si-te-ries-pierdes-espana'))).availableEpisodes"), 12);
+primeAdditions.at('2026-12-18T23:00:00Z');
+assert.equal(primeAdditions.read("serieTotals(clone(getCatalogSerie('lol-si-te-ries-pierdes-espana'))).availableEpisodes"), 16);
+primeAdditions.at('2026-12-25T22:59:59Z');
+assert.equal(primeAdditions.read("serieTotals(clone(getCatalogSerie('lol-si-te-ries-pierdes-espana'))).availableEpisodes"), 16);
+primeAdditions.at('2026-12-25T23:00:00Z');
+assert.equal(primeAdditions.read("serieTotals(clone(getCatalogSerie('lol-si-te-ries-pierdes-espana'))).availableEpisodes"), 18);
+assert.match(primeAdditions.read("releaseStatusText(getCatalogSerie('lol-si-te-ries-pierdes-espana'))"), /completa.*6\/6/);
+assert.equal(primeAdditions.read("getCatalogSerie('lol-qui-rit-sort-france').seasons.length"), 7);
+assert.equal(primeAdditions.read("releaseEvents.filter(e => ['mascarade-qui-est-qui', 'lol-si-te-ries-pierdes-espana'].includes(e.serieId)).every(e => !e.releaseAt)"), true);
+assert.equal(primeAdditions.read("releaseEvents.filter(e => e.serieId === 'lol-si-te-ries-pierdes-espana' && e.season === 3 && e.sourceKind === 'official').length"), 6);
+assert.equal(primeAdditions.read("getCatalogSerie('mascarade-qui-est-qui').seasons[0].episodes.at(-1).title"), 'Élu');
 
 // Apple TV: temporadas renovadas y capítulos con fecha pero todavía sin título.
 const apple = app(null, '2026-12-20T12:00:00Z');
@@ -129,7 +146,7 @@ assert.equal(fresh.read("releaseEvents.some(e => /Celebrating Champions/.test(e.
 
 const today = app(null, '2026-10-11T10:00:00Z');
 assert.equal(today.read("availableEpisodeLimit(getCatalogSerie('the-traitors-us'), getCatalogSerie('the-traitors-us').seasons.find(s => s.season === 5))"), 5);
-assert.equal(today.read('calendarUpcomingEvents(Infinity).length'), 206);
+assert.equal(today.read('calendarUpcomingEvents(Infinity).length'), 218);
 assert.equal(today.read("undatedUpcomingForFollowedSeries().some(e => e.serieId === 'dexter-resurrection')"), false);
 assert.equal(today.read("ui.calendarScope = 'followed'; calendarUpcomingEvents(Infinity).length"), 0);
 
@@ -273,8 +290,8 @@ assert.equal(migrated.read("getSerie('love-is-blind-uk').seasons.find(s => s.sea
 assert.equal(migrated.read("ui.calendarScope = 'followed'; calendarSourceEvents().every(e => state.mySeries.some(s => s.id === e.serieId))"), true);
 
 const reviewed = app(null, '2026-10-19T12:00:00Z');
-assert.equal(reviewed.read('calendarUpcomingEvents(Infinity).length'), 192);
-assert.equal(reviewed.read('dataReviewSummary()'), '115 series revisadas el 20/12/2026 · catálogo completo.');
+assert.equal(reviewed.read('calendarUpcomingEvents(Infinity).length'), 204);
+assert.equal(reviewed.read('dataReviewSummary()'), 'Catálogo actualizado el 25/12/2026 · 117 series. Revisión completa del 20/12/2026.');
 assert.equal(available(reviewed, 'furia', 2), 2);
 assert.equal(available(reviewed, 'koh-lanta', 34), 8);
 assert.equal(available(reviewed, 'the-traitors-us', 5), 6);
@@ -290,7 +307,7 @@ assert.equal(reviewed.read("releaseEvents.filter(e => ['furia','dexter-resurrect
 // La revisión completa incluye estrenos recientes, nuevos calendarios y sus límites de certeza.
 const current = app(null, audit.snapshotAt);
 assert.equal(current.read('calendarUpcomingEvents(Infinity).length'), audit.upcomingEventCount);
-assert.equal(audit.upcomingEventCount, 56);
+assert.equal(audit.upcomingEventCount, 58);
 assert.equal(available(current, 'vision-quest', 1), 8);
 assert.equal(available(current, 'nobody-wants-this', 3), 10);
 assert.equal(available(current, 'lupin', 4), 8);
@@ -464,7 +481,8 @@ assert.equal(december.read("RELEASE_REVIEW.series['the-beauty'].providerStatus")
 assert.equal(december.read("getCatalogSerie('furia').seasons.find(s => s.season === 2).episodes[0].title"), 'Cámara, acción... y venganza');
 assert.match(december.read("releaseEvents.find(e => e.serieId === 'furia' && e.season === 2 && e.episode === 1).titleSourceUrl"), /justwatch/);
 assert.equal(december.read("getCatalogSerie('the-circle-us').seasons.find(s => s.season === 8).episodes[11].title"), 'Sleigh the Game');
-assert.equal(audit.series.reduce((count, s) => count + s.titleReview.catalogEpisodeTitles, 0), 8637);
+assert.equal(audit.series.reduce((count, s) => count + s.titleReview.catalogEpisodeTitles, 0), 8661);
+assert.equal(audit.series.filter(s => audit.reviewedSeriesIds.includes(s.id)).reduce((count, s) => count + s.titleReview.catalogEpisodeTitles, 0), 8637);
 assert.equal(audit.series.find(s => s.id === 'brain-games').verification.additionalVerification.checkedOn, '2026-12-20');
 
 // La ampliación de una temporada pendiente conserva los visionados y el ritmo anteriores.
