@@ -1,5 +1,21 @@
 # Tus series
 
+## Revisión completa del 25 de diciembre de 2026
+
+Revisadas las **117 series**, sus **8.661 títulos existentes** y los **8.627 estrenos fechados**. Consultadas de nuevo las 113 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; los dos listados históricos de TheTVDB; Una fiesta de muerte en Antena 3; y Mascarade en Prime Video. También se han comprobado Brain Games: On the Road y la numeración de Ghosts en TheTVDB. `catalog-review.json` conserva las fechas, las fuentes y las huellas de las **233 respuestas de proveedores**, además del historial de revisiones.
+
+Incorporados tres nombres publicados a las fichas y al calendario: **Get Yancy**, de **Mono malo T2 E5**, confirmado por [Apple TV Press](https://www.apple.com/tv-pr/originals/bad-monkey/); y **La guerre des loups partie 2** y **Letrom rehcuot el**, de **Loups Garous T3 E6–E7**, registrados en [TVmaze](https://www.tvmaze.com/shows/80116/loups-garous/episodes). El catálogo contiene ahora **8.662 títulos**: dos sustituyen etiquetas pendientes y uno completa la lista de episodios de Mono malo. Los tres se reflejan también en el calendario.
+
+TVmaze ya registra individualmente las cinco últimas fechas de **Loups Garous T3**, hasta el **29/01/2027**, coincidentes con la pauta oficial. Se sustituyen las notas de fechas calculadas por sus fuentes individuales. [CANAL+](https://www.canalplus.com/divertissement/loups-garous-saison-3/h/32371058_50001/saison-3/) publica también **Chifoumi**, cuyo título pasa a tener fuente oficial. Los nombres específicos de E8–E10 siguen pendientes.
+
+Actualizadas **Loot**, **Brothers** y **Hermanas hasta la muerte** a finalizadas, con el cierre atribuido al [reportaje de Deadline del 24/12](https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/). Se identifica como información de prensa. Las fichas conservan respectivamente sus 30, 8 y 18 capítulos.
+
+Las notas de disponibilidad reflejan **Only Murders T6, 5/10**, y **Mono malo T2, 4/10**. El calendario mantiene **8.627 estrenos**, con **56 próximos** en el momento de la revisión. Los capítulos fechados para hoy sin hora anunciada conservan el criterio de la app: pasan a disponibles al finalizar el día. No se asignan horas ni fechas nuevas sin fuente.
+
+Repasados también los títulos pendientes de Furia, The Traitors, El plan del diablo, Atasco, The Four Seasons, A Good Girl’s Guide to Murder, Pluribus y Ghosts; las fuentes siguen sin publicar nuevos nombres específicos. **Enquêtes criminelles** y **Chroniques criminelles** conservan su cobertura histórica **parcial**: los listados numerados siguen sin nuevas entradas y los replays actuales no aportan una correspondencia completa verificable. Se mantienen los huecos sin título o fecha.
+
+Actualizadas la fecha de revisión visible y la caché sin conexión. Se conservan el progreso, el ritmo, las repeticiones y el historial de visionado.
+
 ## Incorporaciones del 25 de diciembre de 2026
 
 Añadidas **Mascarade : Qui est qui ?** y **LOL: Si te ríes, pierdes (España)** a la app, con portadas, sinopsis, temporadas, títulos y fuentes, y a la lista alfabética de `lista de series.pages`. El catálogo reúne **117 series** y **8.627 estrenos fechados**, con 24 capítulos incorporados.
