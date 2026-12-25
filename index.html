@@ -2743,6 +2743,42 @@
     ],
     requestedSeriesCatalog = [
     {
+      "id": "harry-potter",
+      "title": "Harry Potter",
+      "platform": "HBO Max",
+      "status": "Temporada 1 en emisión · 2/8 capítulos disponibles · Próximo 04/01/2027 · T2 confirmada · fecha y capítulos pendientes",
+      "genre": "Fantasía / aventuras / drama",
+      "description": "Una carta de Hogwarts cambia la vida de Harry, un niño criado por sus tíos que descubre que es mago. Durante su primer curso, entabla amistad con Ron y Hermione y empieza a investigar un peligro oculto en la escuela. Nueva adaptación televisiva de los libros de J. K. Rowling, con Dominic McLaughlin como Harry.",
+      "averageEpisodeMinutes": 63,
+      "image": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621498.jpg",
+      "seasons": [
+        {
+          "season": 1,
+          "total": 8,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "The Boy Who Lived"
+            },
+            {
+              "number": 2,
+              "title": "The Sorting Hat"
+            }
+          ],
+          "released": false,
+          "releasedEpisodes": 2,
+          "note": "Harry Potter y la piedra filosofal · 8 capítulos · E1–E2 el 25/12/2026 a las 09:00; E3–E8 los lunes del 04/01 al 08/02/2027 a las 02:00 · hora peninsular · títulos de E3–E8 pendientes"
+        },
+        {
+          "season": 2,
+          "total": 0,
+          "episodes": [],
+          "released": false,
+          "note": "Segunda temporada confirmada por HBO · fecha y número de capítulos pendientes"
+        }
+      ]
+    },
+    {
       "id": "mascarade-qui-est-qui",
       "title": "Mascarade : Qui est qui ?",
       "platform": "Prime Video (Francia)",
@@ -12940,7 +12976,7 @@
   }
 
   function dataReviewSummary() {
-    if (RELEASE_REVIEW.catalogUpdatedOn > DATA_REVIEWED_ON) {
+    if (RELEASE_REVIEW.catalogUpdatedOn > DATA_REVIEWED_ON || RELEASE_REVIEW.reviewedSeriesCount !== catalog.length) {
       return `Catálogo actualizado el ${formatCatalogDate(RELEASE_REVIEW.catalogUpdatedOn)} · ${catalog.length} series. Revisión completa del ${formatCatalogDate(RELEASE_REVIEW.fullReviewedOn)}.`;
     }
     return RELEASE_REVIEW.reviewScope === "active"

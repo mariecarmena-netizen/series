@@ -1,8 +1,8 @@
 {
   "reviewedOn": "2026-12-25",
   "timeZone": "Europe/Madrid",
-  "catalogSize": 117,
-  "scope": "Revisión completa del 25/12/2026 de las 117 series: 113 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; los dos listados históricos parciales de TheTVDB; y las fichas oficiales de Una fiesta de muerte y Mascarade. Consultados también Brain Games: On the Road y el listado de Ghosts en TheTVDB. Verificadas 233 respuestas de proveedores (228 de TVmaze y cinco de TheTVDB). Repasados los 8.661 títulos existentes y los 8.627 estrenos fechados. Incorporados tres títulos recién publicados y contrastadas las cinco fechas individuales de Loups Garous que antes se calculaban por pauta. Actualizados los cierres de Loot, Brothers y Hermanas hasta la muerte con atribución a Deadline. Se conservan las numeraciones, traducciones, fechas oficiales y los límites de los catálogos históricos parciales.",
+  "catalogSize": 118,
+  "scope": "Revisión completa del 25/12/2026 de las 117 series: 113 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; los dos listados históricos parciales de TheTVDB; y las fichas oficiales de Una fiesta de muerte y Mascarade. Consultados también Brain Games: On the Road y el listado de Ghosts en TheTVDB. Verificadas 233 respuestas de proveedores (228 de TVmaze y cinco de TheTVDB). Repasados los 8.661 títulos existentes y los 8.627 estrenos fechados. Incorporados tres títulos recién publicados y contrastadas las cinco fechas individuales de Loups Garous que antes se calculaban por pauta. Actualizados los cierres de Loot, Brothers y Hermanas hasta la muerte con atribución a Deadline. Se conservan las numeraciones, traducciones, fechas oficiales y los límites de los catálogos históricos parciales. Incorporada Harry Potter el 25/12/2026 con revisión individual de HBO y TVmaze; el catálogo contiene 118 series. La revisión completa anterior y sus métricas de consulta conservan su alcance de 117 series.",
   "series": [
     {
       "id": "person-of-interest",
@@ -12832,9 +12832,225 @@
         "status": "Running"
       },
       "providerReviewedOn": "2026-12-25"
+    },
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter",
+      "reviewedOn": "2026-12-25",
+      "providerReviewedOn": "2026-12-25",
+      "provider": {
+        "id": 68803,
+        "name": "Harry Potter",
+        "language": "English",
+        "network": "HBO Max",
+        "url": "https://www.tvmaze.com/shows/68803/harry-potter",
+        "status": "Running"
+      },
+      "note": "Serie de HBO de 2026 protagonizada por Dominic McLaughlin, Arabella Stanton y Alastair Stout. T1 adapta Harry Potter y la piedra filosofal y tiene ocho capítulos. HBO Max España confirma E1–E2 el 25/12/2026 a las 09:00 y E3–E8 los lunes del 04/01 al 08/02/2027 a las 02:00, hora peninsular. Los dos primeros títulos originales figuran en TVmaze; E3–E8 siguen sin título específico. Las fechas dominicales estadounidenses del proveedor se sustituyen por el calendario oficial español; no se usan sus marcas automáticas de mediodía. T2 confirmada por HBO, sin fecha ni total de capítulos. El documental Finding Harry se ha consultado y queda fuera de los ocho episodios regulares.",
+      "catalogStatus": "Temporada 1 en emisión · 2/8 capítulos disponibles · Próximo 04/01/2027 · T2 confirmada · fecha y capítulos pendientes",
+      "sources": [
+        {
+          "label": "HBO Max España · ficha oficial de la serie de 2026",
+          "url": "https://www.hbomax.com/es/es/show/9d3f89d6-da94-4780-88d1-d12a36887992"
+        },
+        {
+          "label": "HBO Max España · calendario y horas de estreno peninsulares",
+          "url": "https://help.hbomax.com/ES/Answer/Detail/000002823"
+        },
+        {
+          "label": "HBO Press · estreno mundial y pauta semanal de T1",
+          "url": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+        },
+        {
+          "label": "HBO Press · ocho capítulos en la primera temporada",
+          "url": "https://press.wbd.com/us/media-release/hbo-unveils-official-trailer-harry-potter-and-philosophers-stone"
+        },
+        {
+          "label": "HBO Press Benelux · segunda temporada confirmada",
+          "url": "https://press-benelux.wbd.eu/post/hbo-geeft-officieel-groen-licht-voor-tweede-seizoen-van-harry-po"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y títulos registrados",
+          "url": "https://www.tvmaze.com/shows/68803/harry-potter"
+        }
+      ],
+      "upcomingInProvider": [
+        {
+          "season": 1,
+          "episode": 3,
+          "date": "2027-01-03",
+          "title": "TBA"
+        },
+        {
+          "season": 1,
+          "episode": 4,
+          "date": "2027-01-10",
+          "title": "TBA"
+        },
+        {
+          "season": 1,
+          "episode": 5,
+          "date": "2027-01-17",
+          "title": "TBA"
+        },
+        {
+          "season": 1,
+          "episode": 6,
+          "date": "2027-01-24",
+          "title": "TBA"
+        },
+        {
+          "season": 1,
+          "episode": 7,
+          "date": "2027-01-31",
+          "title": "TBA"
+        },
+        {
+          "season": 1,
+          "episode": 8,
+          "date": "2027-02-07",
+          "title": "TBA"
+        }
+      ],
+      "confirmedUpcoming": [
+        {
+          "serieId": "harry-potter",
+          "serie": "Harry Potter",
+          "season": 1,
+          "episode": 3,
+          "date": "2027-01-04",
+          "title": "Capítulo 3 · título pendiente",
+          "platform": "HBO Max",
+          "sourceKind": "official",
+          "sourceUrl": "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "releaseAt": "2027-01-04T01:00:00Z",
+          "note": "Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"
+        },
+        {
+          "serieId": "harry-potter",
+          "serie": "Harry Potter",
+          "season": 1,
+          "episode": 4,
+          "date": "2027-01-11",
+          "title": "Capítulo 4 · título pendiente",
+          "platform": "HBO Max",
+          "sourceKind": "official",
+          "sourceUrl": "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "releaseAt": "2027-01-11T01:00:00Z",
+          "note": "Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"
+        },
+        {
+          "serieId": "harry-potter",
+          "serie": "Harry Potter",
+          "season": 1,
+          "episode": 5,
+          "date": "2027-01-18",
+          "title": "Capítulo 5 · título pendiente",
+          "platform": "HBO Max",
+          "sourceKind": "official",
+          "sourceUrl": "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "releaseAt": "2027-01-18T01:00:00Z",
+          "note": "Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"
+        },
+        {
+          "serieId": "harry-potter",
+          "serie": "Harry Potter",
+          "season": 1,
+          "episode": 6,
+          "date": "2027-01-25",
+          "title": "Capítulo 6 · título pendiente",
+          "platform": "HBO Max",
+          "sourceKind": "official",
+          "sourceUrl": "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "releaseAt": "2027-01-25T01:00:00Z",
+          "note": "Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"
+        },
+        {
+          "serieId": "harry-potter",
+          "serie": "Harry Potter",
+          "season": 1,
+          "episode": 7,
+          "date": "2027-02-01",
+          "title": "Capítulo 7 · título pendiente",
+          "platform": "HBO Max",
+          "sourceKind": "official",
+          "sourceUrl": "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "releaseAt": "2027-02-01T01:00:00Z",
+          "note": "Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"
+        },
+        {
+          "serieId": "harry-potter",
+          "serie": "Harry Potter",
+          "season": 1,
+          "episode": 8,
+          "date": "2027-02-08",
+          "title": "Capítulo 8 · título pendiente",
+          "platform": "HBO Max",
+          "sourceKind": "official",
+          "sourceUrl": "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "releaseAt": "2027-02-08T01:00:00Z",
+          "note": "Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"
+        }
+      ],
+      "registeredUpcoming": [],
+      "calendarCoverage": {
+        "datedEpisodes": 8,
+        "unresolvedSeasons": [
+          {
+            "season": 2,
+            "totalKnown": false,
+            "note": "Fecha y número de capítulos pendientes"
+          }
+        ]
+      },
+      "availableEpisodes": 2,
+      "verification": {
+        "checkedOn": "2026-12-25",
+        "sources": [
+          "https://api.tvmaze.com/shows/68803?embed=seasons",
+          "https://api.tvmaze.com/shows/68803/episodes?specials=1",
+          "https://www.hbomax.com/es/es/show/9d3f89d6-da94-4780-88d1-d12a36887992",
+          "https://help.hbomax.com/ES/Answer/Detail/000002823",
+          "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas",
+          "https://press.wbd.com/us/media-release/hbo-unveils-official-trailer-harry-potter-and-philosophers-stone",
+          "https://press-benelux.wbd.eu/post/hbo-geeft-officieel-groen-licht-voor-tweede-seizoen-van-harry-po"
+        ],
+        "method": "Ficha de TVmaze con todas las temporadas y episodios, incluido el documental especial. Títulos específicos del proveedor; total, calendario peninsular, horas y renovación contrastados con las fuentes oficiales de HBO. Los seis títulos no publicados permanecen pendientes. El documental se excluye de la numeración regular.",
+        "fetchedAt": "2026-12-25T16:37:37.281Z",
+        "providerUpdatedAt": "2026-12-25T16:12:01.000Z",
+        "regularEpisodes": 8,
+        "specials": 1,
+        "seasons": [
+          {
+            "number": 1,
+            "episodeOrder": 8,
+            "premiereDate": "2026-12-25",
+            "endDate": "2027-02-07"
+          },
+          {
+            "number": 2,
+            "episodeOrder": null,
+            "premiereDate": null,
+            "endDate": null
+          }
+        ],
+        "sha256": {
+          "show": "dab4c5fdf0029cf77f3ea670acddcf6c0e41b52b004204e46c5fe5a71077bd5e",
+          "episodes": "6d70c036e36b693871db04bf8ba9ba396bbded8786ef85da7317835d6c5ae0eb"
+        }
+      },
+      "titleReview": {
+        "checkedOn": "2026-12-25",
+        "catalogEpisodeTitles": 2,
+        "providerEpisodeTitles": 2,
+        "updatedTitles": 0,
+        "pendingSpecificTitles": 6,
+        "method": "Se incorporan los dos títulos específicos de TVmaze; E3–E8 conservan etiquetas pendientes en el calendario y no se añaden títulos inventados a la ficha.",
+        "updatedEpisodeTitles": []
+      }
     }
   ],
-  "calendarEventCount": 8627,
+  "calendarEventCount": 8635,
   "fullReviewedOn": "2026-12-25",
   "reviewScope": "full",
   "reviewedSeriesCount": 117,
@@ -13502,7 +13718,7 @@
       }
     ]
   },
-  "upcomingEventCount": 56,
+  "upcomingEventCount": 62,
   "snapshotAt": "2026-12-25T16:30:25.655226+00:00",
   "catalogUpdatedOn": "2026-12-25",
   "catalogAdditions": [
@@ -13636,6 +13852,28 @@
         }
       },
       "note": "Dos programas incorporados con portadas, sinopsis, temporadas, títulos y fechas. T3 de LOL España usa Prime Video como fuente oficial. Las fichas nuevas tienen revisión del 25/12/2026; se conserva la revisión completa del 20/12/2026 de las 115 series anteriores y el progreso guardado."
+    },
+    {
+      "addedOn": "2026-12-25",
+      "snapshotAt": "2026-12-25T16:39:57.383Z",
+      "seriesIds": [
+        "harry-potter"
+      ],
+      "previousCatalogSize": 117,
+      "catalogSize": 118,
+      "addedEpisodeTitles": 2,
+      "addedCalendarEvents": 8,
+      "providerResponsesChecked": 2,
+      "officialPagesChecked": 5,
+      "series": {
+        "harry-potter": {
+          "titles": 2,
+          "datedEpisodes": 8,
+          "seasons": 2,
+          "pendingSpecificTitles": 6
+        }
+      },
+      "note": "Serie de HBO de 2026 incorporada con portada, sinopsis, ocho fechas y horas oficiales de HBO Max España, dos títulos originales y T2 confirmada sin fecha ni total. Se conserva la revisión completa previa de las 117 series, su instante de referencia y el progreso guardado. Harry Potter se añade también a la lista alfabética de Pages."
     }
   ],
   "reviewHistory": [

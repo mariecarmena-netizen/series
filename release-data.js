@@ -1,4 +1,5 @@
-// Revisión completa: 117 series y todos sus títulos y fechas el 25 de diciembre de 2026.
+// Revisión completa: 117 series el 25 de diciembre de 2026.
+// Incorporada Harry Potter el 25 de diciembre de 2026: 118 series.
 // Horarios de Europe/Madrid. Se distinguen fuentes oficiales, registros y horarios de prensa.
 const RELEASE_REVIEW = {
   "reviewedOn": "2026-12-25",
@@ -6534,6 +6535,47 @@ const RELEASE_REVIEW = {
       "providerReviewedOn": "2026-12-25",
       "providerStatus": "Running",
       "trackingSeason": 3
+    },
+    "harry-potter": {
+      "reviewedOn": "2026-12-25",
+      "providerReviewedOn": "2026-12-25",
+      "providerStatus": "Running",
+      "sources": [
+        {
+          "label": "HBO Max España · ficha oficial de la serie de 2026",
+          "url": "https://www.hbomax.com/es/es/show/9d3f89d6-da94-4780-88d1-d12a36887992"
+        },
+        {
+          "label": "HBO Max España · calendario y horas de estreno peninsulares",
+          "url": "https://help.hbomax.com/ES/Answer/Detail/000002823"
+        },
+        {
+          "label": "HBO Press · estreno mundial y pauta semanal de T1",
+          "url": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+        },
+        {
+          "label": "HBO Press · ocho capítulos en la primera temporada",
+          "url": "https://press.wbd.com/us/media-release/hbo-unveils-official-trailer-harry-potter-and-philosophers-stone"
+        },
+        {
+          "label": "HBO Press Benelux · segunda temporada confirmada",
+          "url": "https://press-benelux.wbd.eu/post/hbo-geeft-officieel-groen-licht-voor-tweede-seizoen-van-harry-po"
+        },
+        {
+          "label": "TVmaze · ficha, temporadas y títulos registrados",
+          "url": "https://www.tvmaze.com/shows/68803/harry-potter"
+        }
+      ],
+      "dataNote": "Serie de HBO de 2026 protagonizada por Dominic McLaughlin, Arabella Stanton y Alastair Stout. T1 adapta Harry Potter y la piedra filosofal y tiene ocho capítulos. HBO Max España confirma E1–E2 el 25/12/2026 a las 09:00 y E3–E8 los lunes del 04/01 al 08/02/2027 a las 02:00, hora peninsular. Los dos primeros títulos originales figuran en TVmaze; E3–E8 siguen sin título específico. Las fechas dominicales estadounidenses del proveedor se sustituyen por el calendario oficial español; no se usan sus marcas automáticas de mediodía. T2 confirmada por HBO, sin fecha ni total de capítulos. El documental Finding Harry se ha consultado y queda fuera de los ocho episodios regulares.",
+      "status": "Temporada 1 en emisión · 2/8 capítulos disponibles · Próximo 04/01/2027 · T2 confirmada · fecha y capítulos pendientes",
+      "trackingSeason": 1,
+      "renewalNote": "T2 confirmada · fecha y capítulos pendientes",
+      "seasons": [
+        {
+          "season": 2,
+          "totalKnown": false
+        }
+      ]
     }
   },
   "providerSources": {
@@ -7237,6 +7279,12 @@ const RELEASE_REVIEW = {
       {
         "label": "TVmaze · ficha, temporadas y episodios registrados",
         "url": "https://www.tvmaze.com/shows/55278/lol-si-te-ries-pierdes"
+      }
+    ],
+    "harry-potter": [
+      {
+        "label": "TVmaze · ficha, temporadas y episodios registrados",
+        "url": "https://www.tvmaze.com/shows/68803/harry-potter"
       }
     ]
   },
@@ -15990,6 +16038,14 @@ const RELEASE_REVIEW = {
     {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":3,"date":"2026-12-18","title":"Había una vez en... LOLywood","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
     {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":4,"date":"2026-12-18","title":"Que entre el VAR","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
     {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":5,"date":"2026-12-25","title":"Marvin, el retorno","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
-    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":6,"date":"2026-12-25","title":"Navidad, Navidad.... Llegó la Gran Final","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"}
+    {"serieId":"lol-si-te-ries-pierdes-espana","serie":"LOL: Si te ríes, pierdes (España)","season":3,"episode":6,"date":"2026-12-25","title":"Navidad, Navidad.... Llegó la Gran Final","platform":"Prime Video","sourceKind":"official","sourceUrl":"https://www.primevideo.com/-/es/detail/0J5QKG5WDX9V5CVRCY44CX79IH","note":"Estreno de T3 en Prime Video España · calendario y título oficiales · hora sin confirmar"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":1,"date":"2026-12-25","title":"The Boy Who Lived","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2026-12-25T08:00:00Z","note":"Estreno doble en HBO Max España · 09:00 hora peninsular · título original registrado en TVmaze","titleSourceUrl":"https://www.tvmaze.com/episodes/3581384/harry-potter-1x01-the-boy-who-lived","titleSourceKind":"provider"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":2,"date":"2026-12-25","title":"The Sorting Hat","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2026-12-25T08:00:00Z","note":"Estreno doble en HBO Max España · 09:00 hora peninsular · título original registrado en TVmaze","titleSourceUrl":"https://www.tvmaze.com/episodes/3842044/harry-potter-1x02-the-sorting-hat","titleSourceKind":"provider"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":3,"date":"2027-01-04","title":"Capítulo 3 · título pendiente","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2027-01-04T01:00:00Z","note":"Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":4,"date":"2027-01-11","title":"Capítulo 4 · título pendiente","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2027-01-11T01:00:00Z","note":"Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":5,"date":"2027-01-18","title":"Capítulo 5 · título pendiente","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2027-01-18T01:00:00Z","note":"Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":6,"date":"2027-01-25","title":"Capítulo 6 · título pendiente","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2027-01-25T01:00:00Z","note":"Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":7,"date":"2027-02-01","title":"Capítulo 7 · título pendiente","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2027-02-01T01:00:00Z","note":"Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"},
+    {"serieId":"harry-potter","serie":"Harry Potter","season":1,"episode":8,"date":"2027-02-08","title":"Capítulo 8 · título pendiente","platform":"HBO Max","sourceKind":"official","sourceUrl":"https://help.hbomax.com/ES/Answer/Detail/000002823","releaseAt":"2027-02-08T01:00:00Z","note":"Calendario oficial de HBO Max España · lunes a las 02:00, hora peninsular · título pendiente"}
   ]
 };

@@ -1,5 +1,13 @@
 # Tus series
 
+## Incorporación de Harry Potter del 25 de diciembre de 2026
+
+Añadida **Harry Potter**, la nueva serie de HBO de 2026, a la app con portada, sinopsis, fuentes y temporadas, y a la lista alfabética de `lista de series.pages`. El catálogo reúne **118 series** y **8.635 estrenos fechados**.
+
+[HBO Max España](https://help.hbomax.com/ES/Answer/Detail/000002823) confirma el estreno doble de **Harry Potter y la piedra filosofal** el **25/12/2026 a las 09:00** y los seis capítulos siguientes los lunes del **04/01 al 08/02/2027 a las 02:00**, hora peninsular. [HBO Press](https://press.wbd.com/us/media-release/hbo-unveils-official-trailer-harry-potter-and-philosophers-stone) confirma los ocho capítulos. Se incorporan los títulos originales **The Boy Who Lived** y **The Sorting Hat** de [TVmaze](https://www.tvmaze.com/shows/68803/harry-potter); los otros seis siguen pendientes. Se usan las horas españolas oficiales en lugar de las marcas automáticas del proveedor. El documental Finding Harry queda fuera de la numeración regular.
+
+[HBO confirma la segunda temporada](https://press-benelux.wbd.eu/post/hbo-geeft-officieel-groen-licht-voor-tweede-seizoen-van-harry-po), añadida sin fecha ni total de capítulos. La incorporación tiene revisión individual del 25/12/2026; se conservan el alcance y las métricas de la revisión completa anterior de 117 series. Actualizada la caché sin conexión y conservado el progreso guardado.
+
 ## Revisión completa del 25 de diciembre de 2026
 
 Revisadas las **117 series**, sus **8.661 títulos existentes** y los **8.627 estrenos fechados**. Consultadas de nuevo las 113 fichas de TVmaze con todas sus temporadas y episodios, incluidos especiales; los dos listados históricos de TheTVDB; Una fiesta de muerte en Antena 3; y Mascarade en Prime Video. También se han comprobado Brain Games: On the Road y la numeración de Ghosts en TheTVDB. `catalog-review.json` conserva las fechas, las fuentes y las huellas de las **233 respuestas de proveedores**, además del historial de revisiones.
